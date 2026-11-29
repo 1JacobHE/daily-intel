@@ -9,14 +9,29 @@
     "tag": "其他",
     "auto": true
   },
-  "mist-8659/windows-mouse-keyboard-sharing-kvm": {
-    "name": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+  "xcl-dev/xcl": {
+    "name": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+    "tag": "其他",
+    "auto": true
+  },
+  "4lwayz/portwatch-vi": {
+    "name": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+    "tag": "其他",
+    "auto": true
+  },
+  "Leaf82770/windows-mica-backdrop-customizer": {
+    "name": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+    "tag": "其他",
+    "auto": true
+  },
+  "quartzdev666/windows-pdf-editor": {
+    "name": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
     "tag": "开发工具",
     "auto": true
   },
-  "riveran0226/windows-explorer-blur-mica": {
-    "name": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
-    "tag": "其他",
+  "Codelab781/windows-clipboard-sync-manager": {
+    "name": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+    "tag": "开发工具",
     "auto": true
   },
   "hollow-445/windows-keyboard-manager": {
@@ -29,49 +44,14 @@
     "tag": "开发工具",
     "auto": true
   },
-  "quartzdev666/windows-pdf-editor": {
-    "name": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
-    "tag": "开发工具",
-    "auto": true
-  },
-  "Leaf82770/windows-mica-backdrop-customizer": {
-    "name": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+  "riveran0226/windows-explorer-blur-mica": {
+    "name": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
     "tag": "其他",
     "auto": true
   },
-  "Codelab781/windows-clipboard-sync-manager": {
-    "name": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+  "mist-8659/windows-mouse-keyboard-sharing-kvm": {
+    "name": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
     "tag": "开发工具",
-    "auto": true
-  },
-  "flint63-code/gitdesk-windows": {
-    "name": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
-    "tag": "开发工具",
-    "auto": true
-  },
-  "nocta1554/windows-video-downloader-gui": {
-    "name": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
-    "tag": "开发工具",
-    "auto": true
-  },
-  "Loris-593/notebook-fan-control-windows": {
-    "name": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
-    "tag": "资源合集",
-    "auto": true
-  },
-  "Riven-639/windows-dwm-blur-glass-customizer": {
-    "name": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
-    "tag": "其他",
-    "auto": true
-  },
-  "xcl-dev/xcl": {
-    "name": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
-    "tag": "其他",
-    "auto": true
-  },
-  "4lwayz/portwatch-vi": {
-    "name": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-    "tag": "其他",
     "auto": true
   },
   "nexu-io/opengame": {
@@ -84,9 +64,19 @@
     "tag": "模型/推理",
     "auto": true
   },
+  "flint63-code/gitdesk-windows": {
+    "name": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+    "tag": "开发工具",
+    "auto": true
+  },
   "fxceless/victory-fork": {
     "name": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
     "tag": "其他",
+    "auto": true
+  },
+  "nocta1554/windows-video-downloader-gui": {
+    "name": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+    "tag": "开发工具",
     "auto": true
   },
   "Reukix/Reloc": {
@@ -94,9 +84,19 @@
     "tag": "其他",
     "auto": true
   },
-  "Pixel679-cmyk/windows-titlebar-blur-customizer": {
-    "name": "Customize Windows 10 and 11 title bar effects with Aero, Acrylic, Mica and advanced DWM blur effects.",
+  "Loris-593/notebook-fan-control-windows": {
+    "name": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+    "tag": "资源合集",
+    "auto": true
+  },
+  "Riven-639/windows-dwm-blur-glass-customizer": {
+    "name": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
     "tag": "其他",
+    "auto": true
+  },
+  "EL4CTEO/fast-anything": {
+    "name": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+    "tag": "AI Agent",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -108,6 +108,11 @@
     "name": "让 AI 像最懒的资深工程师那样思考——最好的代码是你从没写过的代码",
     "tag": "Agent Skill",
     "note": "理念是让 AI 少写代码、多复用，反向优化 token 消耗"
+  },
+  "Ebony-Vinyl/dsh-our-free-model": {
+    "name": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+    "tag": "AI Agent",
+    "auto": true
   },
   "storytold/photocraft": {
     "name": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
@@ -188,11 +193,6 @@
   },
   "hypit-ai/hypit": {
     "name": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "wheresryan22/anatomy": {
-    "name": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
     "tag": "AI Agent",
     "auto": true
   },
