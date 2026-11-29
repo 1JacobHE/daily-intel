@@ -1,60 +1,7 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29 00:48",
+  "generated_at": "2026-11-29 08:00",
   "events": [
-    {
-      "eid": "1589d3ffae",
-      "ekey": "生猪价格反弹至元公斤",
-      "kind": "event_line",
-      "title": "生猪价格反弹至10元/公斤",
-      "body": "据中国养猪网数据，11月26日，全国外三元生猪均价回升至10.06元/公斤，重新站上10元关口；11月27日报10元/公斤，较11月20日的9.36元/公斤上涨6.8%。而在11月9日，全国外三元生猪均价为8.63元/公斤，创下年内低点。不过，屠宰端对目前生猪高价的接受程度有限，猪价继续上涨的动力不足。",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "bull",
-      "sectors": [
-        "农业/种业"
-      ],
-      "ctypeName": "行业观点",
-      "tier": "T1.5",
-      "score": 70.0,
-      "heat": 2.0,
-      "source_count": 2,
-      "sources": [
-        "东方财富",
-        "新浪财经"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
-      "topic": null,
-      "topicLabel": "",
-      "merged": true,
-      "member_count": 2,
-      "members": [
-        {
-          "title": "生猪价格反弹至10元/公斤",
-          "src": "东方财富",
-          "time": "2026-11-28 23:40:00",
-          "body": "据中国养猪网数据，11月26日，全国外三元生猪均价回升至10.06元/公斤，重新站上10元关口；11月27日报10元/公斤，较11月20日的9.36元/公斤上涨6.8%。而在11月9日，全国外三元生猪均价为8.63元/公斤，创下年内低点。不过，屠宰端对目前生猪高价的接受程度有限，猪价继续上涨的动力不足。",
-          "score": 70.0
-        },
-        {
-          "title": "生猪价格，反弹至10元/公斤",
-          "src": "新浪财经",
-          "time": "2026-11-28 22:36:59",
-          "body": "【导读】生猪价格反弹，但继续上涨的动力不足中国基金报记者 郑俊婷连跌六周后，猪价在11月下旬迎来了一轮显著修复。农业农村部数据显示...",
-          "score": 60.0
-        }
-      ],
-      "merge_reasons": [
-        "标题相似度 1.00 ≥ 0.52"
-      ],
-      "related": [],
-      "time": "2026-11-28 23:40:00",
-      "rank_score": 64.0
-    },
     {
       "eid": "d0ccbc783d",
       "ekey": "与大型对冲基金|多家国际长线基金",
@@ -78,8 +25,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -97,6 +44,134 @@
       "related": [],
       "time": "2026-11-28 19:30:00",
       "rank_score": 46.2
+    },
+    {
+      "eid": "ad209ebc83",
+      "ekey": "Coun|全球消费电子#AI芯片",
+      "kind": "topic_line",
+      "title": "研究机构预测存储价格明年或下行 手机厂商下调出货目标",
+      "body": "存储涨价周期笼罩下，2026年，全球消费电子产业经历了十多年来最差行情。Counterpoint Research数据显示，受持续的存储芯片短缺冲击，2026年第三季度全球智能手机出货量同比下降20%，降至2012年以来同期最低水平，创下近14年来最差三季度表现。平板电脑、电脑等消费电子产品出货量均类似，创下多年来出货量最低纪录。据媒体报道，主流手机厂商已经敲定 2027 年出货指引，多数品牌选择大幅下调出货目标，国产厂商调整幅度尤为突出；荣耀成为主流厂商中唯一维持原有出货目标的企业。",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "impact": "bear",
+      "sectors": [
+        "半导体/AI芯片",
+        "消费/白酒"
+      ],
+      "ctypeName": "经济数据",
+      "tier": "T1.5",
+      "score": 77.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": "AI芯片",
+      "topicLabel": "AI 芯片与算力",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "研究机构预测存储价格明年或下行 手机厂商下调出货目标",
+          "src": "东方财富",
+          "time": "2026-11-29 05:10:00",
+          "body": "存储涨价周期笼罩下，2026年，全球消费电子产业经历了十多年来最差行情。Counterpoint Research数据显示，受持续的存储芯片短缺冲击，2026年第三季度全球智能手机出货量同比下降20%，降至2012年以来同期最低水平，创下近14年来最差三季度表现。平板电脑、电脑等消费电子产品出货量均类似，创下多年来出货量最低纪录。据媒体报道，主流手机厂商已经敲定 2027 年出货指引，多数品牌选择大幅下调出货目标，国产厂商调整幅度尤为突出；荣耀成为主流厂商中唯一维持原有出货目标的企业。",
+          "score": 77.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-29 05:10:00",
+      "rank_score": 45.8
+    },
+    {
+      "eid": "6fbcaeb3d3",
+      "ekey": "上市公司华达科技",
+      "kind": "topic_line",
+      "title": "A股忽悠式增持再现！证监局出手 要求完成增持",
+      "body": "随着A股增持变多，忽悠式增持的现象也开始受到关注。上市公司华达科技公告称，股东将增持公司股票，金额位于1.5亿元到3亿元之间。结果期满后仅实际增持了不到7000万元。近日，江苏证监局出手了，要求其切实采取有效措施完成增持承诺。",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "impact": "bull",
+      "sectors": [],
+      "ctypeName": "公司事件",
+      "tier": "T1.5",
+      "score": 76.5,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "A股忽悠式增持再现！证监局出手 要求完成增持",
+          "src": "东方财富",
+          "time": "2026-11-29 07:34:23",
+          "body": "随着A股增持变多，忽悠式增持的现象也开始受到关注。上市公司华达科技公告称，股东将增持公司股票，金额位于1.5亿元到3亿元之间。结果期满后仅实际增持了不到7000万元。近日，江苏证监局出手了，要求其切实采取有效措施完成增持承诺。",
+          "score": 76.5
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-29 07:34:23",
+      "rank_score": 45.6
+    },
+    {
+      "eid": "f11cbd9831",
+      "ekey": "深圳能源",
+      "kind": "topic_line",
+      "title": "借势APEC合作机遇 深圳能源亮相高交会加速海外业务布局",
+      "body": "APEC领导人非正式会议在深圳举办后，能源安全与绿色低碳合作成为区域协作的重要议题。在2026年中国国际高新技术成果交易会（高交会）上，深圳能源借力海外供需对接平台，集中展出“深能魔方”、1100吨级生活垃圾智能焚烧成套装备、深圳会展中心“光储充放检”示范项目及“橙途N3”智能环卫设备。截至2026年6月，深圳能源总资产1703.9亿元，可控装机2663.2万千瓦，清洁能源装机占比突破77%。依托国内已验证的技术，公司正加快海外尤其是亚太市场的拓展。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bull",
+      "sectors": [
+        "石油/能源"
+      ],
+      "ctypeName": "行业观点",
+      "tier": "T1.5",
+      "score": 74.5,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "借势APEC合作机遇 深圳能源亮相高交会加速海外业务布局",
+          "src": "东方财富",
+          "time": "2026-11-29 05:41:00",
+          "body": "APEC领导人非正式会议在深圳举办后，能源安全与绿色低碳合作成为区域协作的重要议题。在2026年中国国际高新技术成果交易会（高交会）上，深圳能源借力海外供需对接平台，集中展出“深能魔方”、1100吨级生活垃圾智能焚烧成套装备、深圳会展中心“光储充放检”示范项目及“橙途N3”智能环卫设备。截至2026年6月，深圳能源总资产1703.9亿元，可控装机2663.2万千瓦，清洁能源装机占比突破77%。依托国内已验证的技术，公司正加快海外尤其是亚太市场的拓展。",
+          "score": 74.5
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-29 05:41:00",
+      "rank_score": 44.8
     },
     {
       "eid": "0279e15354",
@@ -210,8 +285,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -220,14 +295,14 @@
         {
           "title": "10万元也能买！时隔十年 大额存单门槛再降 如何影响银行和居民？专家解读来了",
           "src": "东方财富",
-          "time": "2026-11-28 23:24:31",
+          "time": "2026-11-29 00:00:31",
           "body": "业内普遍认为，本次《办法》出台最核心的亮点，就是对大额存单个人认购起点的“降门槛”。天府立言金融研究院院长曾刚对记者解释称，此前征求意见稿将个人认购起点维持在20万元，事实上，只是把2016年的执行口径写进规则，基本没有新增量。“本次文件将‘门槛’降至10万元，是真正扩大了个人参与面。”",
           "score": 72.0
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-11-28 23:24:31",
+      "time": "2026-11-29 00:00:31",
       "rank_score": 43.8
     },
     {
@@ -361,6 +436,49 @@
       "rank_score": 43.4
     },
     {
+      "eid": "1589d3ffae",
+      "ekey": "生猪价格反弹至元公斤",
+      "kind": "event_line",
+      "title": "生猪价格反弹至10元/公斤",
+      "body": "据中国养猪网数据，11月26日，全国外三元生猪均价回升至10.06元/公斤，重新站上10元关口；11月27日报10元/公斤，较11月20日的9.36元/公斤上涨6.8%。而在11月9日，全国外三元生猪均价为8.63元/公斤，创下年内低点。不过，屠宰端对目前生猪高价的接受程度有限，猪价继续上涨的动力不足。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bull",
+      "sectors": [
+        "农业/种业"
+      ],
+      "ctypeName": "行业观点",
+      "tier": "T1.5",
+      "score": 70.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": false,
+      "risingHeat": false,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "生猪价格反弹至10元/公斤",
+          "src": "东方财富",
+          "time": "2026-11-28 23:40:00",
+          "body": "据中国养猪网数据，11月26日，全国外三元生猪均价回升至10.06元/公斤，重新站上10元关口；11月27日报10元/公斤，较11月20日的9.36元/公斤上涨6.8%。而在11月9日，全国外三元生猪均价为8.63元/公斤，创下年内低点。不过，屠宰端对目前生猪高价的接受程度有限，猪价继续上涨的动力不足。",
+          "score": 70.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-28 23:40:00",
+      "rank_score": 43.0
+    },
+    {
       "eid": "09b559d020",
       "ekey": "中材科技",
       "kind": "topic_line",
@@ -381,8 +499,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -399,49 +517,6 @@
       "merge_reasons": [],
       "related": [],
       "time": "2026-11-28 20:37:00",
-      "rank_score": 43.0
-    },
-    {
-      "eid": "0e09a5a3b4",
-      "ekey": "年多来美最大银行|美国联合忠诚银行",
-      "kind": "topic_line",
-      "title": "美国联合忠诚银行被关闭 为两年多来美最大银行倒闭案",
-      "body": "美国财政部下属的联邦银行业监管机构美国货币监理署（OCC）当地时间11月27日晚下令关闭总部位于印第安纳州的联合忠诚银行（United Fidelity Bank），美国联邦储蓄保险公司（FDIC）被指定为接管人。联合忠诚银行总资产约59亿美元，该行倒闭成为2024年4月以来美国规模最大的银行倒闭案。美国联邦储蓄保险公司当天宣布，美国第一公民银行已同意承接联合忠诚银行大部分存款、收购部分资产，包括承接54亿美元存款中的45亿美元。 (央视财经)",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "impact": "neutral",
-      "sectors": [
-        "券商/大金融"
-      ],
-      "ctypeName": "政策发布",
-      "tier": "T2",
-      "score": 70.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "同花顺"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "美国联合忠诚银行被关闭 为两年多来美最大银行倒闭案",
-          "src": "同花顺",
-          "time": "2026-11-28 22:12:48",
-          "body": "美国财政部下属的联邦银行业监管机构美国货币监理署（OCC）当地时间11月27日晚下令关闭总部位于印第安纳州的联合忠诚银行（United Fidelity Bank），美国联邦储蓄保险公司（FDIC）被指定为接管人。联合忠诚银行总资产约59亿美元，该行倒闭成为2024年4月以来美国规模最大的银行倒闭案。美国联邦储蓄保险公司当天宣布，美国第一公民银行已同意承接联合忠诚银行大部分存款、收购部分资产，包括承接54亿美元存款中的45亿美元。 (央视财经)",
-          "score": 70.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-11-28 22:12:48",
       "rank_score": 43.0
     },
     {
@@ -467,8 +542,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -510,8 +585,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -529,6 +604,49 @@
       "related": [],
       "time": "2026-11-28 20:53:00",
       "rank_score": 42.0
+    },
+    {
+      "eid": "0e09a5a3b4",
+      "ekey": "年多来美最大银行|美国联合忠诚银行",
+      "kind": "topic_line",
+      "title": "美国联合忠诚银行被关闭 为两年多来美最大银行倒闭案",
+      "body": "11月28日电，美国财政部下属的联邦银行业监管机构美国货币监理署（OCC）当地时间11月27日晚下令关闭总部位于印第安纳州的联合忠诚银行（UnitedFidelityBank），美国联邦储蓄保险公司（FDIC）被指定为接管人。联合忠诚银行总资产约59亿美元，该行倒闭成为2024年4月以来美国规模最大的银行倒闭案。",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "impact": "neutral",
+      "sectors": [
+        "券商/大金融"
+      ],
+      "ctypeName": "政策发布",
+      "tier": "T1.5",
+      "score": 67.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "美国联合忠诚银行被关闭 为两年多来美最大银行倒闭案",
+          "src": "东方财富",
+          "time": "2026-11-29 04:14:12",
+          "body": "11月28日电，美国财政部下属的联邦银行业监管机构美国货币监理署（OCC）当地时间11月27日晚下令关闭总部位于印第安纳州的联合忠诚银行（UnitedFidelityBank），美国联邦储蓄保险公司（FDIC）被指定为接管人。联合忠诚银行总资产约59亿美元，该行倒闭成为2024年4月以来美国规模最大的银行倒闭案。",
+          "score": 67.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-29 04:14:12",
+      "rank_score": 41.8
     },
     {
       "eid": "e77c629976",
@@ -575,90 +693,6 @@
       "rank_score": 41.8
     },
     {
-      "eid": "d9ab9525c3",
-      "ekey": "只主动权益基金",
-      "kind": "topic_line",
-      "title": "近千只主动基单日涨超10% 8只近20%",
-      "body": "数据显示，11月27日共有8只主动权益基金涨幅超18%，159只涨幅超15%，997只涨幅超10%。其中，红土创新科技创新3个月定开混合A在11月27日单日大涨19.90%，是全市场涨幅最高的主动权益基金。",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "impact": "bull",
-      "sectors": [],
-      "ctypeName": "经济数据",
-      "tier": "T1.5",
-      "score": 67.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "近千只主动基单日涨超10% 8只近20%",
-          "src": "东方财富",
-          "time": "2026-11-28 16:12:08",
-          "body": "数据显示，11月27日共有8只主动权益基金涨幅超18%，159只涨幅超15%，997只涨幅超10%。其中，红土创新科技创新3个月定开混合A在11月27日单日大涨19.90%，是全市场涨幅最高的主动权益基金。",
-          "score": 67.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-11-28 16:12:08",
-      "rank_score": 41.8
-    },
-    {
-      "eid": "babbf1eceb",
-      "ekey": "段永平马斯克确实显著提高了我的生",
-      "kind": "event_line",
-      "title": "段永平：马斯克确实显著提高了我的生活质量",
-      "body": "日前，有网友发文提到段永平，并表示：我也是Tesla早期的用户，事实上我的modle S是今年才卖掉的。啥都不说了，赌两块钱吧：一块是Tesla10年后的股价比今天低，一块赌苹果10年后股价比今天高。11月27日，段永平回复道：“我没赢也没输。我其实赢了。因为我现在开着特斯拉，用着starlinks，马斯克确实显著提高了我的生活质量。”",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "impact": "neutral",
-      "sectors": [
-        "汽车/智能驾驶"
-      ],
-      "ctypeName": "行业观点",
-      "tier": "T1.5",
-      "score": 66.5,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "段永平：马斯克确实显著提高了我的生活质量",
-          "src": "东方财富",
-          "time": "2026-11-28 16:30:00",
-          "body": "日前，有网友发文提到段永平，并表示：我也是Tesla早期的用户，事实上我的modle S是今年才卖掉的。啥都不说了，赌两块钱吧：一块是Tesla10年后的股价比今天低，一块赌苹果10年后股价比今天高。11月27日，段永平回复道：“我没赢也没输。我其实赢了。因为我现在开着特斯拉，用着starlinks，马斯克确实显著提高了我的生活质量。”",
-          "score": 66.5
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-11-28 16:30:00",
-      "rank_score": 41.6
-    },
-    {
       "eid": "990e98c5ce",
       "ekey": "中国国家能源|国家能源",
       "kind": "topic_line",
@@ -681,8 +715,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -702,17 +736,15 @@
       "rank_score": 41.4
     },
     {
-      "eid": "53a6c6cc8f",
-      "ekey": "Batr|摩根大通",
-      "kind": "topic_line",
-      "title": "亚洲股市将迎上行周期年！摩根大通最新发声！",
-      "body": "近日，摩根大通多个团队发布最新观点。摩根大通亚洲股票策略主管Rajiv Batra认为，2027年亚洲股市有望再迎上行周期年，AI超级周期仍在延续，但利率长期高企带来风险。中国股票策略师张晓宁在2027年A股股票策略展望中，建议以均衡配置进入2027年，采用杠铃策略，增长端聚焦估值合理的国内AI供应链和医疗保健创新公司。",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "impact": "neutral",
-      "sectors": [
-        "AI应用/软件"
-      ],
+      "eid": "16999e785d",
+      "ekey": "全线跳水超万人爆仓比特币再度跌破",
+      "kind": "event_line",
+      "title": "全线跳水 超10万人爆仓！比特币再度跌破60000美元",
+      "body": "11月28日消息，刚刚过去的24小时内，加密货币市场全线跳水。截至发稿，比特币跌近4%，价格再度跌至60000美元下方；以太坊跌超4%，SOL跌超3%，HYPE跌近5%。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bear",
+      "sectors": [],
       "ctypeName": "行业观点",
       "tier": "T1.5",
       "score": 65.0,
@@ -732,16 +764,59 @@
       "member_count": 1,
       "members": [
         {
-          "title": "亚洲股市将迎上行周期年！摩根大通最新发声！",
+          "title": "全线跳水 超10万人爆仓！比特币再度跌破60000美元",
           "src": "东方财富",
-          "time": "2026-11-28 23:03:21",
-          "body": "近日，摩根大通多个团队发布最新观点。摩根大通亚洲股票策略主管Rajiv Batra认为，2027年亚洲股市有望再迎上行周期年，AI超级周期仍在延续，但利率长期高企带来风险。中国股票策略师张晓宁在2027年A股股票策略展望中，建议以均衡配置进入2027年，采用杠铃策略，增长端聚焦估值合理的国内AI供应链和医疗保健创新公司。",
+          "time": "2026-11-29 07:55:11",
+          "body": "11月28日消息，刚刚过去的24小时内，加密货币市场全线跳水。截至发稿，比特币跌近4%，价格再度跌至60000美元下方；以太坊跌超4%，SOL跌超3%，HYPE跌近5%。",
           "score": 65.0
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-11-28 23:03:21",
+      "time": "2026-11-29 07:55:11",
+      "rank_score": 41.0
+    },
+    {
+      "eid": "06ca1d5488",
+      "ekey": "摩根大通",
+      "kind": "topic_line",
+      "title": "摩根大通最新发声！亚洲股市将迎上行周期年",
+      "body": "【亚洲股市将迎上行周期年！摩根大通最新发声！】近日，摩根大通多个团队发布最新观点。摩根大通亚洲股票策略主管Rajiv Batra认为，2027年亚洲股市有望再迎上行周期年，AI超级周期仍在延续，但利率长期高企带来风险。中国股票策略师张晓宁在2027年A股股票策略展望中，建议以均衡配置进入2027年，采用杠铃策略，增长端聚焦估值合理的国内AI供应链和医疗保健创新公司。",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "impact": "neutral",
+      "sectors": [
+        "AI应用/软件"
+      ],
+      "ctypeName": "行业观点",
+      "tier": "T1.5",
+      "score": 65.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": false,
+      "risingHeat": false,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "摩根大通最新发声！亚洲股市将迎上行周期年",
+          "src": "东方财富",
+          "time": "2026-11-29 00:03:21",
+          "body": "【亚洲股市将迎上行周期年！摩根大通最新发声！】近日，摩根大通多个团队发布最新观点。摩根大通亚洲股票策略主管Rajiv Batra认为，2027年亚洲股市有望再迎上行周期年，AI超级周期仍在延续，但利率长期高企带来风险。中国股票策略师张晓宁在2027年A股股票策略展望中，建议以均衡配置进入2027年，采用杠铃策略，增长端聚焦估值合理的国内AI供应链和医疗保健创新公司。",
+          "score": 65.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-29 00:03:21",
       "rank_score": 41.0
     },
     {
@@ -767,8 +842,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -788,21 +863,21 @@
       "rank_score": 41.0
     },
     {
-      "eid": "a936b03902",
-      "ekey": "岚图汽车|经理蒋焘接受证券#新能源车",
-      "kind": "topic_line",
-      "title": "岚图汽车蒋焘：明年车市或处于收缩状态，公司已做充分准备",
-      "body": "正在进行的广州车展期间，岚图汽车总经理蒋焘接受证券时报记者在内的媒体采访时表示，车企和经销商对明年上半年以及全年市场预期，有一些偏保守的判断。总体来看，大家普遍觉得明年的销量可能处于收缩状态。",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "neutral",
+      "eid": "1a9d9526e4",
+      "ekey": "黄金销量暴增水贝商户人多到挤不进",
+      "kind": "event_line",
+      "title": "黄金销量暴增！水贝商户：人多到挤不进来",
+      "body": "自今年9月以来，国际黄金价格已经连续3个月震荡下行。本周三（25日），现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025年9月以来新低。金价回调，消费者购金热情明显上涨。记者在深圳水贝市场走访中发现，有金店销量增长50%，周末店里人多到挤不进来。",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "impact": "bull",
       "sectors": [
-        "券商/大金融",
-        "汽车/智能驾驶"
+        "黄金/贵金属",
+        "消费/白酒"
       ],
-      "ctypeName": "行业观点",
+      "ctypeName": "海外宏观",
       "tier": "T1.5",
-      "score": 65.0,
+      "score": 64.0,
       "heat": 1.0,
       "source_count": 1,
       "sources": [
@@ -819,17 +894,17 @@
       "member_count": 1,
       "members": [
         {
-          "title": "岚图汽车蒋焘：明年车市或处于收缩状态，公司已做充分准备",
+          "title": "黄金销量暴增！水贝商户：人多到挤不进来",
           "src": "东方财富",
-          "time": "2026-11-28 15:11:00",
-          "body": "正在进行的广州车展期间，岚图汽车总经理蒋焘接受证券时报记者在内的媒体采访时表示，车企和经销商对明年上半年以及全年市场预期，有一些偏保守的判断。总体来看，大家普遍觉得明年的销量可能处于收缩状态。",
-          "score": 65.0
+          "time": "2026-11-29 01:27:58",
+          "body": "自今年9月以来，国际黄金价格已经连续3个月震荡下行。本周三（25日），现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025年9月以来新低。金价回调，消费者购金热情明显上涨。记者在深圳水贝市场走访中发现，有金店销量增长50%，周末店里人多到挤不进来。",
+          "score": 64.0
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-11-28 15:11:00",
-      "rank_score": 41.0
+      "time": "2026-11-29 01:27:58",
+      "rank_score": 40.6
     },
     {
       "eid": "04cdbb5d65",
@@ -854,8 +929,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -897,8 +972,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -941,8 +1016,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": "中东",
       "topicLabel": "中东局势",
       "merged": false,
@@ -985,8 +1060,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1028,8 +1103,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1157,8 +1232,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1198,8 +1273,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1239,8 +1314,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1303,27 +1378,24 @@
       "rank_score": 39.8
     },
     {
-      "eid": "146911e37d",
-      "ekey": "上海航运交易所本周迎峰度冬能源保",
-      "kind": "event_line",
-      "title": "上海航运交易所：本周迎峰度冬”能源保供开启 综合指数继续上行",
-      "body": "据上海航运交易所，本周，能源保供进入“迎峰度冬”关键阶段，国内煤矿产能利用率有序提升，下游终端补库刚需持续释放，加之寒潮大风频繁封航，即期运力趋紧,综合指数继续上行。11月27日，上海航运交易所发布的中国沿海（散货）综合运价指数报收1200.04点，较上期上涨2.1%。",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "bull",
-      "sectors": [
-        "航运/物流",
-        "石油/能源"
-      ],
-      "ctypeName": "行业观点",
-      "tier": "T2",
-      "score": 62.0,
+      "eid": "40f28bb52c",
+      "ekey": "国务院",
+      "kind": "topic_line",
+      "title": "国常会定调！新举措接续落地 资本市场持续回暖有望获支撑",
+      "body": "【国常会定调后 资本市场持续回暖有望获支撑】11月27日召开的国务院常务会议研究持续深化资本市场投融资综合改革工作。证监会同日传达学习国常会精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面部署落实。政策端与资金端同向发力，成为观察下一阶段市场运行的重要线索。",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "impact": "neutral",
+      "sectors": [],
+      "ctypeName": "政策发布",
+      "tier": "T1.5",
+      "score": 61.5,
       "heat": 1.0,
       "source_count": 1,
       "sources": [
-        "同花顺"
+        "东方财富"
       ],
-      "isNew": true,
+      "isNew": false,
       "isRising": false,
       "heat_delta": 0.0,
       "fresh6h": false,
@@ -1334,17 +1406,17 @@
       "member_count": 1,
       "members": [
         {
-          "title": "上海航运交易所：本周迎峰度冬”能源保供开启 综合指数继续上行",
-          "src": "同花顺",
-          "time": "2026-11-28 08:40:15",
-          "body": "据上海航运交易所，本周，能源保供进入“迎峰度冬”关键阶段，国内煤矿产能利用率有序提升，下游终端补库刚需持续释放，加之寒潮大风频繁封航，即期运力趋紧,综合指数继续上行。11月27日，上海航运交易所发布的中国沿海（散货）综合运价指数报收1200.04点，较上期上涨2.1%。",
-          "score": 62.0
+          "title": "国常会定调！新举措接续落地 资本市场持续回暖有望获支撑",
+          "src": "东方财富",
+          "time": "2026-11-29 00:27:40",
+          "body": "【国常会定调后 资本市场持续回暖有望获支撑】11月27日召开的国务院常务会议研究持续深化资本市场投融资综合改革工作。证监会同日传达学习国常会精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面部署落实。政策端与资金端同向发力，成为观察下一阶段市场运行的重要线索。",
+          "score": 61.5
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-11-28 08:40:15",
-      "rank_score": 39.8
+      "time": "2026-11-29 00:27:40",
+      "rank_score": 39.6
     },
     {
       "eid": "f1e876d954",
@@ -1371,8 +1443,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": "新能源车",
       "topicLabel": "新能源车",
       "merged": false,
@@ -1414,8 +1486,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1521,219 +1593,6 @@
       "rank_score": 39.4
     },
     {
-      "eid": "a08c66126c",
-      "ekey": "摩根士丹利|摩根大通",
-      "kind": "topic_line",
-      "title": "摩根大通看多A股：沪深300指数明年有望站上4800点！高盛、瑞银、大摩也发声",
-      "body": "近日，摩根大通、高盛、瑞银、摩根士丹利等纷纷发声，集体看多中国股市。点位上，摩根大通设定沪深300指数2027年底基准、乐观、悲观情景目标分别为4800点、5600点、3500点。",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "neutral",
-      "sectors": [],
-      "ctypeName": "行业观点",
-      "tier": "T1.5",
-      "score": 61.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "摩根大通看多A股：沪深300指数明年有望站上4800点！高盛、瑞银、大摩也发声",
-          "src": "东方财富",
-          "time": "2026-11-28 16:42:00",
-          "body": "近日，摩根大通、高盛、瑞银、摩根士丹利等纷纷发声，集体看多中国股市。点位上，摩根大通设定沪深300指数2027年底基准、乐观、悲观情景目标分别为4800点、5600点、3500点。",
-          "score": 61.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-11-28 16:42:00",
-      "rank_score": 39.4
-    },
-    {
-      "eid": "b796d1bf55",
-      "ekey": "我国五大银行|球系统重要性银行",
-      "kind": "topic_line",
-      "title": "2026年全球系统重要性银行名单出炉 我国五大银行分组保持不变",
-      "body": "日前，金融稳定理事会（FSB）公布2026年全球系统重要性银行（G-SIB）名单，共计29家机构进入名单，数量与上年保持一致。其中，工商银行、农业银行、中国银行、建设银行、交通银行等5家中资银行进入名单，与2025年保持一致。具体来看，工商银行仍在第三组，对应的附加资本缓冲要求为2.0%；农业银行、中国银行、建设银行在第二组，附加资本缓冲要求均为1.5%；交通银行在第一组，附加资本缓冲要求为1.0%。（证券日报）",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "neutral",
-      "sectors": [
-        "券商/大金融",
-        "农业/种业"
-      ],
-      "ctypeName": "行业观点",
-      "tier": "T2",
-      "score": 61.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "同花顺"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "2026年全球系统重要性银行名单出炉 我国五大银行分组保持不变",
-          "src": "同花顺",
-          "time": "2026-11-28 08:15:00",
-          "body": "日前，金融稳定理事会（FSB）公布2026年全球系统重要性银行（G-SIB）名单，共计29家机构进入名单，数量与上年保持一致。其中，工商银行、农业银行、中国银行、建设银行、交通银行等5家中资银行进入名单，与2025年保持一致。具体来看，工商银行仍在第三组，对应的附加资本缓冲要求为2.0%；农业银行、中国银行、建设银行在第二组，附加资本缓冲要求均为1.5%；交通银行在第一组，附加资本缓冲要求为1.0%。（证券日报）",
-          "score": 61.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-11-28 08:15:00",
-      "rank_score": 39.4
-    },
-    {
-      "eid": "57330ddf9b",
-      "ekey": "国务院|证监会",
-      "kind": "topic_line",
-      "title": "国常会定调后 资本市场持续回暖有望获支撑",
-      "body": "11月27日召开的国务院常务会议研究持续深化资本市场投融资综合改革工作。证监会同日传达学习国常会精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面部署落实。政策端与资金端同向发力，成为观察下一阶段市场运行的重要线索。",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "impact": "neutral",
-      "sectors": [],
-      "ctypeName": "政策发布",
-      "tier": "T1.5",
-      "score": 60.5,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "国常会定调后 资本市场持续回暖有望获支撑",
-          "src": "东方财富",
-          "time": "2026-11-28 22:27:40",
-          "body": "11月27日召开的国务院常务会议研究持续深化资本市场投融资综合改革工作。证监会同日传达学习国常会精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面部署落实。政策端与资金端同向发力，成为观察下一阶段市场运行的重要线索。",
-          "score": 60.5
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-11-28 22:27:40",
-      "rank_score": 39.2
-    },
-    {
-      "eid": "1339279d69",
-      "ekey": "AI落地工况能源多元适配工程机械",
-      "kind": "event_line",
-      "title": "AI落地工况、能源多元适配 工程机械从卖设备转向交付方案",
-      "body": "两年一度的上海宝马展，向来是工程机械行业的景气放大镜。本届bauma CHINA 2026一展双馆、规模再创新高。透过密集的展品与洽谈人流不难发现，中国工程机械的竞争逻辑正在发生深刻转变：比拼重心从硬件参数，转向软硬协同能力；商业模式也从单纯售卖产品，向全周期服务、成套解决方案延伸。",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "impact": "bull",
-      "sectors": [
-        "AI应用/软件",
-        "石油/能源"
-      ],
-      "ctypeName": "政策发布",
-      "tier": "T1.5",
-      "score": 60.5,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": "大模型",
-      "topicLabel": "大模型与 AI 应用",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "AI落地工况、能源多元适配 工程机械从卖设备转向交付方案",
-          "src": "东方财富",
-          "time": "2026-11-28 17:23:00",
-          "body": "两年一度的上海宝马展，向来是工程机械行业的景气放大镜。本届bauma CHINA 2026一展双馆、规模再创新高。透过密集的展品与洽谈人流不难发现，中国工程机械的竞争逻辑正在发生深刻转变：比拼重心从硬件参数，转向软硬协同能力；商业模式也从单纯售卖产品，向全周期服务、成套解决方案延伸。",
-          "score": 60.5
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-11-28 17:23:00",
-      "rank_score": 39.2
-    },
-    {
-      "eid": "431550adb6",
-      "ekey": "DeepSeek#大模型",
-      "kind": "topic_line",
-      "title": "DeepSeek×昇腾950适配再提升：FlashMLA稀疏注意力算子Prefill达98.5%硬件峰值",
-      "body": "没有发布新模型的梁文锋一点也没闲着。近日，DeepSeek在GitHub上更新了FlashMLA的最新优化成果：DeepSeek发布了华为昇腾950 NPU平台上的fused norm+RoPE+attention+RoPE+cast融合算子，同时优化了原有昇腾Prefill、Decoding算子的性能，在Prefill时能够达到425TFlops（98.5%硬件极限），在Decoding时能够达到372TFlops（86.1%硬件极限）。",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "impact": "neutral",
-      "sectors": [
-        "AI应用/软件"
-      ],
-      "ctypeName": "行业观点",
-      "tier": "T1.5",
-      "score": 60.5,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": "大模型",
-      "topicLabel": "大模型与 AI 应用",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "DeepSeek×昇腾950适配再提升：FlashMLA稀疏注意力算子Prefill达98.5%硬件峰值",
-          "src": "东方财富",
-          "time": "2026-11-28 15:34:11",
-          "body": "没有发布新模型的梁文锋一点也没闲着。近日，DeepSeek在GitHub上更新了FlashMLA的最新优化成果：DeepSeek发布了华为昇腾950 NPU平台上的fused norm+RoPE+attention+RoPE+cast融合算子，同时优化了原有昇腾Prefill、Decoding算子的性能，在Prefill时能够达到425TFlops（98.5%硬件极限），在Decoding时能够达到372TFlops（86.1%硬件极限）。",
-          "score": 60.5
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-11-28 15:34:11",
-      "rank_score": 39.2
-    },
-    {
       "eid": "3522cfe794",
       "ekey": "见了中国移动通信",
       "kind": "topic_line",
@@ -1754,8 +1613,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1772,133 +1631,6 @@
       "merge_reasons": [],
       "related": [],
       "time": "2026-11-28 19:03:00",
-      "rank_score": 39.0
-    },
-    {
-      "eid": "d1c54365be",
-      "ekey": "集体跳水万人爆仓资金大规模出逃比",
-      "kind": "event_line",
-      "title": "集体跳水！10万人爆仓！资金大规模出逃 比特币怎么了？",
-      "body": "加密货币市场集体下挫！刚刚过去的24小时内，加密货币市场集体跳水。截至发稿，比特币跌幅超过3%，跌破6万美元关口；以太坊跌超4%，XRP、HYPE、BNB跌超3%，Solana跌2.60%。比特币曾在27日早些时候跟随美国股指期货上涨，但在美股正式开盘后再度承压，走势与美股出现明显分化。",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "bear",
-      "sectors": [],
-      "ctypeName": "市场动作",
-      "tier": "T1.5",
-      "score": 60.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "集体跳水！10万人爆仓！资金大规模出逃 比特币怎么了？",
-          "src": "东方财富",
-          "time": "2026-11-28 17:25:31",
-          "body": "加密货币市场集体下挫！刚刚过去的24小时内，加密货币市场集体跳水。截至发稿，比特币跌幅超过3%，跌破6万美元关口；以太坊跌超4%，XRP、HYPE、BNB跌超3%，Solana跌2.60%。比特币曾在27日早些时候跟随美国股指期货上涨，但在美股正式开盘后再度承压，走势与美股出现明显分化。",
-          "score": 60.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-11-28 17:25:31",
-      "rank_score": 39.0
-    },
-    {
-      "eid": "ef36b864d2",
-      "ekey": "小鹏|小鹏集团#新能源车",
-      "kind": "topic_line",
-      "title": "何小鹏：机器人交付后首年预计实现良好盈利",
-      "body": "11月28日，小鹏集团董事长、CEO何小鹏表示，机器人作为小鹏的生态产品，交付后首年预计实现良好盈利。技术上IRON已实现全身运控与视听感知打通，触觉是主要攻关难点，压力、扭力等触觉能力有望今明两年取得突破，期待明年科技日展示新进展。",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "impact": "bull",
-      "sectors": [
-        "AI应用/软件"
-      ],
-      "ctypeName": "行业观点",
-      "tier": "T1.5",
-      "score": 60.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": "新能源车",
-      "topicLabel": "新能源车",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "何小鹏：机器人交付后首年预计实现良好盈利",
-          "src": "东方财富",
-          "time": "2026-11-28 15:14:00",
-          "body": "11月28日，小鹏集团董事长、CEO何小鹏表示，机器人作为小鹏的生态产品，交付后首年预计实现良好盈利。技术上IRON已实现全身运控与视听感知打通，触觉是主要攻关难点，压力、扭力等触觉能力有望今明两年取得突破，期待明年科技日展示新进展。",
-          "score": 60.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-11-28 15:14:00",
-      "rank_score": 39.0
-    },
-    {
-      "eid": "44987dcb24",
-      "ekey": "上海航交所本周海岬型船运价快速上",
-      "kind": "event_line",
-      "title": "上海航交所：本周海岬型船运价快速上涨 干散货租金指数较大幅度上行",
-      "body": "据上海航交所，本周，本周，国际干散货运输市场三大船型运价整体上涨，尤其海岬型船市场表现强劲，带动远东干散货租金指数较大幅度上涨。分船型来看，海岬型船太平洋市场本周发货人集中出货，船运需求迅速增加，市场可用运力收紧，运价快速涨至10月以来新高。巴拿马型船市场，下半周印尼煤炭货盘增加，市场成交氛围升温，日租金先跌后涨。超灵便型船市场，我国北方钢材出口货盘持续旺盛，市场货多船少，日租金稳中有涨。11月26日，上海航运交易所发布的远东干散货租金指数为2534.34点，较上期上涨11.2%。（新浪财经）",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "bull",
-      "sectors": [
-        "航运/物流"
-      ],
-      "ctypeName": "行业观点",
-      "tier": "T2",
-      "score": 60.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "同花顺"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "上海航交所：本周海岬型船运价快速上涨 干散货租金指数较大幅度上行",
-          "src": "同花顺",
-          "time": "2026-11-28 08:35:03",
-          "body": "据上海航交所，本周，本周，国际干散货运输市场三大船型运价整体上涨，尤其海岬型船市场表现强劲，带动远东干散货租金指数较大幅度上涨。分船型来看，海岬型船太平洋市场本周发货人集中出货，船运需求迅速增加，市场可用运力收紧，运价快速涨至10月以来新高。巴拿马型船市场，下半周印尼煤炭货盘增加，市场成交氛围升温，日租金先跌后涨。超灵便型船市场，我国北方钢材出口货盘持续旺盛，市场货多船少，日租金稳中有涨。11月26日，上海航运交易所发布的远东干散货租金指数为2534.34点，较上期上涨11.2%。（新浪财经）",
-          "score": 60.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-11-28 08:35:03",
       "rank_score": 39.0
     },
     {
@@ -1925,8 +1657,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -2117,6 +1849,50 @@
       "rank_score": 38.6
     },
     {
+      "eid": "af0a5e64f1",
+      "ekey": "AI或已在密码学领域取得重大突破",
+      "kind": "event_line",
+      "title": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
+      "body": "多位顶尖专家认为，前沿人工智能（AI）公司可能已经在密码学领域取得尚未公开的重大突破，而这些突破最快可能在几个月内动摇银行和政府机构的安全基石。",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "impact": "neutral",
+      "sectors": [
+        "AI应用/软件",
+        "券商/大金融"
+      ],
+      "ctypeName": "技术进展",
+      "tier": "T1.5",
+      "score": 58.5,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": "大模型",
+      "topicLabel": "大模型与 AI 应用",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
+          "src": "东方财富",
+          "time": "2026-11-29 04:30:00",
+          "body": "多位顶尖专家认为，前沿人工智能（AI）公司可能已经在密码学领域取得尚未公开的重大突破，而这些突破最快可能在几个月内动摇银行和政府机构的安全基石。",
+          "score": 58.5
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-29 04:30:00",
+      "rank_score": 38.4
+    },
+    {
       "eid": "cefef91be7",
       "ekey": "第批集采月末全国落地上海定额报销",
       "kind": "event_line",
@@ -2139,8 +1915,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": "医药",
       "topicLabel": "医药与生物",
       "merged": false,
@@ -2160,48 +1936,48 @@
       "rank_score": 38.4
     },
     {
-      "eid": "9d3d7330d0",
-      "ekey": "小城智变浙江县域如何长出AI森林",
+      "eid": "947541bd20",
+      "ekey": "大幅提升高速增长数看中国经济肌体",
       "kind": "event_line",
-      "title": "小城“智”变：浙江县域如何长出“AI森林”？",
-      "body": "初冬时节，浙江嘉兴桐乡乌镇的白墙黛瓦间，流淌出独属于江南水乡的静谧。随着2026年世界互联网大会乌镇峰会闭幕，全球宾朋暂别这座千年古镇。而在桐乡的企业家队伍中，“乌镇七子”的说法仍在持续升温。所谓“七子”，指的是福瑞泰克、尚元智行、新生纪、赛那德、数翰科技、大衍科技、芯寒智能这7家科创企业，它们以人工智能为主线，涵盖算力散热、仿真数据、具身智能等领域，展现出“软硬结合、数实融合”的AI创新生态。",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "impact": "neutral",
+      "title": "大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力",
+      "body": "转自：央视新闻 本周 能源、民生、金融等领域 数据陆续发布 从电力交易、绿色装机扩容 到农产品流通提质 再到科技信贷加码 横琴外贸高速增长一组亮眼数据折射出我国经济稳...",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "impact": "bull",
       "sectors": [
-        "AI应用/软件",
-        "半导体/AI芯片",
-        "算力/数据中心"
+        "石油/能源",
+        "券商/大金融",
+        "电力/公用"
       ],
-      "ctypeName": "技术进展",
-      "tier": "T1.5",
+      "ctypeName": "行业观点",
+      "tier": "T2",
       "score": 58.5,
       "heat": 1.0,
       "source_count": 1,
       "sources": [
-        "东方财富"
+        "新浪财经"
       ],
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": "大模型",
-      "topicLabel": "大模型与 AI 应用",
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
       "merged": false,
       "member_count": 1,
       "members": [
         {
-          "title": "小城“智”变：浙江县域如何长出“AI森林”？",
-          "src": "东方财富",
-          "time": "2026-11-28 15:48:40",
-          "body": "初冬时节，浙江嘉兴桐乡乌镇的白墙黛瓦间，流淌出独属于江南水乡的静谧。随着2026年世界互联网大会乌镇峰会闭幕，全球宾朋暂别这座千年古镇。而在桐乡的企业家队伍中，“乌镇七子”的说法仍在持续升温。所谓“七子”，指的是福瑞泰克、尚元智行、新生纪、赛那德、数翰科技、大衍科技、芯寒智能这7家科创企业，它们以人工智能为主线，涵盖算力散热、仿真数据、具身智能等领域，展现出“软硬结合、数实融合”的AI创新生态。",
+          "title": "大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力",
+          "src": "新浪财经",
+          "time": "2026-11-29 06:20:40",
+          "body": "转自：央视新闻 本周 能源、民生、金融等领域 数据陆续发布 从电力交易、绿色装机扩容 到农产品流通提质 再到科技信贷加码 横琴外贸高速增长一组亮眼数据折射出我国经济稳...",
           "score": 58.5
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-11-28 15:48:40",
+      "time": "2026-11-29 06:20:40",
       "rank_score": 38.4
     },
     {
@@ -2418,6 +2194,133 @@
       "rank_score": 37.8
     },
     {
+      "eid": "9ceb8c1e54",
+      "ekey": "国内多家金店金饰价格集体上涨最高",
+      "kind": "event_line",
+      "title": "国内多家金店金饰价格集体上涨，最高报1093元/克",
+      "body": "据同花顺iFinD数据，今日国内黄金饰品价格对比显示，黄金珠宝品牌公布的境内足金首饰价格较昨日集体上涨，最高报1093元/克。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bull",
+      "sectors": [
+        "黄金/贵金属"
+      ],
+      "ctypeName": "海外宏观",
+      "tier": "T2",
+      "score": 57.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "同花顺"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": false,
+      "risingHeat": false,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "国内多家金店金饰价格集体上涨，最高报1093元/克",
+          "src": "同花顺",
+          "time": "2026-11-28 11:00:28",
+          "body": "据同花顺iFinD数据，今日国内黄金饰品价格对比显示，黄金珠宝品牌公布的境内足金首饰价格较昨日集体上涨，最高报1093元/克。",
+          "score": 57.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-28 11:00:28",
+      "rank_score": 37.8
+    },
+    {
+      "eid": "2d74fd5488",
+      "ekey": "新疆油田天然气日产突破万立方米创",
+      "kind": "event_line",
+      "title": "新疆油田天然气日产突破1700万立方米 创历史新高",
+      "body": "转自：财联社【新疆油田天然气日产突破1700万立方米 创历史新高】财联社11月29日电，从中石油获悉，我国西部千万吨级大油田——新疆油田天然气日产量首次突破1700万立方米...",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bull",
+      "sectors": [
+        "石油/能源"
+      ],
+      "ctypeName": "行业观点",
+      "tier": "T2",
+      "score": 56.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "新浪财经"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "新疆油田天然气日产突破1700万立方米 创历史新高",
+          "src": "新浪财经",
+          "time": "2026-11-29 07:18:36",
+          "body": "转自：财联社【新疆油田天然气日产突破1700万立方米 创历史新高】财联社11月29日电，从中石油获悉，我国西部千万吨级大油田——新疆油田天然气日产量首次突破1700万立方米...",
+          "score": 56.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-29 07:18:36",
+      "rank_score": 37.4
+    },
+    {
+      "eid": "cd27d3f86c",
+      "ekey": "有监测记录以来最强超强厄尔尼诺影",
+      "kind": "event_line",
+      "title": "有监测记录以来最强！超强厄尔尼诺影响正加强",
+      "body": "据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。事实上，当前厄尔尼诺已给我国气候带来一定影响。本月上旬，随着第32号台风“查帕卡”在西北太平洋洋面生成，今年台风生成数量创下21世纪以来最高纪录。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "neutral",
+      "sectors": [],
+      "ctypeName": "行业观点",
+      "tier": "T1.5",
+      "score": 55.5,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": false,
+      "risingHeat": false,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "有监测记录以来最强！超强厄尔尼诺影响正加强",
+          "src": "东方财富",
+          "time": "2026-11-28 19:11:02",
+          "body": "据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。事实上，当前厄尔尼诺已给我国气候带来一定影响。本月上旬，随着第32号台风“查帕卡”在西北太平洋洋面生成，今年台风生成数量创下21世纪以来最高纪录。",
+          "score": 55.5
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-28 19:11:02",
+      "rank_score": 37.2
+    },
+    {
       "eid": "47d34d9acf",
       "ekey": "谷歌#AI芯片",
       "kind": "topic_line",
@@ -2463,18 +2366,59 @@
       "rank_score": 37.2
     },
     {
-      "eid": "2be4465777",
-      "ekey": "小米",
-      "kind": "topic_line",
-      "title": "实测三家品牌电视开机仍有广告 小米：我们属于互联网电视，但可协助关闭",
-      "body": "有线电视与IPTV管理规定11月27日起施行，要求开机不得播广告。11月27日、28日三名网友测试家里小米、海信、海尔品牌电视，开机仍有广告。小米客服表示，他们属于互联网OTT电视，客服可根据用户需要协助关闭开机广告，目前没有推出新版本更新开机广告系统的计划。",
-      "dim": "tech",
-      "dimName": "AI 与科技",
+      "eid": "0f0bb8b177",
+      "ekey": "大洗牌世界一二线城市又变了",
+      "kind": "event_line",
+      "title": "大洗牌！2026世界一二线城市又变了",
+      "body": "世界一二线城市，揭榜。在全球300多座入选城市中，中国共有45座城市跻身其中，包括6座Alpha级、17座Beta级、5座Gamma级，以及17座Sufficiency级。",
+      "dim": "risk",
+      "dimName": "市场资金面",
       "impact": "neutral",
       "sectors": [],
       "ctypeName": "行业观点",
       "tier": "T1.5",
-      "score": 55.5,
+      "score": 54.5,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "大洗牌！2026世界一二线城市又变了",
+          "src": "东方财富",
+          "time": "2026-11-29 03:06:31",
+          "body": "世界一二线城市，揭榜。在全球300多座入选城市中，中国共有45座城市跻身其中，包括6座Alpha级、17座Beta级、5座Gamma级，以及17座Sufficiency级。",
+          "score": 54.5
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-29 03:06:31",
+      "rank_score": 36.8
+    },
+    {
+      "eid": "5b06afd969",
+      "ekey": "斯菱智驱具备产品综合参数优化能力",
+      "kind": "event_line",
+      "title": "斯菱智驱：具备产品综合参数优化能力 能够依据行业趋势及客户需求推进定制化研发",
+      "body": "斯菱智驱在投资者关系活动中表示，在高精密零部件产品研发方面，公司依托现有研发平台与技术积累，持续推进技术攻关与产品迭代升级。此外，公司具备产品综合参数优化能力，能够依据行业趋势及客户需求推进定制化研发。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "neutral",
+      "sectors": [],
+      "ctypeName": "行业观点",
+      "tier": "T1.5",
+      "score": 54.5,
       "heat": 1.0,
       "source_count": 1,
       "sources": [
@@ -2491,17 +2435,17 @@
       "member_count": 1,
       "members": [
         {
-          "title": "实测三家品牌电视开机仍有广告 小米：我们属于互联网电视，但可协助关闭",
+          "title": "斯菱智驱：具备产品综合参数优化能力 能够依据行业趋势及客户需求推进定制化研发",
           "src": "东方财富",
-          "time": "2026-11-28 15:51:10",
-          "body": "有线电视与IPTV管理规定11月27日起施行，要求开机不得播广告。11月27日、28日三名网友测试家里小米、海信、海尔品牌电视，开机仍有广告。小米客服表示，他们属于互联网OTT电视，客服可根据用户需要协助关闭开机广告，目前没有推出新版本更新开机广告系统的计划。",
-          "score": 55.5
+          "time": "2026-11-28 21:01:00",
+          "body": "斯菱智驱在投资者关系活动中表示，在高精密零部件产品研发方面，公司依托现有研发平台与技术积累，持续推进技术攻关与产品迭代升级。此外，公司具备产品综合参数优化能力，能够依据行业趋势及客户需求推进定制化研发。",
+          "score": 54.5
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-11-28 15:51:10",
-      "rank_score": 37.2
+      "time": "2026-11-28 21:01:00",
+      "rank_score": 36.8
     },
     {
       "eid": "4e86a9cb9a",
@@ -2524,8 +2468,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -2543,24 +2487,110 @@
       "related": [],
       "time": "2026-11-28 19:37:02",
       "rank_score": 36.8
+    },
+    {
+      "eid": "d66832420a",
+      "ekey": "年能源行业诚信兴商宣传月工作会议",
+      "kind": "event_line",
+      "title": "2026年能源行业“诚信兴商宣传月”工作会议在京召开",
+      "body": "会议强调，当前，能源强国建设持续提速，行业信用建设面临新形势新任务。全行业要切实提高政治站位，从服务“国之大者”的高度认识和谋划信用工作，加快构建“政府引导、市场驱动、企业参与、行业自律、社会共建”的信用新格局。下一阶段，各单位要压实各方责任，不折不扣贯彻落实信用工作决策部署，锚定目标、创新实践，建立完善制度，推动信息共享，拓展信用应用，积极发展信用经济与信用服务市场，全面提升信用建设规范化、精准化、智能化水平，以高质量信用建设助力能源行业高质量发展。（国家能源局）",
+      "dim": "military",
+      "dimName": "军事地缘",
+      "impact": "neutral",
+      "sectors": [
+        "石油/能源"
+      ],
+      "ctypeName": "行业观点",
+      "tier": "T2",
+      "score": 54.5,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "同花顺"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": false,
+      "risingHeat": false,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "2026年能源行业“诚信兴商宣传月”工作会议在京召开",
+          "src": "同花顺",
+          "time": "2026-11-28 09:58:26",
+          "body": "会议强调，当前，能源强国建设持续提速，行业信用建设面临新形势新任务。全行业要切实提高政治站位，从服务“国之大者”的高度认识和谋划信用工作，加快构建“政府引导、市场驱动、企业参与、行业自律、社会共建”的信用新格局。下一阶段，各单位要压实各方责任，不折不扣贯彻落实信用工作决策部署，锚定目标、创新实践，建立完善制度，推动信息共享，拓展信用应用，积极发展信用经济与信用服务市场，全面提升信用建设规范化、精准化、智能化水平，以高质量信用建设助力能源行业高质量发展。（国家能源局）",
+          "score": 54.5
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-28 09:58:26",
+      "rank_score": 36.8
+    },
+    {
+      "eid": "3e682d4f6e",
+      "ekey": "美的集团",
+      "kind": "topic_line",
+      "title": "美的集团：正与美国头部客户联合开发干冷器集装箱解决方案",
+      "body": "就数据中心液冷业务目前发展情况，美的集团11月27日在路演活动上表示，在海外市场拓展方面，公司正积极参与全球AI基础设施产业链合作，持续提升国际市场影响力。2026年10月，公司已出现在英伟达NVIDIA MGX生态参与企业名录中，进一步融入全球AI数据中心产业生态。2026年11月17日至19日，公司首次亮相北美超算及AI基础设施领域重要展会SC26，向北美市场展示模块化预制AIDC冷却解决方案。此外，公司正与美国头部客户联合开发干冷器集装箱解决方案，进一步丰富面向北美市场的产品组合。（证券时报）",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "impact": "bull",
+      "sectors": [
+        "算力/数据中心",
+        "半导体/AI芯片",
+        "AI应用/软件"
+      ],
+      "ctypeName": "技术进展",
+      "tier": "T2",
+      "score": 54.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "同花顺"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": false,
+      "risingHeat": false,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "美的集团：正与美国头部客户联合开发干冷器集装箱解决方案",
+          "src": "同花顺",
+          "time": "2026-11-28 13:03:07",
+          "body": "就数据中心液冷业务目前发展情况，美的集团11月27日在路演活动上表示，在海外市场拓展方面，公司正积极参与全球AI基础设施产业链合作，持续提升国际市场影响力。2026年10月，公司已出现在英伟达NVIDIA MGX生态参与企业名录中，进一步融入全球AI数据中心产业生态。2026年11月17日至19日，公司首次亮相北美超算及AI基础设施领域重要展会SC26，向北美市场展示模块化预制AIDC冷却解决方案。此外，公司正与美国头部客户联合开发干冷器集装箱解决方案，进一步丰富面向北美市场的产品组合。（证券时报）",
+          "score": 54.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-11-28 13:03:07",
+      "rank_score": 36.6
     }
   ],
   "topics": [
     {
       "topic": "大模型",
       "label": "大模型与 AI 应用",
-      "count": 7,
+      "count": 5,
       "sources": [
         "东方财富",
         "同花顺"
       ],
-      "heat": 7.0,
+      "heat": 5.0,
       "eids": [
         "50d3c15d84",
-        "1339279d69",
-        "431550adb6",
         "0ae3481026",
-        "9d3d7330d0",
+        "af0a5e64f1",
         "6781737324",
         "57b76a0ddf"
       ],
@@ -2610,93 +2640,6 @@
           "rank_score": 39.4
         },
         {
-          "eid": "1339279d69",
-          "ekey": "AI落地工况能源多元适配工程机械",
-          "kind": "event_line",
-          "title": "AI落地工况、能源多元适配 工程机械从卖设备转向交付方案",
-          "body": "两年一度的上海宝马展，向来是工程机械行业的景气放大镜。本届bauma CHINA 2026一展双馆、规模再创新高。透过密集的展品与洽谈人流不难发现，中国工程机械的竞争逻辑正在发生深刻转变：比拼重心从硬件参数，转向软硬协同能力；商业模式也从单纯售卖产品，向全周期服务、成套解决方案延伸。",
-          "dim": "tech",
-          "dimName": "AI 与科技",
-          "impact": "bull",
-          "sectors": [
-            "AI应用/软件",
-            "石油/能源"
-          ],
-          "ctypeName": "政策发布",
-          "tier": "T1.5",
-          "score": 60.5,
-          "heat": 1.0,
-          "source_count": 1,
-          "sources": [
-            "东方财富"
-          ],
-          "isNew": true,
-          "isRising": false,
-          "heat_delta": 0.0,
-          "fresh6h": false,
-          "risingHeat": false,
-          "topic": "大模型",
-          "topicLabel": "大模型与 AI 应用",
-          "merged": false,
-          "member_count": 1,
-          "members": [
-            {
-              "title": "AI落地工况、能源多元适配 工程机械从卖设备转向交付方案",
-              "src": "东方财富",
-              "time": "2026-11-28 17:23:00",
-              "body": "两年一度的上海宝马展，向来是工程机械行业的景气放大镜。本届bauma CHINA 2026一展双馆、规模再创新高。透过密集的展品与洽谈人流不难发现，中国工程机械的竞争逻辑正在发生深刻转变：比拼重心从硬件参数，转向软硬协同能力；商业模式也从单纯售卖产品，向全周期服务、成套解决方案延伸。",
-              "score": 60.5
-            }
-          ],
-          "merge_reasons": [],
-          "related": [],
-          "time": "2026-11-28 17:23:00",
-          "rank_score": 39.2
-        },
-        {
-          "eid": "431550adb6",
-          "ekey": "DeepSeek#大模型",
-          "kind": "topic_line",
-          "title": "DeepSeek×昇腾950适配再提升：FlashMLA稀疏注意力算子Prefill达98.5%硬件峰值",
-          "body": "没有发布新模型的梁文锋一点也没闲着。近日，DeepSeek在GitHub上更新了FlashMLA的最新优化成果：DeepSeek发布了华为昇腾950 NPU平台上的fused norm+RoPE+attention+RoPE+cast融合算子，同时优化了原有昇腾Prefill、Decoding算子的性能，在Prefill时能够达到425TFlops（98.5%硬件极限），在Decoding时能够达到372TFlops（86.1%硬件极限）。",
-          "dim": "tech",
-          "dimName": "AI 与科技",
-          "impact": "neutral",
-          "sectors": [
-            "AI应用/软件"
-          ],
-          "ctypeName": "行业观点",
-          "tier": "T1.5",
-          "score": 60.5,
-          "heat": 1.0,
-          "source_count": 1,
-          "sources": [
-            "东方财富"
-          ],
-          "isNew": true,
-          "isRising": false,
-          "heat_delta": 0.0,
-          "fresh6h": false,
-          "risingHeat": false,
-          "topic": "大模型",
-          "topicLabel": "大模型与 AI 应用",
-          "merged": false,
-          "member_count": 1,
-          "members": [
-            {
-              "title": "DeepSeek×昇腾950适配再提升：FlashMLA稀疏注意力算子Prefill达98.5%硬件峰值",
-              "src": "东方财富",
-              "time": "2026-11-28 15:34:11",
-              "body": "没有发布新模型的梁文锋一点也没闲着。近日，DeepSeek在GitHub上更新了FlashMLA的最新优化成果：DeepSeek发布了华为昇腾950 NPU平台上的fused norm+RoPE+attention+RoPE+cast融合算子，同时优化了原有昇腾Prefill、Decoding算子的性能，在Prefill时能够达到425TFlops（98.5%硬件极限），在Decoding时能够达到372TFlops（86.1%硬件极限）。",
-              "score": 60.5
-            }
-          ],
-          "merge_reasons": [],
-          "related": [],
-          "time": "2026-11-28 15:34:11",
-          "rank_score": 39.2
-        },
-        {
           "eid": "0ae3481026",
           "ekey": "关于开展网络#大模型",
           "kind": "topic_line",
@@ -2740,18 +2683,17 @@
           "rank_score": 38.6
         },
         {
-          "eid": "9d3d7330d0",
-          "ekey": "小城智变浙江县域如何长出AI森林",
+          "eid": "af0a5e64f1",
+          "ekey": "AI或已在密码学领域取得重大突破",
           "kind": "event_line",
-          "title": "小城“智”变：浙江县域如何长出“AI森林”？",
-          "body": "初冬时节，浙江嘉兴桐乡乌镇的白墙黛瓦间，流淌出独属于江南水乡的静谧。随着2026年世界互联网大会乌镇峰会闭幕，全球宾朋暂别这座千年古镇。而在桐乡的企业家队伍中，“乌镇七子”的说法仍在持续升温。所谓“七子”，指的是福瑞泰克、尚元智行、新生纪、赛那德、数翰科技、大衍科技、芯寒智能这7家科创企业，它们以人工智能为主线，涵盖算力散热、仿真数据、具身智能等领域，展现出“软硬结合、数实融合”的AI创新生态。",
+          "title": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
+          "body": "多位顶尖专家认为，前沿人工智能（AI）公司可能已经在密码学领域取得尚未公开的重大突破，而这些突破最快可能在几个月内动摇银行和政府机构的安全基石。",
           "dim": "tech",
           "dimName": "AI 与科技",
           "impact": "neutral",
           "sectors": [
             "AI应用/软件",
-            "半导体/AI芯片",
-            "算力/数据中心"
+            "券商/大金融"
           ],
           "ctypeName": "技术进展",
           "tier": "T1.5",
@@ -2764,24 +2706,24 @@
           "isNew": true,
           "isRising": false,
           "heat_delta": 0.0,
-          "fresh6h": false,
-          "risingHeat": false,
+          "fresh6h": true,
+          "risingHeat": true,
           "topic": "大模型",
           "topicLabel": "大模型与 AI 应用",
           "merged": false,
           "member_count": 1,
           "members": [
             {
-              "title": "小城“智”变：浙江县域如何长出“AI森林”？",
+              "title": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
               "src": "东方财富",
-              "time": "2026-11-28 15:48:40",
-              "body": "初冬时节，浙江嘉兴桐乡乌镇的白墙黛瓦间，流淌出独属于江南水乡的静谧。随着2026年世界互联网大会乌镇峰会闭幕，全球宾朋暂别这座千年古镇。而在桐乡的企业家队伍中，“乌镇七子”的说法仍在持续升温。所谓“七子”，指的是福瑞泰克、尚元智行、新生纪、赛那德、数翰科技、大衍科技、芯寒智能这7家科创企业，它们以人工智能为主线，涵盖算力散热、仿真数据、具身智能等领域，展现出“软硬结合、数实融合”的AI创新生态。",
+              "time": "2026-11-29 04:30:00",
+              "body": "多位顶尖专家认为，前沿人工智能（AI）公司可能已经在密码学领域取得尚未公开的重大突破，而这些突破最快可能在几个月内动摇银行和政府机构的安全基石。",
               "score": 58.5
             }
           ],
           "merge_reasons": [],
           "related": [],
-          "time": "2026-11-28 15:48:40",
+          "time": "2026-11-29 04:30:00",
           "rank_score": 38.4
         },
         {
@@ -2875,18 +2817,17 @@
     {
       "topic": "新能源车",
       "label": "新能源车",
-      "count": 5,
+      "count": 4,
       "sources": [
         "东方财富",
         "同花顺"
       ],
-      "heat": 5.0,
+      "heat": 4.0,
       "eids": [
         "0279e15354",
         "d02fa6e401",
-        "a936b03902",
-        "f1e876d954",
-        "ef36b864d2"
+        "1a9d9526e4",
+        "f1e876d954"
       ],
       "lead": "崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%",
       "events": [
@@ -2980,21 +2921,21 @@
           "rank_score": 43.4
         },
         {
-          "eid": "a936b03902",
-          "ekey": "岚图汽车|经理蒋焘接受证券#新能源车",
-          "kind": "topic_line",
-          "title": "岚图汽车蒋焘：明年车市或处于收缩状态，公司已做充分准备",
-          "body": "正在进行的广州车展期间，岚图汽车总经理蒋焘接受证券时报记者在内的媒体采访时表示，车企和经销商对明年上半年以及全年市场预期，有一些偏保守的判断。总体来看，大家普遍觉得明年的销量可能处于收缩状态。",
-          "dim": "risk",
-          "dimName": "市场资金面",
-          "impact": "neutral",
+          "eid": "1a9d9526e4",
+          "ekey": "黄金销量暴增水贝商户人多到挤不进",
+          "kind": "event_line",
+          "title": "黄金销量暴增！水贝商户：人多到挤不进来",
+          "body": "自今年9月以来，国际黄金价格已经连续3个月震荡下行。本周三（25日），现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025年9月以来新低。金价回调，消费者购金热情明显上涨。记者在深圳水贝市场走访中发现，有金店销量增长50%，周末店里人多到挤不进来。",
+          "dim": "economic",
+          "dimName": "宏观经济/政策",
+          "impact": "bull",
           "sectors": [
-            "券商/大金融",
-            "汽车/智能驾驶"
+            "黄金/贵金属",
+            "消费/白酒"
           ],
-          "ctypeName": "行业观点",
+          "ctypeName": "海外宏观",
           "tier": "T1.5",
-          "score": 65.0,
+          "score": 64.0,
           "heat": 1.0,
           "source_count": 1,
           "sources": [
@@ -3011,17 +2952,17 @@
           "member_count": 1,
           "members": [
             {
-              "title": "岚图汽车蒋焘：明年车市或处于收缩状态，公司已做充分准备",
+              "title": "黄金销量暴增！水贝商户：人多到挤不进来",
               "src": "东方财富",
-              "time": "2026-11-28 15:11:00",
-              "body": "正在进行的广州车展期间，岚图汽车总经理蒋焘接受证券时报记者在内的媒体采访时表示，车企和经销商对明年上半年以及全年市场预期，有一些偏保守的判断。总体来看，大家普遍觉得明年的销量可能处于收缩状态。",
-              "score": 65.0
+              "time": "2026-11-29 01:27:58",
+              "body": "自今年9月以来，国际黄金价格已经连续3个月震荡下行。本周三（25日），现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025年9月以来新低。金价回调，消费者购金热情明显上涨。记者在深圳水贝市场走访中发现，有金店销量增长50%，周末店里人多到挤不进来。",
+              "score": 64.0
             }
           ],
           "merge_reasons": [],
           "related": [],
-          "time": "2026-11-28 15:11:00",
-          "rank_score": 41.0
+          "time": "2026-11-29 01:27:58",
+          "rank_score": 40.6
         },
         {
           "eid": "f1e876d954",
@@ -3048,8 +2989,8 @@
           "isNew": true,
           "isRising": false,
           "heat_delta": 0.0,
-          "fresh6h": true,
-          "risingHeat": true,
+          "fresh6h": false,
+          "risingHeat": false,
           "topic": "新能源车",
           "topicLabel": "新能源车",
           "merged": false,
@@ -3067,59 +3008,16 @@
           "related": [],
           "time": "2026-11-29 00:12:34",
           "rank_score": 39.6
-        },
-        {
-          "eid": "ef36b864d2",
-          "ekey": "小鹏|小鹏集团#新能源车",
-          "kind": "topic_line",
-          "title": "何小鹏：机器人交付后首年预计实现良好盈利",
-          "body": "11月28日，小鹏集团董事长、CEO何小鹏表示，机器人作为小鹏的生态产品，交付后首年预计实现良好盈利。技术上IRON已实现全身运控与视听感知打通，触觉是主要攻关难点，压力、扭力等触觉能力有望今明两年取得突破，期待明年科技日展示新进展。",
-          "dim": "tech",
-          "dimName": "AI 与科技",
-          "impact": "bull",
-          "sectors": [
-            "AI应用/软件"
-          ],
-          "ctypeName": "行业观点",
-          "tier": "T1.5",
-          "score": 60.0,
-          "heat": 1.0,
-          "source_count": 1,
-          "sources": [
-            "东方财富"
-          ],
-          "isNew": true,
-          "isRising": false,
-          "heat_delta": 0.0,
-          "fresh6h": false,
-          "risingHeat": false,
-          "topic": "新能源车",
-          "topicLabel": "新能源车",
-          "merged": false,
-          "member_count": 1,
-          "members": [
-            {
-              "title": "何小鹏：机器人交付后首年预计实现良好盈利",
-              "src": "东方财富",
-              "time": "2026-11-28 15:14:00",
-              "body": "11月28日，小鹏集团董事长、CEO何小鹏表示，机器人作为小鹏的生态产品，交付后首年预计实现良好盈利。技术上IRON已实现全身运控与视听感知打通，触觉是主要攻关难点，压力、扭力等触觉能力有望今明两年取得突破，期待明年科技日展示新进展。",
-              "score": 60.0
-            }
-          ],
-          "merge_reasons": [],
-          "related": [],
-          "time": "2026-11-28 15:14:00",
-          "rank_score": 39.0
         }
       ]
     }
   ],
   "stat": {
     "input_articles": 60,
-    "events": 59,
-    "merged_away": 1,
-    "redundancy": 1.02,
-    "multi_source_events": 1,
+    "events": 60,
+    "merged_away": 0,
+    "redundancy": 1.0,
+    "multi_source_events": 0,
     "roundup_articles": 0,
     "story_links": 0,
     "method": "rule_based",
