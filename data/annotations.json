@@ -1,16 +1,11 @@
 {
-  "Marvisak/VIctory": {
-    "name": "An attempt at running GTA VI on PC",
-    "tag": "其他",
-    "auto": true
-  },
   "trustno1-coder/VIctory-NVIDIA": {
     "name": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
     "tag": "其他",
     "auto": true
   },
-  "4lwayz/portwatch-vi": {
-    "name": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+  "Marvisak/VIctory": {
+    "name": "An attempt at running GTA VI on PC",
     "tag": "其他",
     "auto": true
   },
@@ -20,8 +15,13 @@
     "auto": true
   },
   "nexu-io/opengame": {
-    "name": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+    "name": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
     "tag": "AI Agent",
+    "auto": true
+  },
+  "gary23w/f-ck_data_brokers": {
+    "name": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "tag": "开发工具",
     "auto": true
   },
   "Reukix/Reloc": {
@@ -39,16 +39,6 @@
     "tag": "开发工具",
     "auto": true
   },
-  "Codelab781/windows-clipboard-sync-manager": {
-    "name": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
-    "tag": "开发工具",
-    "auto": true
-  },
-  "fxceless/victory-fork": {
-    "name": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-    "tag": "其他",
-    "auto": true
-  },
   "hollow-445/windows-keyboard-manager": {
     "name": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
     "tag": "其他",
@@ -59,23 +49,13 @@
     "tag": "开发工具",
     "auto": true
   },
-  "EL4CTEO/fast-anything": {
-    "name": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "riveran0226/windows-explorer-blur-mica": {
-    "name": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
-    "tag": "其他",
-    "auto": true
-  },
   "mist-8659/windows-mouse-keyboard-sharing-kvm": {
     "name": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
     "tag": "开发工具",
     "auto": true
   },
-  "ProjectLeonida/mandy": {
-    "name": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+  "riveran0226/windows-explorer-blur-mica": {
+    "name": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
     "tag": "其他",
     "auto": true
   },
@@ -84,9 +64,9 @@
     "tag": "开发工具",
     "auto": true
   },
-  "gary23w/f-ck_data_brokers": {
-    "name": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-    "tag": "开发工具",
+  "fxceless/victory-fork": {
+    "name": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+    "tag": "其他",
     "auto": true
   },
   "nocta1554/windows-video-downloader-gui": {
@@ -97,6 +77,26 @@
   "Loris-593/notebook-fan-control-windows": {
     "name": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
     "tag": "资源合集",
+    "auto": true
+  },
+  "ProjectLeonida/mandy": {
+    "name": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+    "tag": "其他",
+    "auto": true
+  },
+  "leaf7684/windows-modern-media-player": {
+    "name": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+    "tag": "开发工具",
+    "auto": true
+  },
+  "Red2076-arch/waifu2x-image-upscaler-windows": {
+    "name": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+    "tag": "创意/AI生成",
+    "auto": true
+  },
+  "Ash793318/windows-hardware-monitor": {
+    "name": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
+    "tag": "其他",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -161,14 +161,14 @@
     "name": "一个菜单栏工具，统一管理各家 AI 模型：让 Codex 跑 DeepSeek、Claude Code 跑 Kimi",
     "tag": "开发工具"
   },
-  "anywhere-labs/dsh-desktop": {
-    "name": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "vorssaint/vorssaint-utils": {
     "name": "Free and open-source macOS menu bar toolkit.",
     "tag": "其他",
+    "auto": true
+  },
+  "anywhere-labs/dsh-desktop": {
+    "name": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
+    "tag": "AI Agent",
     "auto": true
   },
   "NandhaKishorM/laya": {
@@ -206,26 +206,34 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "freeCodeCamp/freeCodeCamp": {
+    "name": "免费学编程的课程与代码库",
+    "tag": "学习资源"
+  },
+  "EbookFoundation/free-programming-books": {
+    "name": ":books: Freely available programming books",
+    "tag": "资源合集",
+    "auto": true
+  },
   "openclaw/openclaw": {
     "name": "跨平台通用 AI 助手，主打「真能干活」",
     "tag": "AI Agent"
   },
-  "awesome-selfhosted/awesome-selfhosted": {
-    "name": "可自托管的开源网络服务清单",
-    "tag": "资源合集"
-  },
-  "vinta/awesome-python": {
-    "name": "Python 工具大全：想做 X，该用哪个库",
-    "tag": "资源合集"
+  "nilbuild/developer-roadmap": {
+    "name": "开发者成长路线图，各技术方向该学什么一目了然",
+    "tag": "学习资源"
   },
   "mattpocock/skills": {
     "name": "一线工程师的真实 Agent 技能库",
     "tag": "Agent Skill"
   },
-  "obra/superpowers": {
-    "name": "An agentic skills framework & software development methodology that works.",
-    "tag": "AI Agent",
-    "auto": true
+  "affaan-m/ECC": {
+    "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
+    "tag": "AI Agent"
+  },
+  "practical-tutorials/project-based-learning": {
+    "name": "通过做项目来学编程的教程合集",
+    "tag": "学习资源"
   },
   "NousResearch/hermes-agent": {
     "name": "随你一起成长的 Agent",
@@ -235,14 +243,8 @@
     "name": "Linux 内核源码",
     "tag": "操作系统"
   },
-  "anomalyco/opencode": {
-    "name": "The open source coding agent.",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "firecrawl/firecrawl": {
-    "name": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-    "tag": "AI Agent",
-    "auto": true
+  "react/react": {
+    "name": "React 前端框架源码",
+    "tag": "前端框架"
   }
 }
