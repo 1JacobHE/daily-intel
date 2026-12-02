@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 08:00",
+  "generated_at": "2026-12-02 08:00",
   "days_covered": [
     "2026-09-30",
     "2026-10-01",
@@ -42,21 +42,22 @@
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
-  "events_tracked": 2006,
-  "multi_day_events": 104,
+  "events_tracked": 2046,
+  "multi_day_events": 107,
   "timelines": [
     {
       "ekey": "英伟达#AI芯片",
       "kind": "topic_line",
-      "title": "英伟达股价翻红 此前一度下跌2%",
+      "title": "英伟达CFO克雷斯喊话新云服务商：世界需要你们",
       "topic": "AI芯片",
       "topicLabel": null,
       "dim": null,
-      "days": 18,
+      "days": 19,
       "first_seen": "2026-10-03",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-02",
       "heat_latest": 1.0,
       "heat_peak": 2.0,
       "trend": "flat",
@@ -240,6 +241,214 @@
           "impact": null,
           "sectors": [],
           "eid": "22fa1242af"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "深夜暴涨超28%！重大合作刚刚公布！涉及英伟达",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "22fa1242af"
+        }
+      ]
+    },
+    {
+      "ekey": "美联储#全球债市",
+      "kind": "topic_line",
+      "title": "美联储12月加息25个基点的概率为88.9%",
+      "topic": "美联储利率",
+      "topicLabel": null,
+      "dim": "宏观经济/政策",
+      "days": 18,
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 2.0,
+      "trend": "up",
+      "series": [
+        {
+          "date": "2026-10-01",
+          "heat": 0.6,
+          "title": "美联储卡什卡利：我推测9月的美国2年期国债收益率为略高于4%",
+          "source_count": 1,
+          "sources": [
+            "未知"
+          ],
+          "impact": "neutral",
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-06",
+          "heat": 1.0,
+          "title": "美联储12月加息25个基点的概率为70.9%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-12",
+          "heat": 1.0,
+          "title": "美联储12月加息50个基点的概率为10.4%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-13",
+          "heat": 1.0,
+          "title": "美联储12月加息50个基点的概率为15.3%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-14",
+          "heat": 1.0,
+          "title": "美联储公布了11月至12月的短期国债购买计划",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-16",
+          "heat": 1.0,
+          "title": "CME“美联储观察”：美联储12月加息25个基点的概率为95%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-18",
+          "heat": 1.0,
+          "title": "美联储12月加息25个基点的概率为96.8%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-19",
+          "heat": 1.0,
+          "title": "美联储12月加息25个基点的概率为92.7%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-20",
+          "heat": 1.0,
+          "title": "美联储12月加息25个基点的概率为96.4%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-21",
+          "heat": 1.0,
+          "title": "OIS合约不再充分反映美联储12月加息25个基点",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-23",
+          "heat": 1.0,
+          "title": "CME“美联储观察”：美联储12月加息25个基点的概率为91.4%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-24",
+          "heat": 1.0,
+          "title": "美联储12月加息25个基点的概率为95.9%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-25",
+          "heat": 2.0,
+          "title": "CME“美联储观察”数据显示 美联储12月加息25个基点的概率为97.4%",
+          "source_count": 2,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-26",
+          "heat": 1.0,
+          "title": "美联储12月加息25个基点的概率为97.2%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-27",
+          "heat": 1.0,
+          "title": "美联储12月加息25个基点的概率为97.4%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-11-30",
+          "heat": 1.0,
+          "title": "美联储12月加息25个基点的概率为98.9%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-12-01",
+          "heat": 1.0,
+          "title": "美联储12月加息25个基点的概率为94.1%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "美联储12月加息25个基点的概率为88.9%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
         }
       ]
     },
@@ -432,190 +641,138 @@
       ]
     },
     {
-      "ekey": "美联储#全球债市",
+      "ekey": "Anthropic",
       "kind": "topic_line",
-      "title": "美联储12月加息25个基点的概率为94.1%",
-      "topic": "美联储利率",
+      "title": "Anthropic 离职研究员：阿莫迪和奥尔特曼不妨坐下来好好谈谈",
+      "topic": null,
       "topicLabel": null,
-      "dim": "宏观经济/政策",
-      "days": 17,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-12-01",
+      "dim": null,
+      "days": 12,
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-12-02",
       "heat_latest": 1.0,
       "heat_peak": 2.0,
-      "trend": "up",
+      "trend": "flat",
       "series": [
         {
-          "date": "2026-10-01",
-          "heat": 0.6,
-          "title": "美联储卡什卡利：我推测9月的美国2年期国债收益率为略高于4%",
-          "source_count": 1,
-          "sources": [
-            "未知"
-          ],
-          "impact": "neutral",
-          "sectors": [],
-          "eid": "eb17075540"
-        },
-        {
-          "date": "2026-11-06",
+          "date": "2026-11-10",
           "heat": 1.0,
-          "title": "美联储12月加息25个基点的概率为70.9%",
+          "title": "Anthropic将冲刺下周IPO",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "eb17075540"
+          "eid": "f431db65ce"
         },
         {
           "date": "2026-11-12",
           "heat": 1.0,
-          "title": "美联储12月加息50个基点的概率为10.4%",
+          "title": "Anthropic的承销商正考虑将此次IPO的估值目标上调至最低1.5万亿美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "eb17075540"
+          "eid": "f431db65ce"
         },
         {
           "date": "2026-11-13",
           "heat": 1.0,
-          "title": "美联储12月加息50个基点的概率为15.3%",
+          "title": "Anthropic IPO认购需求约为发行规模的6倍，拟募资最高644亿美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "eb17075540"
-        },
-        {
-          "date": "2026-11-14",
-          "heat": 1.0,
-          "title": "美联储公布了11月至12月的短期国债购买计划",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "eb17075540"
-        },
-        {
-          "date": "2026-11-16",
-          "heat": 1.0,
-          "title": "CME“美联储观察”：美联储12月加息25个基点的概率为95%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "eb17075540"
-        },
-        {
-          "date": "2026-11-18",
-          "heat": 1.0,
-          "title": "美联储12月加息25个基点的概率为96.8%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "eb17075540"
+          "eid": "f431db65ce"
         },
         {
           "date": "2026-11-19",
           "heat": 1.0,
-          "title": "美联储12月加息25个基点的概率为92.7%",
+          "title": "Anthropic IPO扩大规模后发行了9.796亿股股票 募资813.1亿美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "eb17075540"
+          "eid": "f431db65ce"
         },
         {
           "date": "2026-11-20",
-          "heat": 1.0,
-          "title": "美联储12月加息25个基点的概率为96.4%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "eb17075540"
-        },
-        {
-          "date": "2026-11-21",
-          "heat": 1.0,
-          "title": "OIS合约不再充分反映美联储12月加息25个基点",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "eb17075540"
-        },
-        {
-          "date": "2026-11-23",
-          "heat": 1.0,
-          "title": "CME“美联储观察”：美联储12月加息25个基点的概率为91.4%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "eb17075540"
-        },
-        {
-          "date": "2026-11-24",
-          "heat": 1.0,
-          "title": "美联储12月加息25个基点的概率为95.9%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "eb17075540"
-        },
-        {
-          "date": "2026-11-25",
           "heat": 2.0,
-          "title": "CME“美联储观察”数据显示 美联储12月加息25个基点的概率为97.4%",
+          "title": "美三大股指高开低走均跌超2% Anthropic首秀市值站上1.27万亿美元",
           "source_count": 2,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "eb17075540"
+          "eid": "f431db65ce"
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-11-21",
           "heat": 1.0,
-          "title": "美联储12月加息25个基点的概率为97.2%",
+          "title": "Anthropic较早些时候的低点有所反弹 最新下跌10%",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "eb17075540"
+          "eid": "f431db65ce"
+        },
+        {
+          "date": "2026-11-24",
+          "heat": 1.0,
+          "title": "Anthropic首席执行官Amodei以每股83美元的价格出售340万股股票",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f431db65ce"
+        },
+        {
+          "date": "2026-11-25",
+          "heat": 1.0,
+          "title": "Anthropic推出桌面新功能 Claude生成内容可一键变身独立软件",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f431db65ce"
         },
         {
           "date": "2026-11-27",
           "heat": 1.0,
-          "title": "美联储12月加息25个基点的概率为97.4%",
+          "title": "史上最大IPO四天破发意味着什么",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "eb17075540"
+          "eid": "f431db65ce"
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-11-28",
           "heat": 1.0,
-          "title": "美联储12月加息25个基点的概率为98.9%",
+          "title": "Anthropic股价涨逾8%",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "eb17075540"
+          "eid": "f431db65ce"
         },
         {
           "date": "2026-12-01",
           "heat": 1.0,
-          "title": "美联储12月加息25个基点的概率为94.1%",
+          "title": "密码学专家小组CIRG：Anthropic新算法尚不足以威胁现行后量子密码标准",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "eb17075540"
+          "eid": "f431db65ce"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "Anthropic 离职研究员：阿莫迪和奥尔特曼不妨坐下来好好谈谈",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f431db65ce"
         }
       ]
     },
@@ -754,132 +911,6 @@
           "impact": null,
           "sectors": [],
           "eid": "2b0f197ca2"
-        }
-      ]
-    },
-    {
-      "ekey": "Anthropic",
-      "kind": "topic_line",
-      "title": "密码学专家小组CIRG：Anthropic新算法尚不足以威胁现行后量子密码标准",
-      "topic": null,
-      "topicLabel": null,
-      "dim": null,
-      "days": 11,
-      "first_seen": "2026-11-10",
-      "last_seen": "2026-12-01",
-      "heat_latest": 1.0,
-      "heat_peak": 2.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-11-10",
-          "heat": 1.0,
-          "title": "Anthropic将冲刺下周IPO",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f431db65ce"
-        },
-        {
-          "date": "2026-11-12",
-          "heat": 1.0,
-          "title": "Anthropic的承销商正考虑将此次IPO的估值目标上调至最低1.5万亿美元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f431db65ce"
-        },
-        {
-          "date": "2026-11-13",
-          "heat": 1.0,
-          "title": "Anthropic IPO认购需求约为发行规模的6倍，拟募资最高644亿美元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f431db65ce"
-        },
-        {
-          "date": "2026-11-19",
-          "heat": 1.0,
-          "title": "Anthropic IPO扩大规模后发行了9.796亿股股票 募资813.1亿美元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f431db65ce"
-        },
-        {
-          "date": "2026-11-20",
-          "heat": 2.0,
-          "title": "美三大股指高开低走均跌超2% Anthropic首秀市值站上1.27万亿美元",
-          "source_count": 2,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f431db65ce"
-        },
-        {
-          "date": "2026-11-21",
-          "heat": 1.0,
-          "title": "Anthropic较早些时候的低点有所反弹 最新下跌10%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f431db65ce"
-        },
-        {
-          "date": "2026-11-24",
-          "heat": 1.0,
-          "title": "Anthropic首席执行官Amodei以每股83美元的价格出售340万股股票",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f431db65ce"
-        },
-        {
-          "date": "2026-11-25",
-          "heat": 1.0,
-          "title": "Anthropic推出桌面新功能 Claude生成内容可一键变身独立软件",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f431db65ce"
-        },
-        {
-          "date": "2026-11-27",
-          "heat": 1.0,
-          "title": "史上最大IPO四天破发意味着什么",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f431db65ce"
-        },
-        {
-          "date": "2026-11-28",
-          "heat": 1.0,
-          "title": "Anthropic股价涨逾8%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f431db65ce"
-        },
-        {
-          "date": "2026-12-01",
-          "heat": 1.0,
-          "title": "密码学专家小组CIRG：Anthropic新算法尚不足以威胁现行后量子密码标准",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f431db65ce"
         }
       ]
     },
@@ -1707,6 +1738,92 @@
       ]
     },
     {
+      "ekey": "苹果",
+      "kind": "topic_line",
+      "title": "苹果CEO特努斯悼念巴菲特：他是我们所有人向往成为的那种领导者",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 7,
+      "first_seen": "2026-10-06",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-10-06",
+          "heat": 1.0,
+          "title": "乔布斯逝世15周年 特努斯、库克发文缅怀",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e6803e21b9"
+        },
+        {
+          "date": "2026-10-07",
+          "heat": 1.0,
+          "title": "苹果将于北京时间11月3日公布第四财季财报 财报电话会将于11月3日上午6时举行",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e6803e21b9"
+        },
+        {
+          "date": "2026-10-11",
+          "heat": 1.0,
+          "title": "卸任CEO后 苹果董事长库克再度到访中国",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e6803e21b9"
+        },
+        {
+          "date": "2026-11-04",
+          "heat": 1.0,
+          "title": "伯恩斯坦上调苹果目标价",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e6803e21b9"
+        },
+        {
+          "date": "2026-11-10",
+          "heat": 1.0,
+          "title": "苹果：完成75亿美元债券发行",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e6803e21b9"
+        },
+        {
+          "date": "2026-11-28",
+          "heat": 1.0,
+          "title": "苹果在智利反垄断案中面临逾8000万美元罚款",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e6803e21b9"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "苹果CEO特努斯悼念巴菲特：他是我们所有人向往成为的那种领导者",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e6803e21b9"
+        }
+      ]
+    },
+    {
       "ekey": "英伟达",
       "kind": "topic_line",
       "title": "周四你需要知道的隔夜全球要闻",
@@ -2028,78 +2145,78 @@
       ]
     },
     {
-      "ekey": "苹果",
+      "ekey": "美联储",
       "kind": "topic_line",
-      "title": "苹果在智利反垄断案中面临逾8000万美元罚款",
+      "title": "期货早报：霍尔木兹海峡两油轮触雷爆炸 国际油价飙升近5% 瑞银下调明后两年黄金目标价",
       "topic": null,
       "topicLabel": null,
       "dim": null,
       "days": 6,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-11-28",
+      "first_seen": "2026-10-07",
+      "last_seen": "2026-12-02",
       "heat_latest": 1.0,
       "heat_peak": 1.0,
       "trend": "flat",
       "series": [
         {
-          "date": "2026-10-06",
-          "heat": 1.0,
-          "title": "乔布斯逝世15周年 特努斯、库克发文缅怀",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "e6803e21b9"
-        },
-        {
           "date": "2026-10-07",
           "heat": 1.0,
-          "title": "苹果将于北京时间11月3日公布第四财季财报 财报电话会将于11月3日上午6时举行",
+          "title": "周三（10月7日）重点关注财经事件和经济数据",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "e6803e21b9"
+          "eid": "0658b81a91"
         },
         {
-          "date": "2026-10-11",
+          "date": "2026-11-13",
           "heat": 1.0,
-          "title": "卸任CEO后 苹果董事长库克再度到访中国",
+          "title": "金价再度跌破3900美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "e6803e21b9"
+          "eid": "0658b81a91"
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-11-20",
           "heat": 1.0,
-          "title": "伯恩斯坦上调苹果目标价",
+          "title": "有色大跌 专家谈后市演绎",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "e6803e21b9"
+          "eid": "0658b81a91"
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-23",
           "heat": 1.0,
-          "title": "苹果：完成75亿美元债券发行",
+          "title": "强势美元“冲击波”再起",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "e6803e21b9"
+          "eid": "0658b81a91"
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-25",
           "heat": 1.0,
-          "title": "苹果在智利反垄断案中面临逾8000万美元罚款",
+          "title": "南向资金11月恢复净流入态势 机构建言红利为底等待布局时机",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "e6803e21b9"
+          "eid": "0658b81a91"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "期货早报：霍尔木兹海峡两油轮触雷爆炸 国际油价飙升近5% 瑞银下调明后两年黄金目标价",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "0658b81a91"
         }
       ]
     },
@@ -2378,72 +2495,6 @@
           "impact": null,
           "sectors": [],
           "eid": "398abc4544"
-        }
-      ]
-    },
-    {
-      "ekey": "美联储",
-      "kind": "topic_line",
-      "title": "南向资金11月恢复净流入态势 机构建言红利为底等待布局时机",
-      "topic": null,
-      "topicLabel": null,
-      "dim": null,
-      "days": 5,
-      "first_seen": "2026-10-07",
-      "last_seen": "2026-11-25",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-10-07",
-          "heat": 1.0,
-          "title": "周三（10月7日）重点关注财经事件和经济数据",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "0658b81a91"
-        },
-        {
-          "date": "2026-11-13",
-          "heat": 1.0,
-          "title": "金价再度跌破3900美元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "0658b81a91"
-        },
-        {
-          "date": "2026-11-20",
-          "heat": 1.0,
-          "title": "有色大跌 专家谈后市演绎",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "0658b81a91"
-        },
-        {
-          "date": "2026-11-23",
-          "heat": 1.0,
-          "title": "强势美元“冲击波”再起",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "0658b81a91"
-        },
-        {
-          "date": "2026-11-25",
-          "heat": 1.0,
-          "title": "南向资金11月恢复净流入态势 机构建言红利为底等待布局时机",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "0658b81a91"
         }
       ]
     },
@@ -2748,6 +2799,70 @@
       ]
     },
     {
+      "ekey": "央行#美联储利率",
+      "kind": "topic_line",
+      "title": "英国央行副行长Breeden称进一步加息并非定局 凸显决策层分歧",
+      "topic": "美联储利率",
+      "topicLabel": null,
+      "dim": "宏观经济",
+      "days": 4,
+      "first_seen": "2026-09-30",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "up",
+      "series": [
+        {
+          "date": "2026-09-30",
+          "heat": 0.6,
+          "title": "央行「四箭齐发」：PSL 降息 0.25pct，释放超万亿低成本资金",
+          "source_count": 1,
+          "sources": [
+            "未知"
+          ],
+          "impact": "bullish",
+          "sectors": [
+            "银行",
+            "基建",
+            "科技创新",
+            "小微民营",
+            "地产链"
+          ],
+          "eid": "8e5e7639e0"
+        },
+        {
+          "date": "2026-10-20",
+          "heat": 1.0,
+          "title": "不等同降息！权威解读央行货币政策目标利率择机“换锚”",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8e5e7639e0"
+        },
+        {
+          "date": "2026-11-25",
+          "heat": 1.0,
+          "title": "互换市场数据显示，加拿大央行12月加息概率从65%升至80%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8e5e7639e0"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "英国央行副行长Breeden称进一步加息并非定局 凸显决策层分歧",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8e5e7639e0"
+        }
+      ]
+    },
+    {
       "ekey": "工信部",
       "kind": "topic_line",
       "title": "固态电池产业化进程提速",
@@ -3041,6 +3156,62 @@
       ]
     },
     {
+      "ekey": "微软",
+      "kind": "topic_line",
+      "title": "微软CEO发文纪念一代股神巴菲特：感谢你教给我们的一切",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 4,
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-11-13",
+          "heat": 1.0,
+          "title": "Cerebras宣布与微软达成了一项“重要”的云服务协议",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "40a56784be"
+        },
+        {
+          "date": "2026-11-14",
+          "heat": 1.0,
+          "title": "微软表示 目前尚无法给出全面恢复的时间安排",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "40a56784be"
+        },
+        {
+          "date": "2026-11-19",
+          "heat": 1.0,
+          "title": "潘兴广场CEO阿克曼表示 仍看好微软 认为其股价被低估",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "40a56784be"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "微软CEO发文纪念一代股神巴菲特：感谢你教给我们的一切",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "40a56784be"
+        }
+      ]
+    },
+    {
       "ekey": "日本央行",
       "kind": "topic_line",
       "title": "周一（11月30日）重点关注财经事件和经济数据",
@@ -3087,56 +3258,56 @@
       ]
     },
     {
-      "ekey": "央行#美联储利率",
+      "ekey": "特朗普#中东",
       "kind": "topic_line",
-      "title": "互换市场数据显示，加拿大央行12月加息概率从65%升至80%",
-      "topic": "美联储利率",
+      "title": "特朗普：美国已无意与伊朗达成协议以结束冲突",
+      "topic": "中东",
       "topicLabel": null,
-      "dim": "宏观经济",
+      "dim": "军事地缘",
       "days": 3,
-      "first_seen": "2026-09-30",
-      "last_seen": "2026-11-25",
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-12-02",
       "heat_latest": 1.0,
       "heat_peak": 1.0,
       "trend": "up",
       "series": [
         {
-          "date": "2026-09-30",
+          "date": "2026-10-01",
           "heat": 0.6,
-          "title": "央行「四箭齐发」：PSL 降息 0.25pct，释放超万亿低成本资金",
+          "title": "中东谈判现转机信号：特朗普称战争将很快结束，但分歧仍在执行顺序",
           "source_count": 1,
           "sources": [
             "未知"
           ],
-          "impact": "bullish",
+          "impact": "mixed",
           "sectors": [
-            "银行",
-            "基建",
-            "科技创新",
-            "小微民营",
-            "地产链"
+            "石油石化",
+            "油气开采",
+            "油运",
+            "航空（受损）",
+            "新能源（替代逻辑）"
           ],
-          "eid": "8e5e7639e0"
+          "eid": "e922e5807b"
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-11-07",
           "heat": 1.0,
-          "title": "不等同降息！权威解读央行货币政策目标利率择机“换锚”",
+          "title": "特朗普称正在与伊朗进行沟通",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "8e5e7639e0"
+          "eid": "e922e5807b"
         },
         {
-          "date": "2026-11-25",
+          "date": "2026-12-02",
           "heat": 1.0,
-          "title": "互换市场数据显示，加拿大央行12月加息概率从65%升至80%",
+          "title": "特朗普：美国已无意与伊朗达成协议以结束冲突",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "8e5e7639e0"
+          "eid": "e922e5807b"
         }
       ]
     },
@@ -3185,6 +3356,52 @@
           "impact": null,
           "sectors": [],
           "eid": "7f1b341d84"
+        }
+      ]
+    },
+    {
+      "ekey": "博通|英伟达#AI芯片",
+      "kind": "topic_line",
+      "title": "费城半导体指数日内涨5%",
+      "topic": "AI芯片",
+      "topicLabel": null,
+      "dim": null,
+      "days": 3,
+      "first_seen": "2026-10-03",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-10-03",
+          "heat": 1.0,
+          "title": "费城半导体指数日内涨3%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "301108295e"
+        },
+        {
+          "date": "2026-11-06",
+          "heat": 1.0,
+          "title": "费城半导体指数日内跌12%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "301108295e"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "费城半导体指数日内涨5%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "301108295e"
         }
       ]
     },
@@ -3419,52 +3636,6 @@
       ]
     },
     {
-      "ekey": "微软",
-      "kind": "topic_line",
-      "title": "潘兴广场CEO阿克曼表示 仍看好微软 认为其股价被低估",
-      "topic": null,
-      "topicLabel": null,
-      "dim": null,
-      "days": 3,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-19",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-11-13",
-          "heat": 1.0,
-          "title": "Cerebras宣布与微软达成了一项“重要”的云服务协议",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "40a56784be"
-        },
-        {
-          "date": "2026-11-14",
-          "heat": 1.0,
-          "title": "微软表示 目前尚无法给出全面恢复的时间安排",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "40a56784be"
-        },
-        {
-          "date": "2026-11-19",
-          "heat": 1.0,
-          "title": "潘兴广场CEO阿克曼表示 仍看好微软 认为其股价被低估",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "40a56784be"
-        }
-      ]
-    },
-    {
       "ekey": "Anthropic|博通#AI芯片",
       "kind": "topic_line",
       "title": "知情人士：博通着手筹集600亿美元，为Anthropic采购芯片提供资金",
@@ -3542,15 +3713,15 @@
       ]
     },
     {
-      "ekey": "特朗普#中东",
+      "ekey": "三星|三星电子",
       "kind": "topic_line",
-      "title": "特朗普称正在与伊朗进行沟通",
-      "topic": "中东",
-      "topicLabel": null,
-      "dim": "军事地缘",
+      "title": "三星电子考虑裁减设备体验部门1万名员工",
+      "topic": null,
+      "topicLabel": "",
+      "dim": "AI 与科技",
       "days": 2,
       "first_seen": "2026-10-01",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-12-02",
       "heat_latest": 1.0,
       "heat_peak": 1.0,
       "trend": "up",
@@ -3558,30 +3729,26 @@
         {
           "date": "2026-10-01",
           "heat": 0.6,
-          "title": "中东谈判现转机信号：特朗普称战争将很快结束，但分歧仍在执行顺序",
+          "title": "高盛：三星3Q26营业利润与2027年HBM收入均有望突破100万亿韩元 重申“买入”评级",
           "source_count": 1,
           "sources": [
             "未知"
           ],
-          "impact": "mixed",
+          "impact": "bull",
           "sectors": [
-            "石油石化",
-            "油气开采",
-            "油运",
-            "航空（受损）",
-            "新能源（替代逻辑）"
+            "半导体/AI芯片"
           ],
-          "eid": "e922e5807b"
+          "eid": "e31c2c27d5"
         },
         {
-          "date": "2026-11-07",
+          "date": "2026-12-02",
           "heat": 1.0,
-          "title": "特朗普称正在与伊朗进行沟通",
+          "title": "三星电子考虑裁减设备体验部门1万名员工",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "e922e5807b"
+          "eid": "e31c2c27d5"
         }
       ]
     },
@@ -3766,42 +3933,6 @@
           "impact": null,
           "sectors": [],
           "eid": "f9e3f6e035"
-        }
-      ]
-    },
-    {
-      "ekey": "博通|英伟达#AI芯片",
-      "kind": "topic_line",
-      "title": "费城半导体指数日内跌12%",
-      "topic": "AI芯片",
-      "topicLabel": null,
-      "dim": null,
-      "days": 2,
-      "first_seen": "2026-10-03",
-      "last_seen": "2026-11-06",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-10-03",
-          "heat": 1.0,
-          "title": "费城半导体指数日内涨3%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "301108295e"
-        },
-        {
-          "date": "2026-11-06",
-          "heat": 1.0,
-          "title": "费城半导体指数日内跌12%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "301108295e"
         }
       ]
     },
@@ -4382,6 +4513,42 @@
       ]
     },
     {
+      "ekey": "三星",
+      "kind": "topic_line",
+      "title": "加码“研在中国” 外资在华布局向研发端延伸",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 2,
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-11-05",
+          "heat": 1.0,
+          "title": "韩国综指跌幅扩大至3%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "cc1c4b62df"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "加码“研在中国” 外资在华布局向研发端延伸",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "cc1c4b62df"
+        }
+      ]
+    },
+    {
       "ekey": "美国科技#大模型",
       "kind": "topic_line",
       "title": "环球下周看点：美国CPI与地缘风险接踵而至 AI交易能否走出抛售阴霾？",
@@ -4886,6 +5053,42 @@
       ]
     },
     {
+      "ekey": "亚马逊#大模型",
+      "kind": "topic_line",
+      "title": "亚马逊将向AI初创公司Lila Sciences支付高达1亿美元 用于使用其平台",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 2,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-01",
+          "heat": 1.0,
+          "title": "思科携手AWS推出AI智能体安全运营解决方案",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "118705dd13"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "亚马逊将向AI初创公司Lila Sciences支付高达1亿美元 用于使用其平台",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "118705dd13"
+        }
+      ]
+    },
+    {
       "ekey": "央行|财政部#房地产",
       "kind": "topic_line",
       "title": "居民购房贷款贴息 10月1日起正式实施，六大行「免申即享」",
@@ -5064,6 +5267,32 @@
           "impact": null,
           "sectors": [],
           "eid": "b9e22adc76"
+        }
+      ]
+    },
+    {
+      "ekey": "其中新能源|长安汽车#新能源车",
+      "kind": "topic_line",
+      "title": "长安汽车11月销量达24.22万辆",
+      "topic": "新能源车",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 2.0,
+      "heat_peak": 2.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 2.0,
+          "title": "长安汽车11月销量达24.22万辆",
+          "source_count": 2,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "edaba66096"
         }
       ]
     },
@@ -13332,32 +13561,6 @@
           "impact": null,
           "sectors": [],
           "eid": "c8176b09ec"
-        }
-      ]
-    },
-    {
-      "ekey": "三星",
-      "kind": "topic_line",
-      "title": "韩国综指跌幅扩大至3%",
-      "topic": null,
-      "topicLabel": null,
-      "dim": null,
-      "days": 1,
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-05",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-11-05",
-          "heat": 1.0,
-          "title": "韩国综指跌幅扩大至3%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "cc1c4b62df"
         }
       ]
     },
@@ -26362,32 +26565,6 @@
       ]
     },
     {
-      "ekey": "亚马逊#大模型",
-      "kind": "topic_line",
-      "title": "思科携手AWS推出AI智能体安全运营解决方案",
-      "topic": "大模型",
-      "topicLabel": null,
-      "dim": null,
-      "days": 1,
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-12-01",
-          "heat": 1.0,
-          "title": "思科携手AWS推出AI智能体安全运营解决方案",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "118705dd13"
-        }
-      ]
-    },
-    {
       "ekey": "Build#大模型",
       "kind": "topic_line",
       "title": "马斯克出手整合AI编程业务：Cursor正式更名Grok Build 速度最高提升10倍",
@@ -26648,6 +26825,448 @@
       ]
     },
     {
+      "ekey": "国家统计局#AI芯片",
+      "kind": "topic_line",
+      "title": "算力金属赛道景气度向好  产能扩张动作频频",
+      "topic": "AI芯片",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "算力金属赛道景气度向好  产能扩张动作频频",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "3e11a99937"
+        }
+      ]
+    },
+    {
+      "ekey": "小鹏#新能源车",
+      "kind": "topic_line",
+      "title": "11月新势力交付分化：零跑破11万辆、小鹏超6万辆均创新高 多家承压",
+      "topic": "新能源车",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "11月新势力交付分化：零跑破11万辆、小鹏超6万辆均创新高 多家承压",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "869327a7af"
+        }
+      ]
+    },
+    {
+      "ekey": "一纸公告将电子|算力催热电子#AI芯片",
+      "kind": "topic_line",
+      "title": "AI算力催热电子树脂赛道 上市公司扩产潮涌",
+      "topic": "AI芯片",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "AI算力催热电子树脂赛道 上市公司扩产潮涌",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6233702b84"
+        }
+      ]
+    },
+    {
+      "ekey": "三角轮胎股份",
+      "kind": "topic_line",
+      "title": "轮胎企业集中调价 部分产品涨幅达10%",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "轮胎企业集中调价 部分产品涨幅达10%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "37e8a43c59"
+        }
+      ]
+    },
+    {
+      "ekey": "亿元携程集团|携程集团",
+      "kind": "topic_line",
+      "title": "携程集团：第三季度净利润49亿元",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "携程集团：第三季度净利润49亿元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "ce3053fab6"
+        }
+      ]
+    },
+    {
+      "ekey": "国资委",
+      "kind": "topic_line",
+      "title": "国资委首提“坚决合并精简” 打开央企整合想象空间",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "国资委首提“坚决合并精简” 打开央企整合想象空间",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e24193d7c6"
+        }
+      ]
+    },
+    {
+      "ekey": "物制造正重塑医药|股随着合成生物",
+      "kind": "topic_line",
+      "title": "生物制造产业“十五五”规划发布 机构高频调研19股",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "生物制造产业“十五五”规划发布 机构高频调研19股",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "a312dbc549"
+        }
+      ]
+    },
+    {
+      "ekey": "医药生物|来自电子",
+      "kind": "topic_line",
+      "title": "12月券商金股鱼贯而出 药明康德打卡“人气王”",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "12月券商金股鱼贯而出 药明康德打卡“人气王”",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "24db995787"
+        }
+      ]
+    },
+    {
+      "ekey": "上海市房地产|网上房地产",
+      "kind": "topic_line",
+      "title": "上海11月二手房成交量同比增长15.5%",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "上海11月二手房成交量同比增长15.5%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "25d283427a"
+        }
+      ]
+    },
+    {
+      "ekey": "月份公募基金",
+      "kind": "topic_line",
+      "title": "11月份公募基金调研逾5600次",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "11月份公募基金调研逾5600次",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "046f26e1aa"
+        }
+      ]
+    },
+    {
+      "ekey": "亿美元迈威尔科技|迈威尔科技",
+      "kind": "topic_line",
+      "title": "迈威尔科技：预计与Lumentum合并后的公司到2031财年营收将达到约1150亿美元",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "迈威尔科技：预计与Lumentum合并后的公司到2031财年营收将达到约1150亿美元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "adb64f4a6c"
+        }
+      ]
+    },
+    {
+      "ekey": "海大集团",
+      "kind": "topic_line",
+      "title": "235亿陕西富豪 拆分海外资产赴港闯关",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "235亿陕西富豪 拆分海外资产赴港闯关",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "37b8125aff"
+        }
+      ]
+    },
+    {
+      "ekey": "OpenAI|模型网络#大模型",
+      "kind": "topic_line",
+      "title": "英国监管机构：OpenAI最新GPT-6模型网络攻击能力实现“重大跃升”",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "英国监管机构：OpenAI最新GPT-6模型网络攻击能力实现“重大跃升”",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6f89d0fa38"
+        }
+      ]
+    },
+    {
+      "ekey": "Galaxy|Kyber#AI芯片",
+      "kind": "topic_line",
+      "title": "英伟达发布 Kyber Galaxy 太空计算系统",
+      "topic": "AI芯片",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "英伟达发布 Kyber Galaxy 太空计算系统",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "bb75e69d14"
+        }
+      ]
+    },
+    {
+      "ekey": "商务部|欧盟",
+      "kind": "topic_line",
+      "title": "中国机电商会：支持商务部就欧盟碳边境调节机制及其扩围提案公开征求意见",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "中国机电商会：支持商务部就欧盟碳边境调节机制及其扩围提案公开征求意见",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "0817a5baa0"
+        }
+      ]
+    },
+    {
+      "ekey": "Credo",
+      "kind": "topic_line",
+      "title": "Credo Technology第二财季营收5.402亿美元 高于市场预期",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "Credo Technology第二财季营收5.402亿美元 高于市场预期",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "edb4ceb8cf"
+        }
+      ]
+    },
+    {
+      "ekey": "元起四川汉航科技",
+      "kind": "topic_line",
+      "title": "四川低空经济找工作“说明书”来了",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "四川低空经济找工作“说明书”来了",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "5c600e2533"
+        }
+      ]
+    },
+    {
       "ekey": "中国人民银行|为保持银行#美债",
       "kind": "topic_line",
       "title": "央行将于 10月8日开展 1.2 万亿元买断式逆回购，跨节流动性护航",
@@ -26867,36 +27486,6 @@
             "汽车/智能驾驶"
           ],
           "eid": "9eea13c5b3"
-        }
-      ]
-    },
-    {
-      "ekey": "三星|三星电子",
-      "kind": "topic_line",
-      "title": "高盛：三星3Q26营业利润与2027年HBM收入均有望突破100万亿韩元 重申“买入”评级",
-      "topic": null,
-      "topicLabel": "",
-      "dim": "AI 与科技",
-      "days": 1,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-01",
-      "heat_latest": 0.6,
-      "heat_peak": 0.6,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-10-01",
-          "heat": 0.6,
-          "title": "高盛：三星3Q26营业利润与2027年HBM收入均有望突破100万亿韩元 重申“买入”评级",
-          "source_count": 1,
-          "sources": [
-            "未知"
-          ],
-          "impact": "bull",
-          "sectors": [
-            "半导体/AI芯片"
-          ],
-          "eid": "e31c2c27d5"
         }
       ]
     },
@@ -27204,13 +27793,13 @@
     {
       "ekey": "A股限售股解禁一览亿元市值限售股",
       "kind": "event_line",
-      "title": "A股限售股解禁一览：42.61亿元市值限售股今日解禁",
+      "title": "A股限售股解禁一览：40.8亿元市值限售股今日解禁",
       "topic": null,
       "topicLabel": null,
       "dim": null,
-      "days": 20,
+      "days": 21,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "heat_latest": 1.0,
       "heat_peak": 1.0,
       "trend": "flat",
@@ -27414,6 +28003,82 @@
           "impact": null,
           "sectors": [],
           "eid": "3c3d698c16"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "A股限售股解禁一览：40.8亿元市值限售股今日解禁",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "3c3d698c16"
+        }
+      ]
+    },
+    {
+      "ekey": "美股收评美股三大指数集体收涨",
+      "kind": "event_line",
+      "title": "美股收评：美股三大指数集体收涨",
+      "topic": "股指行情",
+      "topicLabel": null,
+      "dim": null,
+      "days": 5,
+      "first_seen": "2026-10-10",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-10-10",
+          "heat": 1.0,
+          "title": "美股收评：美股三大指数集体收涨",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "c3984d3337"
+        },
+        {
+          "date": "2026-11-10",
+          "heat": 1.0,
+          "title": "美股收评：美股三大指数集体收涨",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "c3984d3337"
+        },
+        {
+          "date": "2026-11-12",
+          "heat": 1.0,
+          "title": "美股收评：美股三大指数集体收涨",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "c3984d3337"
+        },
+        {
+          "date": "2026-12-01",
+          "heat": 1.0,
+          "title": "美股收评：美股三大指数集体收涨",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "c3984d3337"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "美股收评：美股三大指数集体收涨",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "c3984d3337"
         }
       ]
     },
@@ -27474,58 +28139,48 @@
       ]
     },
     {
-      "ekey": "美股收评美股三大指数集体收涨",
+      "ekey": "国际贵金属期货普遍收跌COMEX",
       "kind": "event_line",
-      "title": "美股收评：美股三大指数集体收涨",
-      "topic": "股指行情",
+      "title": "国际贵金属期货普遍收跌 COMEX黄金期货跌0.92% COMEX白银期货跌0.09%",
+      "topic": null,
       "topicLabel": null,
       "dim": null,
-      "days": 4,
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-01",
+      "days": 3,
+      "first_seen": "2026-10-03",
+      "last_seen": "2026-12-02",
       "heat_latest": 1.0,
       "heat_peak": 1.0,
       "trend": "flat",
       "series": [
         {
-          "date": "2026-10-10",
+          "date": "2026-10-03",
           "heat": 1.0,
-          "title": "美股收评：美股三大指数集体收涨",
+          "title": "国际贵金属期货普遍收跌 COMEX黄金期货跌0.72%",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "c3984d3337"
-        },
-        {
-          "date": "2026-11-10",
-          "heat": 1.0,
-          "title": "美股收评：美股三大指数集体收涨",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "c3984d3337"
-        },
-        {
-          "date": "2026-11-12",
-          "heat": 1.0,
-          "title": "美股收评：美股三大指数集体收涨",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "c3984d3337"
+          "eid": "493dd9275d"
         },
         {
           "date": "2026-12-01",
           "heat": 1.0,
-          "title": "美股收评：美股三大指数集体收涨",
+          "title": "国际贵金属期货普遍收跌，COMEX黄金期货跌0.42% COMEX白银期货跌1.19%",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "c3984d3337"
+          "eid": "493dd9275d"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "国际贵金属期货普遍收跌 COMEX黄金期货跌0.92% COMEX白银期货跌0.09%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "493dd9275d"
         }
       ]
     },
@@ -27762,42 +28417,6 @@
           "impact": null,
           "sectors": [],
           "eid": "26129c9c77"
-        }
-      ]
-    },
-    {
-      "ekey": "国际贵金属期货普遍收跌COMEX",
-      "kind": "event_line",
-      "title": "国际贵金属期货普遍收跌，COMEX黄金期货跌0.42% COMEX白银期货跌1.19%",
-      "topic": null,
-      "topicLabel": null,
-      "dim": null,
-      "days": 2,
-      "first_seen": "2026-10-03",
-      "last_seen": "2026-12-01",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-10-03",
-          "heat": 1.0,
-          "title": "国际贵金属期货普遍收跌 COMEX黄金期货跌0.72%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "493dd9275d"
-        },
-        {
-          "date": "2026-12-01",
-          "heat": 1.0,
-          "title": "国际贵金属期货普遍收跌，COMEX黄金期货跌0.42% COMEX白银期货跌1.19%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "493dd9275d"
         }
       ]
     },
@@ -28464,6 +29083,32 @@
           "impact": null,
           "sectors": [],
           "eid": "5c4b4beec2"
+        }
+      ]
+    },
+    {
+      "ekey": "中信建投海外AI产业链企稳国产算",
+      "kind": "event_line",
+      "title": "中信建投：海外AI产业链企稳，国产算力迎来密集利好",
+      "topic": "AI芯片",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 2.0,
+      "heat_peak": 2.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 2.0,
+          "title": "中信建投：海外AI产业链企稳，国产算力迎来密集利好",
+          "source_count": 2,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f4736cee87"
         }
       ]
     },
@@ -54568,6 +55213,552 @@
           "impact": null,
           "sectors": [],
           "eid": "e0cde8d939"
+        }
+      ]
+    },
+    {
+      "ekey": "私募调仓大开大合材料板块成香饽饽",
+      "kind": "event_line",
+      "title": "私募调仓大开大合 材料板块成香饽饽",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "私募调仓大开大合 材料板块成香饽饽",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "452ec2312e"
+        }
+      ]
+    },
+    {
+      "ekey": "北京前个月二手房成交量达近年同期",
+      "kind": "event_line",
+      "title": "北京前11个月二手房成交量达近10年同期次高",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "北京前11个月二手房成交量达近10年同期次高",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "9640c91e9e"
+        }
+      ]
+    },
+    {
+      "ekey": "电子布供需紧平衡延续企业聚力特种",
+      "kind": "event_line",
+      "title": "电子布供需紧平衡延续 企业聚力特种高端赛道",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "电子布供需紧平衡延续 企业聚力特种高端赛道",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "20e52d19d6"
+        }
+      ]
+    },
+    {
+      "ekey": "孙宏斌入局一批房企瞄准算力赛道",
+      "kind": "event_line",
+      "title": "孙宏斌入局！一批房企瞄准算力赛道",
+      "topic": "AI芯片",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "孙宏斌入局！一批房企瞄准算力赛道",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "170a56f6b7"
+        }
+      ]
+    },
+    {
+      "ekey": "金价高位回调银行理财产品含金量被",
+      "kind": "event_line",
+      "title": "金价高位回调 银行理财产品“含金量”被重估",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "金价高位回调 银行理财产品“含金量”被重估",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "74836c4c0f"
+        }
+      ]
+    },
+    {
+      "ekey": "北交所分红回购增持齐升温",
+      "kind": "event_line",
+      "title": "北交所分红回购增持齐升温",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "北交所分红回购增持齐升温",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "fd83621557"
+        }
+      ]
+    },
+    {
+      "ekey": "马斯克想把AI送上太空却先在地球",
+      "kind": "event_line",
+      "title": "马斯克想把AI送上太空 却先在地球上打起了环保“算盘”",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "马斯克想把AI送上太空 却先在地球上打起了环保“算盘”",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "d2f341b6c6"
+        }
+      ]
+    },
+    {
+      "ekey": "成本与供给双重推动三元前驱体价格",
+      "kind": "event_line",
+      "title": "成本与供给双重推动 三元前驱体价格反弹",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "成本与供给双重推动 三元前驱体价格反弹",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8e95d0b37e"
+        }
+      ]
+    },
+    {
+      "ekey": "电力设备龙头订单确定性增强",
+      "kind": "event_line",
+      "title": "电力设备龙头订单确定性增强",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "电力设备龙头订单确定性增强",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8e4decfb1a"
+        }
+      ]
+    },
+    {
+      "ekey": "两类资金出现分歧机构称A股中长期",
+      "kind": "event_line",
+      "title": "两类资金出现分歧 机构称A股中长期配置价值显现",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "两类资金出现分歧 机构称A股中长期配置价值显现",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "cb2479ae99"
+        }
+      ]
+    },
+    {
+      "ekey": "拓宽服务消费供给托育园搬进产业园",
+      "kind": "event_line",
+      "title": "拓宽服务消费供给 托育园搬进产业园",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "拓宽服务消费供给 托育园搬进产业园",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e2e9bae49f"
+        }
+      ]
+    },
+    {
+      "ekey": "俄称打击乌交通设施乌称击退俄军进",
+      "kind": "event_line",
+      "title": "俄称打击乌交通设施 乌称击退俄军进攻",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "俄称打击乌交通设施 乌称击退俄军进攻",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "0431ded6f1"
+        }
+      ]
+    },
+    {
+      "ekey": "新股提示北交所邦泽创科今日申购",
+      "kind": "event_line",
+      "title": "新股提示：北交所邦泽创科今日申购",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "新股提示：北交所邦泽创科今日申购",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "5d5cb8f4fa"
+        }
+      ]
+    },
+    {
+      "ekey": "MongoDB三季度营收亿美元高",
+      "kind": "event_line",
+      "title": "MongoDB三季度营收7.817亿美元 高于市场预期",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "MongoDB三季度营收7.817亿美元 高于市场预期",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6bc7cb57f0"
+        }
+      ]
+    },
+    {
+      "ekey": "今年前个月北京离境退税申请单同比",
+      "kind": "event_line",
+      "title": "今年前10个月 北京离境退税申请单同比增长近四倍",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "今年前10个月 北京离境退税申请单同比增长近四倍",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "1dc98b457c"
+        }
+      ]
+    },
+    {
+      "ekey": "破产AI明星公司Characte",
+      "kind": "event_line",
+      "title": "破产AI明星公司Character.AI迎来神秘买家 1000万美元竞购2100万账户数据",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "破产AI明星公司Character.AI迎来神秘买家 1000万美元竞购2100万账户数据",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f8cba76368"
+        }
+      ]
+    },
+    {
+      "ekey": "家企业入选新能源成最大亮点",
+      "kind": "event_line",
+      "title": "50家企业入选 新能源成最大亮点",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "50家企业入选 新能源成最大亮点",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "578dce0019"
+        }
+      ]
+    },
+    {
+      "ekey": "被炒SOFC概念先导基电连板公司",
+      "kind": "event_line",
+      "title": "被炒SOFC概念 先导基电3连板 公司：还没有订单！",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "被炒SOFC概念 先导基电3连板 公司：还没有订单！",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "b194c1087c"
+        }
+      ]
+    },
+    {
+      "ekey": "ROCKETCOS股价盘后跃升预",
+      "kind": "event_line",
+      "title": "ROCKET COS股价盘后跃升8% 预计将纳入标普500指数",
+      "topic": "股指行情",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "ROCKET COS股价盘后跃升8% 预计将纳入标普500指数",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6b0ed5939e"
+        }
+      ]
+    },
+    {
+      "ekey": "GitLab公司三季度营收亿美元",
+      "kind": "event_line",
+      "title": "GitLab公司三季度营收2.936亿美元 高于市场预期",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "GitLab公司三季度营收2.936亿美元 高于市场预期",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e0524fce0c"
+        }
+      ]
+    },
+    {
+      "ekey": "周三月日重点关注财经事件和经济数",
+      "kind": "event_line",
+      "title": "周三（12月2日）重点关注财经事件和经济数据",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "周三（12月2日）重点关注财经事件和经济数据",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "2c6d8453a7"
         }
       ]
     },
