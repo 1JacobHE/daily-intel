@@ -4,9 +4,9 @@
     "tag": "其他",
     "auto": true
   },
-  "alesha-pro/llm.asm": {
-    "name": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "tag": "模型/推理",
+  "paipiange/uncensored-nsfw-ai-zh": {
+    "name": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "tag": "其他",
     "auto": true
   },
   "nexu-io/opengame": {
@@ -14,9 +14,9 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "Reukix/Reloc": {
-    "name": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-    "tag": "其他",
+  "alesha-pro/llm.asm": {
+    "name": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "tag": "模型/推理",
     "auto": true
   },
   "gary23w/f-ck_data_brokers": {
@@ -24,14 +24,19 @@
     "tag": "开发工具",
     "auto": true
   },
+  "Reukix/Reloc": {
+    "name": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "tag": "其他",
+    "auto": true
+  },
+  "mxhm11cr/WSM": {
+    "name": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "tag": "其他",
+    "auto": true
+  },
   "Wangdev0/ebti": {
     "name": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
     "tag": "开发工具",
-    "auto": true
-  },
-  "ProjectLeonida/mandy": {
-    "name": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-    "tag": "其他",
     "auto": true
   },
   "readmet3xt-lab/foxhound": {
@@ -44,13 +49,18 @@
     "tag": "其他",
     "auto": true
   },
-  "DeadInternetStudios/100x-engineer-skill": {
-    "name": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "Nwflower/Reims-Go": {
     "name": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "tag": "其他",
+    "auto": true
+  },
+  "lobomfz/VIctory-xmem": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
+    "auto": true
+  },
+  "antfu/img-auto-parallax": {
+    "name": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
     "tag": "其他",
     "auto": true
   },
@@ -69,11 +79,6 @@
     "tag": "其他",
     "auto": true
   },
-  "egretprairie62787/solana-bot-cli": {
-    "name": "Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana",
-    "tag": "开发工具",
-    "auto": true
-  },
   "sol1560/Captae": {
     "name": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
     "tag": "其他",
@@ -84,13 +89,8 @@
     "tag": "开发工具",
     "auto": true
   },
-  "lobomfz/VIctory-xmem": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
-    "auto": true
-  },
-  "gokayfem/glsl-studies": {
-    "name": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+  "baidu/Unlimited-SVG": {
+    "name": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
     "tag": "其他",
     "auto": true
   },
@@ -223,17 +223,9 @@
     "name": "开发者成长路线图，各技术方向该学什么一目了然",
     "tag": "学习资源"
   },
-  "mattpocock/skills": {
-    "name": "一线工程师的真实 Agent 技能库",
-    "tag": "Agent Skill"
-  },
   "affaan-m/ECC": {
     "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
     "tag": "AI Agent"
-  },
-  "practical-tutorials/project-based-learning": {
-    "name": "通过做项目来学编程的教程合集",
-    "tag": "学习资源"
   },
   "NousResearch/hermes-agent": {
     "name": "随你一起成长的 Agent",
@@ -246,5 +238,15 @@
   "react/react": {
     "name": "React 前端框架源码",
     "tag": "前端框架"
+  },
+  "anomalyco/opencode": {
+    "name": "The open source coding agent.",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "firecrawl/firecrawl": {
+    "name": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "tag": "AI Agent",
+    "auto": true
   }
 }
