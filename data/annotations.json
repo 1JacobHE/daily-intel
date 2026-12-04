@@ -1,7 +1,7 @@
 {
-  "QuixiAI/nvdriver": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
+  "wrong-nebula/forma": {
+    "name": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "tag": "AI Agent",
     "auto": true
   },
   "mxhm11cr/WSM": {
@@ -9,9 +9,9 @@
     "tag": "其他",
     "auto": true
   },
-  "wrong-nebula/forma": {
-    "name": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "tag": "AI Agent",
+  "QuixiAI/nvdriver": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
     "auto": true
   },
   "alesha-pro/llm.asm": {
@@ -44,18 +44,8 @@
     "tag": "其他",
     "auto": true
   },
-  "Wangdev0/ebti": {
-    "name": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-    "tag": "开发工具",
-    "auto": true
-  },
   "Nwflower/Reims-Go": {
     "name": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-    "tag": "其他",
-    "auto": true
-  },
-  "EchoStretch/kstuff-ng": {
-    "name": "（官方未提供简介）",
     "tag": "其他",
     "auto": true
   },
@@ -64,13 +54,18 @@
     "tag": "其他",
     "auto": true
   },
+  "Wangdev0/ebti": {
+    "name": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "tag": "开发工具",
+    "auto": true
+  },
   "baidu/Unlimited-SVG": {
     "name": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
     "tag": "其他",
     "auto": true
   },
-  "sol1560/Captae": {
-    "name": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+  "EchoStretch/kstuff-ng": {
+    "name": "（官方未提供简介）",
     "tag": "其他",
     "auto": true
   },
@@ -79,23 +74,28 @@
     "tag": "开发工具",
     "auto": true
   },
+  "sol1560/Captae": {
+    "name": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+    "tag": "其他",
+    "auto": true
+  },
   "antfu/img-auto-parallax": {
     "name": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
     "tag": "其他",
     "auto": true
   },
-  "stonemillkeystone33/nsp-box-emulator-x64": {
-    "name": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+  "Futureppo/fuck_baidunetdisk": {
+    "name": "去你妈的限速，百度网盘不限速下载！",
     "tag": "其他",
     "auto": true
   },
-  "oatraven/pro-tools-audio-x64": {
-    "name": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
-    "tag": "其他",
+  "finiteloop/truss": {
+    "name": "Truss is a programming language designed for agent-written software",
+    "tag": "AI Agent",
     "auto": true
   },
-  "AttilaHuff/roblox-executor-x64": {
-    "name": "Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblox Executor Download",
+  "gokayfem/glsl-studies": {
+    "name": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
     "tag": "其他",
     "auto": true
   },
@@ -161,6 +161,11 @@
     "name": "一个菜单栏工具，统一管理各家 AI 模型：让 Codex 跑 DeepSeek、Claude Code 跑 Kimi",
     "tag": "开发工具"
   },
+  "ccch1mneyyy/dsh-Go": {
+    "name": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "tag": "AI Agent",
+    "auto": true
+  },
   "vorssaint/vorssaint-utils": {
     "name": "Free and open-source macOS menu bar toolkit.",
     "tag": "其他",
@@ -168,11 +173,6 @@
   },
   "anywhere-labs/dsh-desktop": {
     "name": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "ccch1mneyyy/dsh-Go": {
-    "name": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "tag": "AI Agent",
     "auto": true
   },
@@ -223,9 +223,13 @@
     "name": "开发者成长路线图，各技术方向该学什么一目了然",
     "tag": "学习资源"
   },
-  "affaan-m/ECC": {
-    "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
-    "tag": "AI Agent"
+  "awesome-selfhosted/awesome-selfhosted": {
+    "name": "可自托管的开源网络服务清单",
+    "tag": "资源合集"
+  },
+  "mattpocock/skills": {
+    "name": "一线工程师的真实 Agent 技能库",
+    "tag": "Agent Skill"
   },
   "NousResearch/hermes-agent": {
     "name": "随你一起成长的 Agent",
@@ -241,11 +245,6 @@
   },
   "anomalyco/opencode": {
     "name": "The open source coding agent.",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "firecrawl/firecrawl": {
-    "name": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "tag": "AI Agent",
     "auto": true
   }
