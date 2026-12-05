@@ -1,0 +1,1787 @@
+{
+  "generated_at": "2026-12-06 00:34:52",
+  "date": "2026-12-06",
+  "prev_date": "2026-12-05",
+  "fresh_days": 10,
+  "provenance": {
+    "source": "api.github.com/search/repositories",
+    "source_type": "official_api",
+    "auth": "token (GITHUB_TOKEN)",
+    "rate_limit": "30 req/min (token)",
+    "fetched_at": "2026-12-06 00:34:46",
+    "metrics": {
+      "rocket": {
+        "status": "observed",
+        "detail": "created:>2026-11-26 stars:>80 fork:false -> 40 条"
+      },
+      "potential": {
+        "status": "observed",
+        "detail": "created:>2026-06-09 stars:>800 fork:false -> 40 条"
+      },
+      "active": {
+        "status": "observed",
+        "detail": "pushed:>2026-12-03 stars:>5000 fork:false -> 20 条"
+      },
+      "star_delta": {
+        "status": "observed",
+        "detail": "对比快照 2026-12-05，70 个项目有正向增量"
+      },
+      "stars_per_day": {
+        "status": "derived",
+        "detail": "stars ÷ 存活天数，为平均速率而非真实单日增量"
+      },
+      "star_count": {
+        "status": "observed",
+        "detail": "GitHub Search API 返回的星数，可能有分钟级缓存延迟"
+      }
+    },
+    "warnings": []
+  },
+  "deltas": {
+    "deepseek-ai/deepseek-harness": 238,
+    "DietrichGebert/ponytail": 385,
+    "Ebony-Vinyl/dsh-our-free-model": 514,
+    "storytold/photocraft": 132,
+    "cloudflare/security-audit-skill": 153,
+    "eternity4719/HowToLiveBetter": 63,
+    "bilawalsidhu/gods-eye-view": 68,
+    "boykopovar/AnyPS5": 16,
+    "Gathin23/cleanyourtv": 200,
+    "JustVugg/colibri": 151,
+    "Niko1221/Strata": 690,
+    "storytold/craft-anything": 383,
+    "yetone/magpie": 224,
+    "ccch1mneyyy/dsh-Go": 586,
+    "vorssaint/vorssaint-utils": 52,
+    "anywhere-labs/dsh-desktop": 31,
+    "NandhaKishorM/laya": 12,
+    "KnifeLemon/Filee": 178,
+    "baidu/Unlimited-OCR": 54,
+    "BaaRai/ARTEX": 420,
+    "hypit-ai/hypit": 75,
+    "milind-soni/OpenMausBot": 172,
+    "wheresryan22/anatomy": 73,
+    "guillaumemeyer/watermarks-remover": 39,
+    "xai-org/grok-build": 12,
+    "deepseek-ai/DeepInfer": 46,
+    "google-research/harness2": 110,
+    "heydamir/unslop": 246,
+    "awesome-dsh-plugin/awesome-dsh-plugin": 45,
+    "lemomo-ai/lemo-opuscar": 331,
+    "DuarteSantos8/openGym": 85,
+    "togg53192-cmd/jailbreaks": 268,
+    "google/elephant-goldfish-model": 204,
+    "deepseek-ai/dsh-superagent-prototype": 25,
+    "Vincentwei1021/video-shotcraft": 177,
+    "lexmount/moli": 31,
+    "browser-use/jev-ultrafast": 6,
+    "jub0t/Concat": 193,
+    "firecrawl/anydoc": 8,
+    "wrong-nebula/forma": 1427,
+    "nvdriver/nvdriver": 226,
+    "mxhm11cr/WSM": 439,
+    "Nwflower/Reims-Go": 208,
+    "lobomfz/VIctory-xmem": 106,
+    "luka0x12/Lyra": 223,
+    "paipiange/uncensored-nsfw-ai-zh": 36,
+    "gokayfem/glsl-studies": 55,
+    "ZiZc3/VI-Patch": 20,
+    "DEEIX-AI/cpui": 212,
+    "Wangdev0/ebti": 1,
+    "EchoStretch/kstuff-ng": 49,
+    "Futureppo/fuck_baidunetdisk": 135,
+    "ReTerryDavis/ReVIctory": 141,
+    "MiniMax-AI/MiniMax-M4": 125,
+    "dazacode/vilauncher": 31,
+    "seeARMS/keystone": 361,
+    "wespreadjam/openaeo": 32,
+    "antfu/img-auto-parallax": 18,
+    "NebuSec/ArtexPot": 82,
+    "finiteloop/truss": 10,
+    "RX-003/g1-multiline-research": 80,
+    "tshadofr/Leila": 203,
+    "sarvarbekabdupattoyev/dictator-win": 5,
+    "Root0ne/gguf-radar": 22,
+    "mocasus/unprompted": 20,
+    "Danil0v3s/ui-catalogue": 23,
+    "LumineResearch/Lumine2": 45,
+    "firecrawl/yoji": 4,
+    "nullmoth/daisy": 28,
+    "forguse/ref-to-pptx-skill": 5
+  },
+  "rocket": [
+    {
+      "full_name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 9126,
+      "forks": 727,
+      "lang": "Rust",
+      "created": "2026-12-02",
+      "pushed": "2026-12-05",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp"
+      ],
+      "owner": "wrong-nebula",
+      "avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
+      "age_days": 3,
+      "stars_per_day": 3042.0
+    },
+    {
+      "full_name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "stars": 3594,
+      "forks": 224,
+      "lang": "C++",
+      "created": "2026-12-02",
+      "pushed": "2026-12-05",
+      "topics": [],
+      "owner": "mxhm11cr",
+      "avatar": "https://avatars.githubusercontent.com/u/100222176?v=4",
+      "age_days": 3,
+      "stars_per_day": 1198.0
+    },
+    {
+      "full_name": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "desc": "",
+      "stars": 6885,
+      "forks": 894,
+      "lang": "Rust",
+      "created": "2026-11-27",
+      "pushed": "2026-12-05",
+      "topics": [],
+      "owner": "nvdriver",
+      "avatar": "https://avatars.githubusercontent.com/u/364642596?v=4",
+      "age_days": 8,
+      "stars_per_day": 860.6
+    },
+    {
+      "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "stars": 725,
+      "forks": 16,
+      "lang": "Other",
+      "created": "2026-12-04",
+      "pushed": "2026-12-04",
+      "topics": [
+        "ai-api",
+        "ai-models",
+        "api-gateway",
+        "artificial-intelligence",
+        "chatbot",
+        "claude"
+      ],
+      "owner": "rinbayconra1977",
+      "avatar": "https://avatars.githubusercontent.com/u/356368706?v=4",
+      "age_days": 1,
+      "stars_per_day": 725.0
+    },
+    {
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "stars": 713,
+      "forks": 2,
+      "lang": "Other",
+      "created": "2026-12-04",
+      "pushed": "2026-12-04",
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation"
+      ],
+      "owner": "okimesem1983",
+      "avatar": "https://avatars.githubusercontent.com/u/356377441?v=4",
+      "age_days": 1,
+      "stars_per_day": 713.0
+    },
+    {
+      "full_name": "GTA-Vl-Port-PC/.github",
+      "url": "https://github.com/GTA-Vl-Port-PC/.github",
+      "desc": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+      "stars": 713,
+      "forks": 0,
+      "lang": "Other",
+      "created": "2026-12-04",
+      "pushed": "2026-12-04",
+      "topics": [
+        "cyberleak-launcher",
+        "game-software",
+        "grand-theft-auto",
+        "grand-theft-auto-v",
+        "gta",
+        "gta-six-pc"
+      ],
+      "owner": "GTA-Vl-Port-PC",
+      "avatar": "https://avatars.githubusercontent.com/u/364879712?v=4",
+      "age_days": 1,
+      "stars_per_day": 713.0
+    },
+    {
+      "full_name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "stars": 1611,
+      "forks": 174,
+      "lang": "Python",
+      "created": "2026-12-02",
+      "pushed": "2026-12-03",
+      "topics": [],
+      "owner": "luka0x12",
+      "avatar": "https://avatars.githubusercontent.com/u/218414541?v=4",
+      "age_days": 3,
+      "stars_per_day": 537.0
+    },
+    {
+      "full_name": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "desc": "",
+      "stars": 1006,
+      "forks": 37,
+      "lang": "Other",
+      "created": "2026-12-03",
+      "pushed": "2026-12-04",
+      "topics": [],
+      "owner": "MiniMax-AI",
+      "avatar": "https://avatars.githubusercontent.com/u/194880281?v=4",
+      "age_days": 2,
+      "stars_per_day": 503.0
+    },
+    {
+      "full_name": "RX-003/g1-multiline-research",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "stars": 814,
+      "forks": 395,
+      "lang": "Python",
+      "created": "2026-12-03",
+      "pushed": "2026-12-04",
+      "topics": [],
+      "owner": "RX-003",
+      "avatar": "https://avatars.githubusercontent.com/u/81676535?v=4",
+      "age_days": 2,
+      "stars_per_day": 407.0
+    },
+    {
+      "full_name": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "stars": 756,
+      "forks": 5,
+      "lang": "Python",
+      "created": "2026-12-03",
+      "pushed": "2026-12-04",
+      "topics": [
+        "ai-agent",
+        "dictation",
+        "telegram",
+        "whisper",
+        "windows"
+      ],
+      "owner": "sarvarbekabdupattoyev",
+      "avatar": "https://avatars.githubusercontent.com/u/64975577?v=4",
+      "age_days": 2,
+      "stars_per_day": 378.0
+    },
+    {
+      "full_name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "stars": 2503,
+      "forks": 213,
+      "lang": "Go",
+      "created": "2026-11-28",
+      "pushed": "2026-12-05",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine"
+      ],
+      "owner": "Nwflower",
+      "avatar": "https://avatars.githubusercontent.com/u/105714958?v=4",
+      "age_days": 7,
+      "stars_per_day": 357.6
+    },
+    {
+      "full_name": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "desc": "",
+      "stars": 2191,
+      "forks": 521,
+      "lang": "Rust",
+      "created": "2026-11-28",
+      "pushed": "2026-12-05",
+      "topics": [],
+      "owner": "lobomfz",
+      "avatar": "https://avatars.githubusercontent.com/u/24996359?v=4",
+      "age_days": 7,
+      "stars_per_day": 313.0
+    },
+    {
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "stars": 1250,
+      "forks": 259,
+      "lang": "HTML",
+      "created": "2026-12-01",
+      "pushed": "2026-12-02",
+      "topics": [],
+      "owner": "paipiange",
+      "avatar": "https://avatars.githubusercontent.com/u/133310917?v=4",
+      "age_days": 4,
+      "stars_per_day": 312.5
+    },
+    {
+      "full_name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "stars": 969,
+      "forks": 109,
+      "lang": "Python",
+      "created": "2026-12-01",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai-key",
+        "computer-vision",
+        "home-assistant",
+        "homelab",
+        "local-ai",
+        "nvr"
+      ],
+      "owner": "seeARMS",
+      "avatar": "https://avatars.githubusercontent.com/u/3957773?v=4",
+      "age_days": 4,
+      "stars_per_day": 242.2
+    },
+    {
+      "full_name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "desc": "MCP Filesystem Tools",
+      "stars": 932,
+      "forks": 43,
+      "lang": "Rust",
+      "created": "2026-12-01",
+      "pushed": "2026-12-01",
+      "topics": [],
+      "owner": "openai",
+      "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+      "age_days": 4,
+      "stars_per_day": 233.0
+    },
+    {
+      "full_name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "stars": 1162,
+      "forks": 132,
+      "lang": "TypeScript",
+      "created": "2026-11-30",
+      "pushed": "2026-12-01",
+      "topics": [
+        "blockchain",
+        "cli",
+        "cryptocurrency",
+        "defi",
+        "ethereum",
+        "market-data"
+      ],
+      "owner": "Wangdev0",
+      "avatar": "https://avatars.githubusercontent.com/u/289119674?v=4",
+      "age_days": 5,
+      "stars_per_day": 232.4
+    },
+    {
+      "full_name": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "desc": "",
+      "stars": 1148,
+      "forks": 43,
+      "lang": "C",
+      "created": "2026-11-30",
+      "pushed": "2026-12-04",
+      "topics": [],
+      "owner": "EchoStretch",
+      "avatar": "https://avatars.githubusercontent.com/u/98502641?v=4",
+      "age_days": 5,
+      "stars_per_day": 229.6
+    },
+    {
+      "full_name": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "desc": "去你妈的限速，百度网盘不限速下载！",
+      "stars": 1081,
+      "forks": 284,
+      "lang": "Go",
+      "created": "2026-11-30",
+      "pushed": "2026-12-05",
+      "topics": [
+        "baidu",
+        "baidu-api",
+        "baidu-netdisk",
+        "baidu-pan",
+        "baidunetdisk",
+        "baidupan"
+      ],
+      "owner": "Futureppo",
+      "avatar": "https://avatars.githubusercontent.com/u/180109455?v=4",
+      "age_days": 5,
+      "stars_per_day": 216.2
+    },
+    {
+      "full_name": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "stars": 909,
+      "forks": 39,
+      "lang": "TypeScript",
+      "created": "2026-11-30",
+      "pushed": "2026-12-03",
+      "topics": [
+        "depth-estimation",
+        "photo-gallery",
+        "vgpu",
+        "webcomponents",
+        "webgl",
+        "webgpu"
+      ],
+      "owner": "antfu",
+      "avatar": "https://avatars.githubusercontent.com/u/11247099?v=4",
+      "age_days": 5,
+      "stars_per_day": 181.8
+    },
+    {
+      "full_name": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "desc": "Honeypots that hack the hacking agent back",
+      "stars": 862,
+      "forks": 252,
+      "lang": "Python",
+      "created": "2026-11-30",
+      "pushed": "2026-12-01",
+      "topics": [],
+      "owner": "NebuSec",
+      "avatar": "https://avatars.githubusercontent.com/u/263135446?v=4",
+      "age_days": 5,
+      "stars_per_day": 172.4
+    }
+  ],
+  "potential": [
+    {
+      "full_name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "desc": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 291210,
+      "forks": 36551,
+      "lang": "TypeScript",
+      "created": "2026-08-13",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "owner": "deepseek-ai",
+      "avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
+      "age_days": 114,
+      "stars_per_day": 2554.5
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 205259,
+      "forks": 11814,
+      "lang": "JavaScript",
+      "created": "2026-06-12",
+      "pushed": "2026-11-22",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules"
+      ],
+      "owner": "DietrichGebert",
+      "avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
+      "age_days": 176,
+      "stars_per_day": 1166.2
+    },
+    {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "stars": 94711,
+      "forks": 2699,
+      "lang": "JavaScript",
+      "created": "2026-09-24",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "owner": "Ebony-Vinyl",
+      "avatar": "https://avatars.githubusercontent.com/u/245557608?v=4",
+      "age_days": 72,
+      "stars_per_day": 1315.4
+    },
+    {
+      "full_name": "storytold/photocraft",
+      "url": "https://github.com/storytold/photocraft",
+      "desc": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+      "stars": 83117,
+      "forks": 14551,
+      "lang": "Rust",
+      "created": "2026-09-30",
+      "pushed": "2026-12-05",
+      "topics": [
+        "art",
+        "image-editing",
+        "image-editing-software",
+        "image-editor",
+        "images",
+        "photo-editing"
+      ],
+      "owner": "storytold",
+      "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
+      "age_days": 66,
+      "stars_per_day": 1259.3
+    },
+    {
+      "full_name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": 82482,
+      "forks": 5621,
+      "lang": "JavaScript",
+      "created": "2026-06-18",
+      "pushed": "2026-09-14",
+      "topics": [],
+      "owner": "cloudflare",
+      "avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
+      "age_days": 170,
+      "stars_per_day": 485.2
+    },
+    {
+      "full_name": "eternity4719/HowToLiveBetter",
+      "url": "https://github.com/eternity4719/HowToLiveBetter",
+      "desc": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
+      "stars": 78531,
+      "forks": 6950,
+      "lang": "HTML",
+      "created": "2026-09-07",
+      "pushed": "2026-11-30",
+      "topics": [],
+      "owner": "eternity4719",
+      "avatar": "https://avatars.githubusercontent.com/u/230156667?v=4",
+      "age_days": 89,
+      "stars_per_day": 882.4
+    },
+    {
+      "full_name": "bilawalsidhu/gods-eye-view",
+      "url": "https://github.com/bilawalsidhu/gods-eye-view",
+      "desc": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+      "stars": 68177,
+      "forks": 13574,
+      "lang": "JavaScript",
+      "created": "2026-06-22",
+      "pushed": "2026-12-05",
+      "topics": [
+        "3d-globe",
+        "cesium",
+        "flight-tracking",
+        "geospatial",
+        "geospatial-intelligence",
+        "gis"
+      ],
+      "owner": "bilawalsidhu",
+      "avatar": "https://avatars.githubusercontent.com/u/106619546?v=4",
+      "age_days": 166,
+      "stars_per_day": 410.7
+    },
+    {
+      "full_name": "boykopovar/AnyPS5",
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "desc": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "stars": 63755,
+      "forks": 6229,
+      "lang": "C++",
+      "created": "2026-08-03",
+      "pushed": "2026-12-05",
+      "topics": [
+        "anyps5",
+        "dynamic-library",
+        "game-porting",
+        "ps5",
+        "ps5-tools",
+        "spir-v"
+      ],
+      "owner": "boykopovar",
+      "avatar": "https://avatars.githubusercontent.com/u/184076081?v=4",
+      "age_days": 124,
+      "stars_per_day": 514.2
+    },
+    {
+      "full_name": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "desc": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "stars": 63274,
+      "forks": 8377,
+      "lang": "Python",
+      "created": "2026-10-17",
+      "pushed": "2026-12-04",
+      "topics": [
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "apple-tv",
+        "bloatware-removal"
+      ],
+      "owner": "Gathin23",
+      "avatar": "https://avatars.githubusercontent.com/u/94786511?v=4",
+      "age_days": 49,
+      "stars_per_day": 1291.3
+    },
+    {
+      "full_name": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "desc": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+      "stars": 54897,
+      "forks": 6617,
+      "lang": "C",
+      "created": "2026-07-01",
+      "pushed": "2026-12-03",
+      "topics": [],
+      "owner": "JustVugg",
+      "avatar": "https://avatars.githubusercontent.com/u/13022503?v=4",
+      "age_days": 157,
+      "stars_per_day": 349.7
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 51695,
+      "forks": 5945,
+      "lang": "C++",
+      "created": "2026-09-24",
+      "pushed": "2026-12-05",
+      "topics": [],
+      "owner": "Niko1221",
+      "avatar": "https://avatars.githubusercontent.com/u/86886444?v=4",
+      "age_days": 72,
+      "stars_per_day": 718.0
+    },
+    {
+      "full_name": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "desc": "Craft Anything: understand how any software works, and craft your own.",
+      "stars": 49002,
+      "forks": 9680,
+      "lang": "Rust",
+      "created": "2026-10-31",
+      "pushed": "2026-12-05",
+      "topics": [],
+      "owner": "storytold",
+      "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
+      "age_days": 35,
+      "stars_per_day": 1400.1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "stars": 45955,
+      "forks": 4238,
+      "lang": "Go",
+      "created": "2026-09-23",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "deepseek"
+      ],
+      "owner": "yetone",
+      "avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
+      "age_days": 73,
+      "stars_per_day": 629.5
+    },
+    {
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 38779,
+      "forks": 1843,
+      "lang": "Dart",
+      "created": "2026-10-25",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness"
+      ],
+      "owner": "ccch1mneyyy",
+      "avatar": "https://avatars.githubusercontent.com/u/268149062?v=4",
+      "age_days": 41,
+      "stars_per_day": 945.8
+    },
+    {
+      "full_name": "vorssaint/vorssaint-utils",
+      "url": "https://github.com/vorssaint/vorssaint-utils",
+      "desc": "Free and open-source macOS menu bar toolkit.",
+      "stars": 37563,
+      "forks": 2028,
+      "lang": "Swift",
+      "created": "2026-06-12",
+      "pushed": "2026-12-04",
+      "topics": [
+        "alt-tab",
+        "app-uninstaller",
+        "appkit",
+        "finder",
+        "free",
+        "keep-awake"
+      ],
+      "owner": "vorssaint",
+      "avatar": "https://avatars.githubusercontent.com/u/259901989?v=4",
+      "age_days": 176,
+      "stars_per_day": 213.4
+    },
+    {
+      "full_name": "anywhere-labs/dsh-desktop",
+      "url": "https://github.com/anywhere-labs/dsh-desktop",
+      "desc": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
+      "stars": 37332,
+      "forks": 1684,
+      "lang": "TypeScript",
+      "created": "2026-08-13",
+      "pushed": "2026-12-05",
+      "topics": [
+        "cordis",
+        "cordis-plugin",
+        "deepseek",
+        "deepseek-harness",
+        "desktop",
+        "dsh"
+      ],
+      "owner": "anywhere-labs",
+      "avatar": "https://avatars.githubusercontent.com/u/286827603?v=4",
+      "age_days": 114,
+      "stars_per_day": 327.5
+    },
+    {
+      "full_name": "NandhaKishorM/laya",
+      "url": "https://github.com/NandhaKishorM/laya",
+      "desc": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
+      "stars": 36196,
+      "forks": 3234,
+      "lang": "Python",
+      "created": "2026-09-18",
+      "pushed": "2026-12-05",
+      "topics": [
+        "calibration",
+        "classification",
+        "decision-model",
+        "huggingface",
+        "jev",
+        "modernbert"
+      ],
+      "owner": "NandhaKishorM",
+      "avatar": "https://avatars.githubusercontent.com/u/48623612?v=4",
+      "age_days": 78,
+      "stars_per_day": 464.1
+    },
+    {
+      "full_name": "KnifeLemon/Filee",
+      "url": "https://github.com/KnifeLemon/Filee",
+      "desc": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
+      "stars": 34084,
+      "forks": 1958,
+      "lang": "C#",
+      "created": "2026-09-29",
+      "pushed": "2026-12-05",
+      "topics": [
+        "audio-converter",
+        "avalonia",
+        "batch-conversion",
+        "converter",
+        "csharp",
+        "document-converter"
+      ],
+      "owner": "KnifeLemon",
+      "avatar": "https://avatars.githubusercontent.com/u/13937016?v=4",
+      "age_days": 67,
+      "stars_per_day": 508.7
+    },
+    {
+      "full_name": "baidu/Unlimited-OCR",
+      "url": "https://github.com/baidu/Unlimited-OCR",
+      "desc": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
+      "stars": 33169,
+      "forks": 3582,
+      "lang": "Python",
+      "created": "2026-06-18",
+      "pushed": "2026-12-02",
+      "topics": [],
+      "owner": "baidu",
+      "avatar": "https://avatars.githubusercontent.com/u/13245940?v=4",
+      "age_days": 170,
+      "stars_per_day": 195.1
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "stars": 32662,
+      "forks": 11701,
+      "lang": "Go",
+      "created": "2026-10-08",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker"
+      ],
+      "owner": "BaaRai",
+      "avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
+      "age_days": 58,
+      "stars_per_day": 563.1
+    }
+  ],
+  "active": [
+    {
+      "full_name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "desc": "A collective list of free APIs",
+      "stars": 503070,
+      "forks": 56848,
+      "lang": "Python",
+      "created": "2016-03-20",
+      "pushed": "2026-12-04",
+      "topics": [
+        "api",
+        "apis",
+        "dataset",
+        "development",
+        "free",
+        "list"
+      ],
+      "owner": "public-apis",
+      "avatar": "https://avatars.githubusercontent.com/u/51121562?v=4",
+      "age_days": 3912,
+      "stars_per_day": 128.6
+    },
+    {
+      "full_name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+      "stars": 490240,
+      "forks": 118442,
+      "lang": "TypeScript",
+      "created": "2026-04-14",
+      "pushed": "2026-12-05",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp"
+      ],
+      "owner": "morluto",
+      "avatar": "https://avatars.githubusercontent.com/u/76467478?v=4",
+      "age_days": 235,
+      "stars_per_day": 2086.1
+    },
+    {
+      "full_name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "stars": 459946,
+      "forks": 47376,
+      "lang": "TypeScript",
+      "created": "2014-12-24",
+      "pushed": "2026-12-04",
+      "topics": [
+        "careers",
+        "certification",
+        "community",
+        "curriculum",
+        "d3",
+        "education"
+      ],
+      "owner": "freeCodeCamp",
+      "avatar": "https://avatars.githubusercontent.com/u/9892522?v=4",
+      "age_days": 4364,
+      "stars_per_day": 105.4
+    },
+    {
+      "full_name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "stars": 395681,
+      "forks": 83096,
+      "lang": "TypeScript",
+      "created": "2025-11-24",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data"
+      ],
+      "owner": "openclaw",
+      "avatar": "https://avatars.githubusercontent.com/u/252820863?v=4",
+      "age_days": 376,
+      "stars_per_day": 1052.3
+    },
+    {
+      "full_name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "stars": 373345,
+      "forks": 45668,
+      "lang": "TypeScript",
+      "created": "2017-03-15",
+      "pushed": "2026-12-04",
+      "topics": [
+        "angular-roadmap",
+        "backend-roadmap",
+        "blockchain-roadmap",
+        "computer-science",
+        "dba-roadmap",
+        "developer-roadmap"
+      ],
+      "owner": "nilbuild",
+      "avatar": "https://avatars.githubusercontent.com/u/4921183?v=4",
+      "age_days": 3552,
+      "stars_per_day": 105.1
+    },
+    {
+      "full_name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "stars": 343392,
+      "forks": 16052,
+      "lang": "Other",
+      "created": "2015-06-01",
+      "pushed": "2026-12-05",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cloud",
+        "free-software",
+        "hosting",
+        "privacy"
+      ],
+      "owner": "awesome-selfhosted",
+      "avatar": "https://avatars.githubusercontent.com/u/24270415?v=4",
+      "age_days": 4205,
+      "stars_per_day": 81.7
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 340200,
+      "forks": 28830,
+      "lang": "Shell",
+      "created": "2026-02-03",
+      "pushed": "2026-12-05",
+      "topics": [],
+      "owner": "mattpocock",
+      "avatar": "https://avatars.githubusercontent.com/u/28293365?v=4",
+      "age_days": 305,
+      "stars_per_day": 1115.4
+    },
+    {
+      "full_name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "stars": 338105,
+      "forks": 29193,
+      "lang": "Python",
+      "created": "2014-06-27",
+      "pushed": "2026-12-05",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ],
+      "owner": "vinta",
+      "avatar": "https://avatars.githubusercontent.com/u/652070?v=4",
+      "age_days": 4544,
+      "stars_per_day": 74.4
+    },
+    {
+      "full_name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "desc": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 291210,
+      "forks": 36551,
+      "lang": "TypeScript",
+      "created": "2026-08-13",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "owner": "deepseek-ai",
+      "avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
+      "age_days": 114,
+      "stars_per_day": 2554.5
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "stars": 268502,
+      "forks": 61187,
+      "lang": "Python",
+      "created": "2025-07-22",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude"
+      ],
+      "owner": "NousResearch",
+      "avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
+      "age_days": 501,
+      "stars_per_day": 535.9
+    },
+    {
+      "full_name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "desc": "Linux kernel source tree",
+      "stars": 257185,
+      "forks": 67048,
+      "lang": "C",
+      "created": "2011-09-04",
+      "pushed": "2026-12-05",
+      "topics": [],
+      "owner": "torvalds",
+      "avatar": "https://avatars.githubusercontent.com/u/1024025?v=4",
+      "age_days": 5571,
+      "stars_per_day": 46.2
+    },
+    {
+      "full_name": "react/react",
+      "url": "https://github.com/react/react",
+      "desc": "The library for web and native user interfaces.",
+      "stars": 252423,
+      "forks": 52011,
+      "lang": "JavaScript",
+      "created": "2013-05-24",
+      "pushed": "2026-12-05",
+      "topics": [
+        "declarative",
+        "frontend",
+        "javascript",
+        "library",
+        "react",
+        "ui"
+      ],
+      "owner": "react",
+      "avatar": "https://avatars.githubusercontent.com/u/102812?v=4",
+      "age_days": 4943,
+      "stars_per_day": 51.1
+    }
+  ],
+  "movers": [
+    {
+      "full_name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 9126,
+      "forks": 727,
+      "lang": "Rust",
+      "created": "2026-12-02",
+      "pushed": "2026-12-05",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp"
+      ],
+      "owner": "wrong-nebula",
+      "avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
+      "age_days": 3,
+      "stars_per_day": 3042.0,
+      "delta": 1427
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 51695,
+      "forks": 5945,
+      "lang": "C++",
+      "created": "2026-09-24",
+      "pushed": "2026-12-05",
+      "topics": [],
+      "owner": "Niko1221",
+      "avatar": "https://avatars.githubusercontent.com/u/86886444?v=4",
+      "age_days": 72,
+      "stars_per_day": 718.0,
+      "delta": 690
+    },
+    {
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 38779,
+      "forks": 1843,
+      "lang": "Dart",
+      "created": "2026-10-25",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness"
+      ],
+      "owner": "ccch1mneyyy",
+      "avatar": "https://avatars.githubusercontent.com/u/268149062?v=4",
+      "age_days": 41,
+      "stars_per_day": 945.8,
+      "delta": 586
+    },
+    {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "stars": 94711,
+      "forks": 2699,
+      "lang": "JavaScript",
+      "created": "2026-09-24",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "owner": "Ebony-Vinyl",
+      "avatar": "https://avatars.githubusercontent.com/u/245557608?v=4",
+      "age_days": 72,
+      "stars_per_day": 1315.4,
+      "delta": 514
+    },
+    {
+      "full_name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "stars": 3594,
+      "forks": 224,
+      "lang": "C++",
+      "created": "2026-12-02",
+      "pushed": "2026-12-05",
+      "topics": [],
+      "owner": "mxhm11cr",
+      "avatar": "https://avatars.githubusercontent.com/u/100222176?v=4",
+      "age_days": 3,
+      "stars_per_day": 1198.0,
+      "delta": 439
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "stars": 32662,
+      "forks": 11701,
+      "lang": "Go",
+      "created": "2026-10-08",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker"
+      ],
+      "owner": "BaaRai",
+      "avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
+      "age_days": 58,
+      "stars_per_day": 563.1,
+      "delta": 420
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 205259,
+      "forks": 11814,
+      "lang": "JavaScript",
+      "created": "2026-06-12",
+      "pushed": "2026-11-22",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules"
+      ],
+      "owner": "DietrichGebert",
+      "avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
+      "age_days": 176,
+      "stars_per_day": 1166.2,
+      "delta": 385
+    },
+    {
+      "full_name": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "desc": "Craft Anything: understand how any software works, and craft your own.",
+      "stars": 49002,
+      "forks": 9680,
+      "lang": "Rust",
+      "created": "2026-10-31",
+      "pushed": "2026-12-05",
+      "topics": [],
+      "owner": "storytold",
+      "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
+      "age_days": 35,
+      "stars_per_day": 1400.1,
+      "delta": 383
+    },
+    {
+      "full_name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "stars": 969,
+      "forks": 109,
+      "lang": "Python",
+      "created": "2026-12-01",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai-key",
+        "computer-vision",
+        "home-assistant",
+        "homelab",
+        "local-ai",
+        "nvr"
+      ],
+      "owner": "seeARMS",
+      "avatar": "https://avatars.githubusercontent.com/u/3957773?v=4",
+      "age_days": 4,
+      "stars_per_day": 242.2,
+      "delta": 361
+    },
+    {
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "stars": 25812,
+      "forks": 3427,
+      "lang": "JavaScript",
+      "created": "2026-09-26",
+      "pushed": "2026-11-26",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video",
+        "animation",
+        "canvas"
+      ],
+      "owner": "lemomo-ai",
+      "avatar": "https://avatars.githubusercontent.com/u/97503247?v=4",
+      "age_days": 70,
+      "stars_per_day": 368.7,
+      "delta": 331
+    },
+    {
+      "full_name": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "desc": "LIST OF ALL MY JAILBREAKS",
+      "stars": 25358,
+      "forks": 5484,
+      "lang": "Other",
+      "created": "2026-06-18",
+      "pushed": "2026-12-04",
+      "topics": [],
+      "owner": "togg53192-cmd",
+      "avatar": "https://avatars.githubusercontent.com/u/222877182?v=4",
+      "age_days": 170,
+      "stars_per_day": 149.2,
+      "delta": 268
+    },
+    {
+      "full_name": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "desc": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "stars": 26431,
+      "forks": 1721,
+      "lang": "JavaScript",
+      "created": "2026-10-29",
+      "pushed": "2026-12-04",
+      "topics": [],
+      "owner": "heydamir",
+      "avatar": "https://avatars.githubusercontent.com/u/97800728?v=4",
+      "age_days": 37,
+      "stars_per_day": 714.4,
+      "delta": 246
+    },
+    {
+      "full_name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "desc": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 291210,
+      "forks": 36551,
+      "lang": "TypeScript",
+      "created": "2026-08-13",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "owner": "deepseek-ai",
+      "avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
+      "age_days": 114,
+      "stars_per_day": 2554.5,
+      "delta": 238
+    },
+    {
+      "full_name": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "desc": "",
+      "stars": 6885,
+      "forks": 894,
+      "lang": "Rust",
+      "created": "2026-11-27",
+      "pushed": "2026-12-05",
+      "topics": [],
+      "owner": "nvdriver",
+      "avatar": "https://avatars.githubusercontent.com/u/364642596?v=4",
+      "age_days": 8,
+      "stars_per_day": 860.6,
+      "delta": 226
+    },
+    {
+      "full_name": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "stars": 45955,
+      "forks": 4238,
+      "lang": "Go",
+      "created": "2026-09-23",
+      "pushed": "2026-12-05",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "deepseek"
+      ],
+      "owner": "yetone",
+      "avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
+      "age_days": 73,
+      "stars_per_day": 629.5,
+      "delta": 224
+    },
+    {
+      "full_name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "stars": 1611,
+      "forks": 174,
+      "lang": "Python",
+      "created": "2026-12-02",
+      "pushed": "2026-12-03",
+      "topics": [],
+      "owner": "luka0x12",
+      "avatar": "https://avatars.githubusercontent.com/u/218414541?v=4",
+      "age_days": 3,
+      "stars_per_day": 537.0,
+      "delta": 223
+    },
+    {
+      "full_name": "DEEIX-AI/cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "desc": "Native desktop apps in Rust, rendered on the CPU.",
+      "stars": 1203,
+      "forks": 63,
+      "lang": "Rust",
+      "created": "2026-11-28",
+      "pushed": "2026-12-05",
+      "topics": [
+        "cpui",
+        "framework",
+        "gui",
+        "icons",
+        "immediate-mode",
+        "rust"
+      ],
+      "owner": "DEEIX-AI",
+      "avatar": "https://avatars.githubusercontent.com/u/282221413?v=4",
+      "age_days": 7,
+      "stars_per_day": 171.9,
+      "delta": 212
+    },
+    {
+      "full_name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "stars": 2503,
+      "forks": 213,
+      "lang": "Go",
+      "created": "2026-11-28",
+      "pushed": "2026-12-05",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine"
+      ],
+      "owner": "Nwflower",
+      "avatar": "https://avatars.githubusercontent.com/u/105714958?v=4",
+      "age_days": 7,
+      "stars_per_day": 357.6,
+      "delta": 208
+    },
+    {
+      "full_name": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "desc": "Open-source plugin for designing and reviewing software with agents",
+      "stars": 25188,
+      "forks": 1867,
+      "lang": "Python",
+      "created": "2026-09-13",
+      "pushed": "2026-12-05",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills"
+      ],
+      "owner": "google",
+      "avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+      "age_days": 83,
+      "stars_per_day": 303.5,
+      "delta": 204
+    },
+    {
+      "full_name": "tshadofr/Leila",
+      "url": "https://github.com/tshadofr/Leila",
+      "desc": "VI on PC with one click. All the public port work merged with my own, in one launcher.",
+      "stars": 762,
+      "forks": 87,
+      "lang": "Rust",
+      "created": "2026-11-28",
+      "pushed": "2026-12-05",
+      "topics": [
+        "dlss",
+        "emulation",
+        "launcher",
+        "rust",
+        "tauri",
+        "xbox"
+      ],
+      "owner": "tshadofr",
+      "avatar": "https://avatars.githubusercontent.com/u/159044754?v=4",
+      "age_days": 7,
+      "stars_per_day": 108.9,
+      "delta": 203
+    }
+  ],
+  "annotations": {
+    "wrong-nebula/forma": {
+      "name": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "tag": "AI Agent",
+      "auto": true
+    },
+    "mxhm11cr/WSM": {
+      "name": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "tag": "其他",
+      "auto": true
+    },
+    "nvdriver/nvdriver": {
+      "name": "（官方未提供简介）",
+      "tag": "其他",
+      "auto": true
+    },
+    "rinbayconra1977/mit-institute-free-ai-api": {
+      "name": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "tag": "模型/推理",
+      "auto": true
+    },
+    "okimesem1983/blender-ai-mcp-addon": {
+      "name": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "tag": "AI Agent",
+      "auto": true
+    },
+    "GTA-Vl-Port-PC/.github": {
+      "name": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+      "tag": "开发工具",
+      "auto": true
+    },
+    "luka0x12/Lyra": {
+      "name": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "tag": "模型/推理",
+      "auto": true
+    },
+    "MiniMax-AI/MiniMax-M4": {
+      "name": "（官方未提供简介）",
+      "tag": "其他",
+      "auto": true
+    },
+    "RX-003/g1-multiline-research": {
+      "name": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "tag": "其他",
+      "auto": true
+    },
+    "sarvarbekabdupattoyev/dictator-win": {
+      "name": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "tag": "AI Agent",
+      "auto": true
+    },
+    "Nwflower/Reims-Go": {
+      "name": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "tag": "其他",
+      "auto": true
+    },
+    "lobomfz/VIctory-xmem": {
+      "name": "（官方未提供简介）",
+      "tag": "其他",
+      "auto": true
+    },
+    "paipiange/uncensored-nsfw-ai-zh": {
+      "name": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "tag": "其他",
+      "auto": true
+    },
+    "seeARMS/keystone": {
+      "name": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "tag": "模型/推理",
+      "auto": true
+    },
+    "openai/mcpfs": {
+      "name": "MCP Filesystem Tools",
+      "tag": "其他",
+      "auto": true
+    },
+    "Wangdev0/ebti": {
+      "name": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "tag": "开发工具",
+      "auto": true
+    },
+    "EchoStretch/kstuff-ng": {
+      "name": "（官方未提供简介）",
+      "tag": "其他",
+      "auto": true
+    },
+    "Futureppo/fuck_baidunetdisk": {
+      "name": "去你妈的限速，百度网盘不限速下载！",
+      "tag": "其他",
+      "auto": true
+    },
+    "antfu/img-auto-parallax": {
+      "name": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "tag": "其他",
+      "auto": true
+    },
+    "NebuSec/ArtexPot": {
+      "name": "Honeypots that hack the hacking agent back",
+      "tag": "AI Agent",
+      "auto": true
+    },
+    "deepseek-ai/deepseek-harness": {
+      "name": "DeepSeek 官方 Agent 框架，主打「一切皆插件」，半年拿到 24 万星",
+      "tag": "AI Agent",
+      "note": "本榜增长最快的项目，生态地位类似 Claude Code 的插件体系"
+    },
+    "DietrichGebert/ponytail": {
+      "name": "让 AI 像最懒的资深工程师那样思考——最好的代码是你从没写过的代码",
+      "tag": "Agent Skill",
+      "note": "理念是让 AI 少写代码、多复用，反向优化 token 消耗"
+    },
+    "Ebony-Vinyl/dsh-our-free-model": {
+      "name": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "tag": "AI Agent",
+      "auto": true
+    },
+    "storytold/photocraft": {
+      "name": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+      "tag": "开发工具",
+      "auto": true
+    },
+    "cloudflare/security-audit-skill": {
+      "name": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "tag": "AI Agent",
+      "auto": true
+    },
+    "eternity4719/HowToLiveBetter": {
+      "name": "高性价比人生指南：长寿防病、急救、省钱理财、法律红线、失业工伤、医保社保、婚育育儿、创业合规、出国技能，每条标明成本收益与证据等级",
+      "tag": "生活指南",
+      "note": "你正在办跨省医保备案，里面医保社保那一节可能用得上"
+    },
+    "bilawalsidhu/gods-eye-view": {
+      "name": "浏览器里的间谍卫星模拟器，游玩用的是真实开源地理数据",
+      "tag": "地理可视化"
+    },
+    "boykopovar/AnyPS5": {
+      "name": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "tag": "其他",
+      "auto": true
+    },
+    "Gathin23/cleanyourtv": {
+      "name": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "tag": "其他",
+      "auto": true
+    },
+    "JustVugg/colibri": {
+      "name": "纯 C 写的推理引擎，无依赖，把专家权重从磁盘流式加载，让普通机器也能跑超大 MoE 模型",
+      "tag": "本地推理"
+    },
+    "Niko1221/Strata": {
+      "name": "让 125B 超大模型跑在 8GB 显卡上：一键安装，本地起 OpenAI/Anthropic 兼容接口",
+      "tag": "本地推理",
+      "note": "显存不够跑大模型的痛点方案，消费级硬件就能用"
+    },
+    "storytold/craft-anything": {
+      "name": "Craft Anything: understand how any software works, and craft your own.",
+      "tag": "其他",
+      "auto": true
+    },
+    "yetone/magpie": {
+      "name": "一个菜单栏工具，统一管理各家 AI 模型：让 Codex 跑 DeepSeek、Claude Code 跑 Kimi",
+      "tag": "开发工具"
+    },
+    "ccch1mneyyy/dsh-Go": {
+      "name": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "tag": "AI Agent",
+      "auto": true
+    },
+    "vorssaint/vorssaint-utils": {
+      "name": "Free and open-source macOS menu bar toolkit.",
+      "tag": "其他",
+      "auto": true
+    },
+    "anywhere-labs/dsh-desktop": {
+      "name": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
+      "tag": "AI Agent",
+      "auto": true
+    },
+    "NandhaKishorM/laya": {
+      "name": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
+      "tag": "模型/推理",
+      "auto": true
+    },
+    "KnifeLemon/Filee": {
+      "name": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
+      "tag": "开发工具",
+      "auto": true
+    },
+    "baidu/Unlimited-OCR": {
+      "name": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
+      "tag": "其他",
+      "auto": true
+    },
+    "BaaRai/ARTEX": {
+      "name": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "tag": "AI Agent",
+      "auto": true
+    },
+    "public-apis/public-apis": {
+      "name": "免费 API 大合集，做项目找数据源先看这个",
+      "tag": "资源合集",
+      "note": "48 万星，程序员必备清单"
+    },
+    "morluto/rea": {
+      "name": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+      "tag": "AI Agent",
+      "auto": true
+    },
+    "freeCodeCamp/freeCodeCamp": {
+      "name": "免费学编程的课程与代码库",
+      "tag": "学习资源"
+    },
+    "openclaw/openclaw": {
+      "name": "跨平台通用 AI 助手，主打「真能干活」",
+      "tag": "AI Agent"
+    },
+    "nilbuild/developer-roadmap": {
+      "name": "开发者成长路线图，各技术方向该学什么一目了然",
+      "tag": "学习资源"
+    },
+    "awesome-selfhosted/awesome-selfhosted": {
+      "name": "可自托管的开源网络服务清单",
+      "tag": "资源合集"
+    },
+    "mattpocock/skills": {
+      "name": "一线工程师的真实 Agent 技能库",
+      "tag": "Agent Skill"
+    },
+    "vinta/awesome-python": {
+      "name": "Python 工具大全：想做 X，该用哪个库",
+      "tag": "资源合集"
+    },
+    "NousResearch/hermes-agent": {
+      "name": "随你一起成长的 Agent",
+      "tag": "AI Agent"
+    },
+    "torvalds/linux": {
+      "name": "Linux 内核源码",
+      "tag": "操作系统"
+    },
+    "react/react": {
+      "name": "React 前端框架源码",
+      "tag": "前端框架"
+    }
+  }
+}
