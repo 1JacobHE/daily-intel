@@ -1,21 +1,16 @@
 {
-  "wrong-nebula/forma": {
-    "name": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "gamingwithhomie/larp": {
     "name": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
     "tag": "其他",
     "auto": true
   },
-  "mxhm11cr/WSM": {
-    "name": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-    "tag": "其他",
+  "wrong-nebula/forma": {
+    "name": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "tag": "AI Agent",
     "auto": true
   },
-  "nvdriver/nvdriver": {
-    "name": "（官方未提供简介）",
+  "mxhm11cr/WSM": {
+    "name": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
     "tag": "其他",
     "auto": true
   },
@@ -29,14 +24,14 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "openai/mcpfs": {
+    "name": "MCP Filesystem Tools",
+    "tag": "其他",
+    "auto": true
+  },
   "luka0x12/Lyra": {
     "name": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
     "tag": "模型/推理",
-    "auto": true
-  },
-  "GTA-Vl-Port-PC/.github": {
-    "name": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
-    "tag": "开发工具",
     "auto": true
   },
   "MiniMax-AI/MiniMax-M4": {
@@ -44,19 +39,29 @@
     "tag": "其他",
     "auto": true
   },
-  "openai/mcpfs": {
-    "name": "MCP Filesystem Tools",
+  "google-deepmind/formal-papers": {
+    "name": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
     "tag": "其他",
     "auto": true
   },
-  "Nwflower/Reims-Go": {
-    "name": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-    "tag": "其他",
+  "GTA-Vl-Port-PC/.github": {
+    "name": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+    "tag": "开发工具",
     "auto": true
   },
   "DimitriFourny/vibeOS": {
     "name": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
     "tag": "模型/推理",
+    "auto": true
+  },
+  "xikhar/pixelcore": {
+    "name": "An Agent Skill for making pixel art games and animations",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "Nwflower/Reims-Go": {
+    "name": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "tag": "其他",
     "auto": true
   },
   "RX-003/g1-multiline-research": {
@@ -69,14 +74,14 @@
     "tag": "其他",
     "auto": true
   },
-  "sarvarbekabdupattoyev/dictator-win": {
-    "name": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "paipiange/uncensored-nsfw-ai-zh": {
     "name": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
     "tag": "其他",
+    "auto": true
+  },
+  "sarvarbekabdupattoyev/dictator-win": {
+    "name": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+    "tag": "AI Agent",
     "auto": true
   },
   "seeARMS/keystone": {
@@ -84,14 +89,9 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "EchoStretch/kstuff-ng": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
-    "auto": true
-  },
-  "Wangdev0/ebti": {
-    "name": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-    "tag": "开发工具",
+  "ibelick/skills": {
+    "name": "Making things with agents.",
+    "tag": "AI Agent",
     "auto": true
   },
   "Futureppo/fuck_baidunetdisk": {
@@ -186,14 +186,14 @@
     "tag": "开发工具",
     "auto": true
   },
-  "baidu/Unlimited-OCR": {
-    "name": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
-    "tag": "其他",
-    "auto": true
-  },
   "BaaRai/ARTEX": {
     "name": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "tag": "AI Agent",
+    "auto": true
+  },
+  "baidu/Unlimited-OCR": {
+    "name": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
+    "tag": "其他",
     "auto": true
   },
   "public-apis/public-apis": {
@@ -213,10 +213,6 @@
   "openclaw/openclaw": {
     "name": "跨平台通用 AI 助手，主打「真能干活」",
     "tag": "AI Agent"
-  },
-  "nilbuild/developer-roadmap": {
-    "name": "开发者成长路线图，各技术方向该学什么一目了然",
-    "tag": "学习资源"
   },
   "awesome-selfhosted/awesome-selfhosted": {
     "name": "可自托管的开源网络服务清单",
@@ -241,5 +237,10 @@
   "react/react": {
     "name": "React 前端框架源码",
     "tag": "前端框架"
+  },
+  "anomalyco/opencode": {
+    "name": "The open source coding agent.",
+    "tag": "AI Agent",
+    "auto": true
   }
 }
