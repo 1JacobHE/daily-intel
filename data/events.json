@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 00:34",
+  "generated_at": "2026-12-06 08:00",
   "events": [
     {
       "eid": "4bda347cdc",
@@ -28,8 +28,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": "新能源车",
       "topicLabel": "新能源车",
       "merged": true,
@@ -145,21 +145,20 @@
       "rank_score": 46.6
     },
     {
-      "eid": "f02dbb2e8e",
-      "ekey": "万吨钠电正极材料|容百集团",
-      "kind": "topic_line",
-      "title": "容百集团襄阳（一期）年产20万吨钠电正极材料一体化项目开工",
-      "body": "据“襄阳发布”，12月5日，襄阳市委书记彭勇，市委副书记、市长杜海洋到高新区调研重点项目建设工作，并出席容百集团襄阳（一期）年产20万吨钠电正极材料一体化项目开工活动，强调要努力打造钠离子电池正极材料产业高地，培育壮大新能源新材料产业集群。",
-      "dim": "risk",
-      "dimName": "市场资金面",
+      "eid": "8e8d433e97",
+      "ekey": "德国天然气储备率跌破明显低于往年",
+      "kind": "event_line",
+      "title": "德国天然气储备率跌破50% 明显低于往年同期水平",
+      "body": "当地时间12月5日，总台记者获悉，欧洲天然气基础设施协会公布的数据显示，德国天然气储备率已降至约49.2%，明显低于去年同期的65.6%，也低于目前欧盟62.5%的平均水平。",
+      "dim": "military",
+      "dimName": "军事地缘",
       "impact": "neutral",
       "sectors": [
-        "新能源/锂电",
         "石油/能源"
       ],
-      "ctypeName": "技术进展",
+      "ctypeName": "经济数据",
       "tier": "T1.5",
-      "score": 76.5,
+      "score": 73.0,
       "heat": 1.0,
       "source_count": 1,
       "sources": [
@@ -168,25 +167,25 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
+      "fresh6h": true,
+      "risingHeat": true,
       "topic": null,
       "topicLabel": "",
       "merged": false,
       "member_count": 1,
       "members": [
         {
-          "title": "容百集团襄阳（一期）年产20万吨钠电正极材料一体化项目开工",
+          "title": "德国天然气储备率跌破50% 明显低于往年同期水平",
           "src": "东方财富",
-          "time": "2026-12-05 15:26:00",
-          "body": "据“襄阳发布”，12月5日，襄阳市委书记彭勇，市委副书记、市长杜海洋到高新区调研重点项目建设工作，并出席容百集团襄阳（一期）年产20万吨钠电正极材料一体化项目开工活动，强调要努力打造钠离子电池正极材料产业高地，培育壮大新能源新材料产业集群。",
-          "score": 76.5
+          "time": "2026-12-06 04:32:15",
+          "body": "当地时间12月5日，总台记者获悉，欧洲天然气基础设施协会公布的数据显示，德国天然气储备率已降至约49.2%，明显低于去年同期的65.6%，也低于目前欧盟62.5%的平均水平。",
+          "score": 73.0
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-12-05 15:26:00",
-      "rank_score": 45.6
+      "time": "2026-12-06 04:32:15",
+      "rank_score": 44.2
     },
     {
       "eid": "b0a94339bb",
@@ -212,8 +211,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -257,8 +256,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -276,6 +275,51 @@
       "related": [],
       "time": "2026-12-05 19:20:36",
       "rank_score": 43.6
+    },
+    {
+      "eid": "893e4783e3",
+      "ekey": "中国驻沙特使馆发布安全提醒",
+      "kind": "event_line",
+      "title": "中国驻沙特使馆发布安全提醒",
+      "body": "当地时间12月5日晚，中国驻沙特大使馆发布安全提醒。鉴于地区紧张局势进一步升温，中国驻沙特使领馆再次提醒在沙中资机构和中国公民，非必要不外出，远离标志性高层建筑、机场、能源电力设施和军事基地等敏感区域。收到警报或遇到紧急情况时，应保持冷静，立即就地避险。",
+      "dim": "military",
+      "dimName": "军事地缘",
+      "impact": "neutral",
+      "sectors": [
+        "黄金/贵金属",
+        "石油/能源",
+        "电力/公用"
+      ],
+      "ctypeName": "行业观点",
+      "tier": "T1.5",
+      "score": 70.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": "中东",
+      "topicLabel": "中东局势",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "中国驻沙特使馆发布安全提醒",
+          "src": "东方财富",
+          "time": "2026-12-06 02:18:20",
+          "body": "当地时间12月5日晚，中国驻沙特大使馆发布安全提醒。鉴于地区紧张局势进一步升温，中国驻沙特使领馆再次提醒在沙中资机构和中国公民，非必要不外出，远离标志性高层建筑、机场、能源电力设施和军事基地等敏感区域。收到警报或遇到紧急情况时，应保持冷静，立即就地避险。",
+          "score": 70.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 02:18:20",
+      "rank_score": 43.0
     },
     {
       "eid": "9a081ad90f",
@@ -343,8 +387,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -473,8 +517,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -492,6 +536,50 @@
       "related": [],
       "time": "2026-12-05 20:09:28",
       "rank_score": 42.0
+    },
+    {
+      "eid": "9fb9892312",
+      "ekey": "焦前沿领域和科技",
+      "kind": "topic_line",
+      "title": "2026腾冲科学家论坛聚焦前沿领域和科技成果产业转化",
+      "body": "2026腾冲科学家论坛12月5日在云南省腾冲市开幕，包括诺贝尔奖、图灵奖得主以及120余位院士、98位国内外大学校长在内的千余位专家学者和企业家、金融家代表齐聚，以“科学·智创世界绿引未来”为主题，共话人工智能、科技创新与产业发展等。",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "impact": "neutral",
+      "sectors": [
+        "AI应用/软件",
+        "券商/大金融"
+      ],
+      "ctypeName": "行业观点",
+      "tier": "T1.5",
+      "score": 67.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "2026腾冲科学家论坛聚焦前沿领域和科技成果产业转化",
+          "src": "东方财富",
+          "time": "2026-12-06 04:52:00",
+          "body": "2026腾冲科学家论坛12月5日在云南省腾冲市开幕，包括诺贝尔奖、图灵奖得主以及120余位院士、98位国内外大学校长在内的千余位专家学者和企业家、金融家代表齐聚，以“科学·智创世界绿引未来”为主题，共话人工智能、科技创新与产业发展等。",
+          "score": 67.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 04:52:00",
+      "rank_score": 41.8
     },
     {
       "eid": "70962dda64",
@@ -516,8 +604,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": "AI芯片",
       "topicLabel": "AI 芯片与算力",
       "merged": false,
@@ -560,8 +648,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -579,6 +667,49 @@
       "related": [],
       "time": "2026-12-05 20:53:00",
       "rank_score": 41.2
+    },
+    {
+      "eid": "4203e12cda",
+      "ekey": "多家中小银行|本轮中小银行",
+      "kind": "topic_line",
+      "title": "银行密集发行大额存单",
+      "body": "近日，多家中小银行发行大额存单产品。《中国经营报》记者采访了解到，本轮中小银行集中推出大额存单，主要是为稳定核心负债，适配当下居民储蓄偏好。不少储蓄产品近期到期，银行此时发售大额存单，有精准承接这部分资金的考量。",
+      "dim": "military",
+      "dimName": "军事地缘",
+      "impact": "neutral",
+      "sectors": [
+        "券商/大金融"
+      ],
+      "ctypeName": "行业观点",
+      "tier": "T1.5",
+      "score": 65.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "银行密集发行大额存单",
+          "src": "东方财富",
+          "time": "2026-12-06 05:32:51",
+          "body": "近日，多家中小银行发行大额存单产品。《中国经营报》记者采访了解到，本轮中小银行集中推出大额存单，主要是为稳定核心负债，适配当下居民储蓄偏好。不少储蓄产品近期到期，银行此时发售大额存单，有精准承接这部分资金的考量。",
+          "score": 65.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 05:32:51",
+      "rank_score": 41.0
     },
     {
       "eid": "34843c605a",
@@ -605,49 +736,6 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "非农爆冷美股意外暴跌 年末行情还有戏吗？",
-          "src": "东方财富",
-          "time": "2026-12-05 20:38:00",
-          "body": "美国关键非农数据意外爆冷。12月4日，美国劳工统计局公布的数据显示，11月季调后非农就业人数减少6000人，市场预期为增加9万人。9月和10月数据合计下修7.8万人，9月新增就业修正后仅剩3000人。分行业看，休闲和酒店业、运输仓储业以及政府部门是主要拖累，零售业和金融业也在减少岗位。医疗保健和制造业则分别新增1.7万和1.3万个岗位，后者持续受益于AI投资热潮和国防开支增加。",
-          "score": 65.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 20:38:00",
-      "rank_score": 41.0
-    },
-    {
-      "eid": "33644ae379",
-      "ekey": "公司在消费电子|安利股份",
-      "kind": "topic_line",
-      "title": "安利股份：公司与苹果合作深化 有新项目处于开发阶段",
-      "body": "安利股份(300218)12月4日接受机构调研时表示，公司在消费电子品类具有良好的先发优势，覆盖了国内外较多品牌客户，在其部分终端产品及官方配件上实现应用，近两年公司消费电子品类销售情况总体稳定。公司与苹果合作深化，有新项目处于开发阶段。同时积极拓展谷歌、亚马逊等品牌，努力提高市场份额。",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "impact": "bull",
-      "sectors": [
-        "消费/白酒"
-      ],
-      "ctypeName": "行业观点",
-      "tier": "T1.5",
-      "score": 65.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
       "fresh6h": false,
       "risingHeat": false,
       "topic": null,
@@ -656,17 +744,60 @@
       "member_count": 1,
       "members": [
         {
-          "title": "安利股份：公司与苹果合作深化 有新项目处于开发阶段",
+          "title": "非农爆冷美股意外暴跌 年末行情还有戏吗？",
           "src": "东方财富",
-          "time": "2026-12-05 16:16:00",
-          "body": "安利股份(300218)12月4日接受机构调研时表示，公司在消费电子品类具有良好的先发优势，覆盖了国内外较多品牌客户，在其部分终端产品及官方配件上实现应用，近两年公司消费电子品类销售情况总体稳定。公司与苹果合作深化，有新项目处于开发阶段。同时积极拓展谷歌、亚马逊等品牌，努力提高市场份额。",
+          "time": "2026-12-06 00:01:00",
+          "body": "美国关键非农数据意外爆冷。12月4日，美国劳工统计局公布的数据显示，11月季调后非农就业人数减少6000人，市场预期为增加9万人。9月和10月数据合计下修7.8万人，9月新增就业修正后仅剩3000人。分行业看，休闲和酒店业、运输仓储业以及政府部门是主要拖累，零售业和金融业也在减少岗位。医疗保健和制造业则分别新增1.7万和1.3万个岗位，后者持续受益于AI投资热潮和国防开支增加。",
           "score": 65.0
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-12-05 16:16:00",
+      "time": "2026-12-06 00:01:00",
       "rank_score": 41.0
+    },
+    {
+      "eid": "136b5f231f",
+      "ekey": "财通证券",
+      "kind": "topic_line",
+      "title": "财通证券与吉林省柳河县人民政府签署战略合作协议",
+      "body": "12月5日，财通证券与吉林省柳河县人民政府签署战略合作协议。财通证券党委书记、董事长章启诚表示，希望财通证券与柳河县能够打造浙吉合作样板、政企联动样板、产融协作样板，财通证券将充分发挥专业优势，全力做好综合金融服务。通化市政协党组成员、柳河县委书记刘忠波表示，希望双方将以此次签约为契机，推动金融资源与地方国资、优势产业深度融合，共同打造政企协同、产融共赢的吉浙对口合作新标杆。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bull",
+      "sectors": [
+        "券商/大金融"
+      ],
+      "ctypeName": "公司事件",
+      "tier": "T1.5",
+      "score": 64.5,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "财通证券与吉林省柳河县人民政府签署战略合作协议",
+          "src": "东方财富",
+          "time": "2026-12-06 07:27:00",
+          "body": "12月5日，财通证券与吉林省柳河县人民政府签署战略合作协议。财通证券党委书记、董事长章启诚表示，希望财通证券与柳河县能够打造浙吉合作样板、政企联动样板、产融协作样板，财通证券将充分发挥专业优势，全力做好综合金融服务。通化市政协党组成员、柳河县委书记刘忠波表示，希望双方将以此次签约为契机，推动金融资源与地方国资、优势产业深度融合，共同打造政企协同、产融共赢的吉浙对口合作新标杆。",
+          "score": 64.5
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 07:27:00",
+      "rank_score": 40.8
     },
     {
       "eid": "d9ffaca46d",
@@ -689,8 +820,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -733,8 +864,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -743,14 +874,14 @@
         {
           "title": "特斯拉辅助驾驶国内开推 实测像“外国老司机刚来中国”",
           "src": "东方财富",
-          "time": "2026-12-05 19:29:03",
+          "time": "2026-12-05 19:25:03",
           "body": "12月4日，特斯拉中国发布OTA软件更新公告，宣布特斯拉辅助驾驶在国内开始分批推送，首批覆盖10款车型。本次推送软件版本为2026.26.300.12及2026.14.300.5，业内普遍认为其对应海外的FSDV14。多位博主连夜实测，评价称“类似外国老司机来中国开车，还不熟悉本地的规则”，“仍然有很多细节要修正”。",
           "score": 64.0
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-12-05 19:29:03",
+      "time": "2026-12-05 19:25:03",
       "rank_score": 40.6
     },
     {
@@ -777,8 +908,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -864,8 +995,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -883,6 +1014,47 @@
       "related": [],
       "time": "2026-12-05 21:23:31",
       "rank_score": 40.2
+    },
+    {
+      "eid": "5e3841fe8a",
+      "ekey": "珠海航展开幕在即多家A股公司参展",
+      "kind": "event_line",
+      "title": "珠海航展开幕在即 多家A股公司参展",
+      "body": "12月7日至13日，第十六届珠海航展将在广东珠海举办。今年恰逢珠海航展创办30周年，参展规模再创新高，已有来自近50个国家和地区的超1100家企业确定参展，参展装备超过3000件，“首展”“首秀”展品占比约10%。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bull",
+      "sectors": [],
+      "ctypeName": "行业观点",
+      "tier": "T1.5",
+      "score": 62.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "珠海航展开幕在即 多家A股公司参展",
+          "src": "东方财富",
+          "time": "2026-12-06 05:52:00",
+          "body": "12月7日至13日，第十六届珠海航展将在广东珠海举办。今年恰逢珠海航展创办30周年，参展规模再创新高，已有来自近50个国家和地区的超1100家企业确定参展，参展装备超过3000件，“首展”“首秀”展品占比约10%。",
+          "score": 62.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 05:52:00",
+      "rank_score": 39.8
     },
     {
       "eid": "7a0662de90",
@@ -905,8 +1077,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -926,18 +1098,18 @@
       "rank_score": 39.8
     },
     {
-      "eid": "53e6844b2c",
-      "ekey": "中国人民银行|出席国际货币基金",
-      "kind": "topic_line",
-      "title": "中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议",
-      "body": "12月4日，国际货币基金组织上海中心举办第二届年度研究会议。中国人民银行副行长宣昌能应邀出席并发表主旨演讲。宣昌能表示，今年以来中国经济展现出强劲韧性和活力，内需结构持续改善，外需走势保持稳健。",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "impact": "bull",
+      "eid": "880ff9441e",
+      "ekey": "国家级脑机接口数据中心启动建设",
+      "kind": "event_line",
+      "title": "国家级脑机接口数据中心启动建设",
+      "body": "在12月5日举行的浦江创新论坛2026脑机接口大会开幕式上，国家级脑机接口数据中心正式启动建设。据悉，国家级脑机接口数据中心由临港实验室牵头建设，是一个公益性数据基础设施，将汇聚高质量、大规模的脑机接口数据，为基础研究和自主技术体系建设提供支撑。",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "impact": "neutral",
       "sectors": [
-        "券商/大金融"
+        "算力/数据中心"
       ],
-      "ctypeName": "政策发布",
+      "ctypeName": "行业观点",
       "tier": "T1.5",
       "score": 61.5,
       "heat": 1.0,
@@ -948,6 +1120,90 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "国家级脑机接口数据中心启动建设",
+          "src": "东方财富",
+          "time": "2026-12-06 03:12:41",
+          "body": "在12月5日举行的浦江创新论坛2026脑机接口大会开幕式上，国家级脑机接口数据中心正式启动建设。据悉，国家级脑机接口数据中心由临港实验室牵头建设，是一个公益性数据基础设施，将汇聚高质量、大规模的脑机接口数据，为基础研究和自主技术体系建设提供支撑。",
+          "score": 61.5
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 03:12:41",
+      "rank_score": 39.6
+    },
+    {
+      "eid": "5d1c72002e",
+      "ekey": "郑州跑出工业增长加速度",
+      "kind": "event_line",
+      "title": "郑州跑出工业增长加速度",
+      "body": "本报郑州12月5日讯（记者夏先清、杨子佩）河南省郑州市最新发布的工业运行数据显示，今年前10个月，郑州规模以上工业增加值同比增长14.2%，比前三季度加快1个百分点。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bull",
+      "sectors": [],
+      "ctypeName": "经济数据",
+      "tier": "T2",
+      "score": 61.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "新浪财经"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "郑州跑出工业增长加速度",
+          "src": "新浪财经",
+          "time": "2026-12-06 05:46:47",
+          "body": "本报郑州12月5日讯（记者夏先清、杨子佩）河南省郑州市最新发布的工业运行数据显示，今年前10个月，郑州规模以上工业增加值同比增长14.2%，比前三季度加快1个百分点。",
+          "score": 61.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 05:46:47",
+      "rank_score": 39.4
+    },
+    {
+      "eid": "4f074ed72e",
+      "ekey": "美国今年麻疹确诊病例接近例",
+      "kind": "event_line",
+      "title": "美国今年麻疹确诊病例接近7000例",
+      "body": "美国疾病控制和预防中心4日公布的最新数据显示，截至3日，美国今年累计报告麻疹确诊病例6943例，是去年全年病例数的3倍多，为1991年以来年度最高水平。数据显示，今年以来，美国47个州和地区共报告6924例麻疹病例，另有19例为赴美国际访客。目前已有775名患者住院治疗。约97%的确诊病例未接种过麻疹疫苗或接种情况不明。美疾控中心统计显示，今年美国麻疹相关死亡病例已增至12例。不过，各州卫生部门公布的相关数据与疾控中心统计有所不同。11月17日，泛美卫生组织宣布，美国已失去麻疹消除状态认证，不再被认定为“麻疹消除国”。（新华社）",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "neutral",
+      "sectors": [
+        "医药/生物"
+      ],
+      "ctypeName": "经济数据",
+      "tier": "T2",
+      "score": 61.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "同花顺"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
       "fresh6h": false,
       "risingHeat": false,
       "topic": null,
@@ -956,33 +1212,31 @@
       "member_count": 1,
       "members": [
         {
-          "title": "中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议",
-          "src": "东方财富",
-          "time": "2026-12-05 16:21:53",
-          "body": "12月4日，国际货币基金组织上海中心举办第二届年度研究会议。中国人民银行副行长宣昌能应邀出席并发表主旨演讲。宣昌能表示，今年以来中国经济展现出强劲韧性和活力，内需结构持续改善，外需走势保持稳健。",
-          "score": 61.5
+          "title": "美国今年麻疹确诊病例接近7000例",
+          "src": "同花顺",
+          "time": "2026-12-05 16:20:07",
+          "body": "美国疾病控制和预防中心4日公布的最新数据显示，截至3日，美国今年累计报告麻疹确诊病例6943例，是去年全年病例数的3倍多，为1991年以来年度最高水平。数据显示，今年以来，美国47个州和地区共报告6924例麻疹病例，另有19例为赴美国际访客。目前已有775名患者住院治疗。约97%的确诊病例未接种过麻疹疫苗或接种情况不明。美疾控中心统计显示，今年美国麻疹相关死亡病例已增至12例。不过，各州卫生部门公布的相关数据与疾控中心统计有所不同。11月17日，泛美卫生组织宣布，美国已失去麻疹消除状态认证，不再被认定为“麻疹消除国”。（新华社）",
+          "score": 61.0
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-12-05 16:21:53",
-      "rank_score": 39.6
+      "time": "2026-12-05 16:20:07",
+      "rank_score": 39.4
     },
     {
-      "eid": "15f961e31e",
-      "ekey": "国际原子能机构扎波罗热核电站相关",
+      "eid": "7f76377ef5",
+      "ekey": "天涨停年内翻倍东方海洋及相关责任",
       "kind": "event_line",
-      "title": "国际原子能机构：扎波罗热核电站相关区域第九次局部停火生效",
-      "body": "国际原子能机构总干事格罗西当地时间12月5日表示，在该机构斡旋下，俄罗斯和乌克兰在扎波罗热核电站相关区域达成的第九次局部停火当天生效，核电站外部供电线路的修复工作已经展开。",
-      "dim": "military",
-      "dimName": "军事地缘",
-      "impact": "neutral",
-      "sectors": [
-        "电力/公用"
-      ],
-      "ctypeName": "海外宏观",
+      "title": "11天6涨停、年内翻倍！东方海洋及相关责任人因未及时披露关联交易收监管函",
+      "body": "自11月20日以来，东方海洋（002086）11个交易日收获6个涨停板，截至12月4日收报4.91元，今年以来公司股价累计涨幅约112.55%。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bull",
+      "sectors": [],
+      "ctypeName": "市场动作",
       "tier": "T1.5",
-      "score": 61.0,
+      "score": 60.5,
       "heat": 1.0,
       "source_count": 1,
       "sources": [
@@ -999,17 +1253,58 @@
       "member_count": 1,
       "members": [
         {
-          "title": "国际原子能机构：扎波罗热核电站相关区域第九次局部停火生效",
+          "title": "11天6涨停、年内翻倍！东方海洋及相关责任人因未及时披露关联交易收监管函",
           "src": "东方财富",
-          "time": "2026-12-05 16:51:28",
-          "body": "国际原子能机构总干事格罗西当地时间12月5日表示，在该机构斡旋下，俄罗斯和乌克兰在扎波罗热核电站相关区域达成的第九次局部停火当天生效，核电站外部供电线路的修复工作已经展开。",
-          "score": 61.0
+          "time": "2026-12-06 01:18:13",
+          "body": "自11月20日以来，东方海洋（002086）11个交易日收获6个涨停板，截至12月4日收报4.91元，今年以来公司股价累计涨幅约112.55%。",
+          "score": 60.5
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-12-05 16:51:28",
-      "rank_score": 39.4
+      "time": "2026-12-06 01:18:13",
+      "rank_score": 39.2
+    },
+    {
+      "eid": "f87f58ff98",
+      "ekey": "暴跌比特币跌破万美元加密货币市场",
+      "kind": "event_line",
+      "title": "暴跌20%！比特币跌破4.2万美元 加密货币市场超59万人爆仓",
+      "body": "12月5日，比特币日内持续暴跌，晚间突然短线跳水，击穿4.2万美元关口，截至发稿，跌幅扩大至20.53%，最新报41245.6美元/枚，年内累计跌超52%。比特币价格曾在2025年10月创下12.6万美元的历史高点。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bear",
+      "sectors": [],
+      "ctypeName": "市场动作",
+      "tier": "T1.5",
+      "score": 60.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": false,
+      "risingHeat": false,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "暴跌20%！比特币跌破4.2万美元 加密货币市场超59万人爆仓",
+          "src": "东方财富",
+          "time": "2026-12-05 22:06:58",
+          "body": "12月5日，比特币日内持续暴跌，晚间突然短线跳水，击穿4.2万美元关口，截至发稿，跌幅扩大至20.53%，最新报41245.6美元/枚，年内累计跌超52%。比特币价格曾在2025年10月创下12.6万美元的历史高点。",
+          "score": 60.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-05 22:06:58",
+      "rank_score": 39.0
     },
     {
       "eid": "6acb2bdab0",
@@ -1116,8 +1411,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1137,59 +1432,102 @@
       "rank_score": 38.4
     },
     {
-      "eid": "7c4f794052",
-      "ekey": "研发中心韩国半导体#大模型",
-      "kind": "topic_line",
-      "title": "SK海力士将在日本新设AI研发中心",
-      "body": "韩国半导体巨头SK海力士宣布将在日本新设人工智能（AI）相关研发中心。具体时间、规模等细节尚未公布。SK海力士表示，此举旨在“加强与日本半导体供应链的合作”。作为2027年组织架构调整的一部分，SK海力士将在日本、美国新设研发中心。(新浪财经)",
-      "dim": "tech",
-      "dimName": "AI 与科技",
+      "eid": "13d5c5f1ff",
+      "ekey": "早安宿城丨补贴元人即将截止",
+      "kind": "event_line",
+      "title": "早安，宿城丨补贴1000元/人，即将截止",
+      "body": "（来源：宿城发布）今天小雨东北风3级气温7~11°C早安呀把烦恼留在昨夜让今天的风吹满新鲜的期待补贴1000元/人，即将截止近日，据江苏省人力资源和社会保障厅消息...",
+      "dim": "risk",
+      "dimName": "市场资金面",
       "impact": "bull",
-      "sectors": [
-        "AI应用/软件",
-        "半导体/AI芯片"
-      ],
-      "ctypeName": "技术进展",
+      "sectors": [],
+      "ctypeName": "政策发布",
       "tier": "T2",
       "score": 58.5,
       "heat": 1.0,
       "source_count": 1,
       "sources": [
-        "同花顺"
+        "新浪财经"
       ],
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": "大模型",
-      "topicLabel": "大模型与 AI 应用",
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
       "merged": false,
       "member_count": 1,
       "members": [
         {
-          "title": "SK海力士将在日本新设AI研发中心",
-          "src": "同花顺",
-          "time": "2026-12-05 14:08:02",
-          "body": "韩国半导体巨头SK海力士宣布将在日本新设人工智能（AI）相关研发中心。具体时间、规模等细节尚未公布。SK海力士表示，此举旨在“加强与日本半导体供应链的合作”。作为2027年组织架构调整的一部分，SK海力士将在日本、美国新设研发中心。(新浪财经)",
+          "title": "早安，宿城丨补贴1000元/人，即将截止",
+          "src": "新浪财经",
+          "time": "2026-12-06 07:29:00",
+          "body": "（来源：宿城发布）今天小雨东北风3级气温7~11°C早安呀把烦恼留在昨夜让今天的风吹满新鲜的期待补贴1000元/人，即将截止近日，据江苏省人力资源和社会保障厅消息...",
           "score": 58.5
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-12-05 14:08:02",
+      "time": "2026-12-06 07:29:00",
       "rank_score": 38.4
     },
     {
-      "eid": "872022078b",
-      "ekey": "成渝地区双城经济圈六年来外贸进出",
+      "eid": "0b2d92f316",
+      "ekey": "海宁人这项补贴即将截止",
       "kind": "event_line",
-      "title": "成渝地区双城经济圈六年来外贸进出口规模近12万亿",
-      "body": "成渝地区双城经济圈是西部陆海新通道的起点，具有连接西南西北，沟通东亚与东南亚、南亚的独特优势。据海关统计，成渝地区双城经济圈建设六年来，发展动能足、势头强，外贸进出口规模近12万亿元。（央视新闻）",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "impact": "neutral",
-      "sectors": [],
+      "title": "@海宁人，这项补贴即将截止",
+      "body": "@海宁人，注意这项补贴申领倒计时浙江省商务厅发布关于2026年家电、数码智能家居产品以旧换新补贴截止日期的公告根据商务部消费品以旧换新工作部署...",
+      "dim": "military",
+      "dimName": "军事地缘",
+      "impact": "bull",
+      "sectors": [
+        "消费/白酒"
+      ],
+      "ctypeName": "政策发布",
+      "tier": "T2",
+      "score": 57.5,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "新浪财经"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "@海宁人，这项补贴即将截止",
+          "src": "新浪财经",
+          "time": "2026-12-06 06:30:00",
+          "body": "@海宁人，注意这项补贴申领倒计时浙江省商务厅发布关于2026年家电、数码智能家居产品以旧换新补贴截止日期的公告根据商务部消费品以旧换新工作部署...",
+          "score": 57.5
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 06:30:00",
+      "rank_score": 38.0
+    },
+    {
+      "eid": "2523acfbbf",
+      "ekey": "国产储能产品海外爆单储能产品订单",
+      "kind": "event_line",
+      "title": "国产储能产品海外爆单 储能产品订单火到按小时发货",
+      "body": "今年以来，我国储能产品海外销售持续火热。深圳一家储能企业负责人介绍，“今年是史上卖得最好的，现在我们的产品在欧洲属于脱销的状态，原来我们是按天来排发运物流，但现在我们是按小时来发运的。”记者了解到，由于春节期间工厂放假、船期减少，海外客户通常提前下单，目前，已经有不少企业提前备货，部分企业明年一季度订单已经锁定。数据显示，今年前三季度全球储能电池出货量达779.9GWh（吉瓦时），同比增长73%，出货量前17名的企业中16家来自中国，合计市场份额超过92%。（央视财经）",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bull",
+      "sectors": [
+        "新能源/锂电",
+        "航运/物流"
+      ],
       "ctypeName": "经济数据",
       "tier": "T2",
       "score": 57.5,
@@ -1209,16 +1547,16 @@
       "member_count": 1,
       "members": [
         {
-          "title": "成渝地区双城经济圈六年来外贸进出口规模近12万亿",
+          "title": "国产储能产品海外爆单 储能产品订单火到按小时发货",
           "src": "同花顺",
-          "time": "2026-12-05 13:49:24",
-          "body": "成渝地区双城经济圈是西部陆海新通道的起点，具有连接西南西北，沟通东亚与东南亚、南亚的独特优势。据海关统计，成渝地区双城经济圈建设六年来，发展动能足、势头强，外贸进出口规模近12万亿元。（央视新闻）",
+          "time": "2026-12-05 15:42:15",
+          "body": "今年以来，我国储能产品海外销售持续火热。深圳一家储能企业负责人介绍，“今年是史上卖得最好的，现在我们的产品在欧洲属于脱销的状态，原来我们是按天来排发运物流，但现在我们是按小时来发运的。”记者了解到，由于春节期间工厂放假、船期减少，海外客户通常提前下单，目前，已经有不少企业提前备货，部分企业明年一季度订单已经锁定。数据显示，今年前三季度全球储能电池出货量达779.9GWh（吉瓦时），同比增长73%，出货量前17名的企业中16家来自中国，合计市场份额超过92%。（央视财经）",
           "score": 57.5
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-12-05 13:49:24",
+      "time": "2026-12-05 15:42:15",
       "rank_score": 38.0
     },
     {
@@ -1242,8 +1580,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1263,24 +1601,25 @@
       "rank_score": 37.8
     },
     {
-      "eid": "ad0ec6d439",
-      "ekey": "油价调整最新消息",
+      "eid": "7fdb278831",
+      "ekey": "俄国家原子能公司扎波罗热核电站恢",
       "kind": "event_line",
-      "title": "油价调整最新消息！",
-      "body": "按照成品油的调价规则，下次油价调整将在12月10日（下周四）24时进行。本轮行情变化一波三折。开始统计时，预估涨幅一度接近200元/吨。",
-      "dim": "risk",
-      "dimName": "市场资金面",
+      "title": "俄国家原子能公司：扎波罗热核电站恢复外部供电",
+      "body": "当地时间12月5日，俄罗斯国家原子能公司首席执行官利哈乔夫表示，扎波罗热核电站外部供电已恢复，但目前仍面临柴油储备不足的难题。他指出，俄方正全力以最安全的方式组织燃料运送。",
+      "dim": "military",
+      "dimName": "军事地缘",
       "impact": "neutral",
       "sectors": [
-        "石油/能源"
+        "石油/能源",
+        "电力/公用"
       ],
-      "ctypeName": "经济数据",
-      "tier": "T2",
-      "score": 57.0,
+      "ctypeName": "海外宏观",
+      "tier": "T1.5",
+      "score": 56.5,
       "heat": 1.0,
       "source_count": 1,
       "sources": [
-        "新浪财经"
+        "东方财富"
       ],
       "isNew": true,
       "isRising": false,
@@ -1293,17 +1632,60 @@
       "member_count": 1,
       "members": [
         {
-          "title": "油价调整最新消息！",
-          "src": "新浪财经",
-          "time": "2026-12-05 23:20:00",
-          "body": "按照成品油的调价规则，下次油价调整将在12月10日（下周四）24时进行。本轮行情变化一波三折。开始统计时，预估涨幅一度接近200元/吨。",
-          "score": 57.0
+          "title": "俄国家原子能公司：扎波罗热核电站恢复外部供电",
+          "src": "东方财富",
+          "time": "2026-12-06 03:52:23",
+          "body": "当地时间12月5日，俄罗斯国家原子能公司首席执行官利哈乔夫表示，扎波罗热核电站外部供电已恢复，但目前仍面临柴油储备不足的难题。他指出，俄方正全力以最安全的方式组织燃料运送。",
+          "score": 56.5
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-12-05 23:20:00",
-      "rank_score": 37.8
+      "time": "2026-12-06 03:52:23",
+      "rank_score": 37.6
+    },
+    {
+      "eid": "decfb1dec1",
+      "ekey": "Anthropic|OpenAI#大模型",
+      "kind": "topic_line",
+      "title": "Anthropic、OpenAI：一些加密技术存在弱点 将把后量子密码技术迁移提前至2027年上半年",
+      "body": "Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。Anthropic和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "impact": "bull",
+      "sectors": [
+        "AI应用/软件"
+      ],
+      "ctypeName": "技术进展",
+      "tier": "T1.5",
+      "score": 56.5,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "东方财富"
+      ],
+      "isNew": false,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": "大模型",
+      "topicLabel": "大模型与 AI 应用",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "Anthropic、OpenAI：一些加密技术存在弱点 将把后量子密码技术迁移提前至2027年上半年",
+          "src": "东方财富",
+          "time": "2026-12-06 02:52:36",
+          "body": "Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。Anthropic和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。",
+          "score": 56.5
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 02:52:36",
+      "rank_score": 37.6
     },
     {
       "eid": "9737270565",
@@ -1392,20 +1774,20 @@
       "rank_score": 37.6
     },
     {
-      "eid": "4fa09d52ad",
-      "ekey": "天山发动机首次亮相",
+      "eid": "abec3e5a1b",
+      "ekey": "国产储能产品走俏海外订单紧俏到按",
       "kind": "event_line",
-      "title": "天山发动机首次亮相",
-      "body": "第16届中国航展现场，“天山”发动机首次亮相。“天山”发动机是我国完全自主正向研制的新一代大推力军用涡扇发动机，采用整体叶盘、单晶涡轮叶片、全权限数字控制等先进技术，整体性能达到国际先进水平，是我国航空发动机自主创新发展的重要标志。",
+      "title": "国产储能产品走俏海外 订单紧俏到按小时发货",
+      "body": "临近年底，广东深圳储能企业迎来集中出货高峰，便携储能、家庭储能产品在欧洲、北美等市场持续热销，部分品类出现脱销。火热行情快速传导至生产端，企业满负荷运转、两班倒赶交付，部分企业订单已排至明年一季度。",
       "dim": "risk",
       "dimName": "市场资金面",
       "impact": "neutral",
       "sectors": [
-        "军工/国防"
+        "新能源/锂电"
       ],
-      "ctypeName": "行业观点",
+      "ctypeName": "公司事件",
       "tier": "T1.5",
-      "score": 56.5,
+      "score": 55.5,
       "heat": 1.0,
       "source_count": 1,
       "sources": [
@@ -1414,25 +1796,25 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
+      "fresh6h": true,
+      "risingHeat": true,
       "topic": null,
       "topicLabel": "",
       "merged": false,
       "member_count": 1,
       "members": [
         {
-          "title": "天山发动机首次亮相",
+          "title": "国产储能产品走俏海外 订单紧俏到按小时发货",
           "src": "东方财富",
-          "time": "2026-12-05 15:22:52",
-          "body": "第16届中国航展现场，“天山”发动机首次亮相。“天山”发动机是我国完全自主正向研制的新一代大推力军用涡扇发动机，采用整体叶盘、单晶涡轮叶片、全权限数字控制等先进技术，整体性能达到国际先进水平，是我国航空发动机自主创新发展的重要标志。",
-          "score": 56.5
+          "time": "2026-12-06 06:32:24",
+          "body": "临近年底，广东深圳储能企业迎来集中出货高峰，便携储能、家庭储能产品在欧洲、北美等市场持续热销，部分品类出现脱销。火热行情快速传导至生产端，企业满负荷运转、两班倒赶交付，部分企业订单已排至明年一季度。",
+          "score": 55.5
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-12-05 15:22:52",
-      "rank_score": 37.6
+      "time": "2026-12-06 06:32:24",
+      "rank_score": 37.2
     },
     {
       "eid": "40f28bb52c",
@@ -1457,8 +1839,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1478,11 +1860,138 @@
       "rank_score": 37.2
     },
     {
+      "eid": "0a06cfab8c",
+      "ekey": "我国专精特新小巨人企业超万家",
+      "kind": "event_line",
+      "title": "我国专精特新“小巨人”企业超1.9万家",
+      "body": "本报北京12月5日电  （记者刘温馨、李蕊）记者从工业和信息化部获悉：截至目前，在各项政策支持下，我国已累计培育专精特新“小巨人”企业超1.9万家...",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "impact": "bull",
+      "sectors": [],
+      "ctypeName": "政策发布",
+      "tier": "T2",
+      "score": 55.5,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "新浪财经"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "我国专精特新“小巨人”企业超1.9万家",
+          "src": "新浪财经",
+          "time": "2026-12-06 06:06:00",
+          "body": "本报北京12月5日电  （记者刘温馨、李蕊）记者从工业和信息化部获悉：截至目前，在各项政策支持下，我国已累计培育专精特新“小巨人”企业超1.9万家...",
+          "score": 55.5
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 06:06:00",
+      "rank_score": 37.2
+    },
+    {
+      "eid": "35ffc1cfeb",
+      "ekey": "持续提升较快增长数看中国经济活力",
+      "kind": "event_line",
+      "title": "持续提升！较快增长！“数”看中国经济活力",
+      "body": "本文转自【央视新闻客户端】；本周多领域发布最新数据服务贸易稳步增长新兴产业提速物流业务量持续扩张开放通道活力迸发一组数据尽显中国经济韧性与新动能",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "impact": "bull",
+      "sectors": [
+        "航运/物流"
+      ],
+      "ctypeName": "行业观点",
+      "tier": "T2",
+      "score": 55.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "新浪财经"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "持续提升！较快增长！“数”看中国经济活力",
+          "src": "新浪财经",
+          "time": "2026-12-06 07:22:20",
+          "body": "本文转自【央视新闻客户端】；本周多领域发布最新数据服务贸易稳步增长新兴产业提速物流业务量持续扩张开放通道活力迸发一组数据尽显中国经济韧性与新动能",
+          "score": 55.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 07:22:20",
+      "rank_score": 37.0
+    },
+    {
+      "eid": "496a6ff7b7",
+      "ekey": "岁初中生在学校打羽毛球被同学击中",
+      "kind": "event_line",
+      "title": "13岁初中生在学校打羽毛球，被同学击中右眼致八级伤残，家长索赔28.5万余元，法院：击球同学不用赔，学校赔偿5.37万",
+      "body": "12月4日，广西高院披露一则案例：在校学生打羽毛球被击伤右眼，构成八级伤残，索赔28.5万余元，法院判决击球的同学不用赔，学校担责20%，5.37万余元由保险公司直接赔付。",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "impact": "bear",
+      "sectors": [
+        "券商/大金融"
+      ],
+      "ctypeName": "行业观点",
+      "tier": "T2",
+      "score": 55.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "新浪财经"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": true,
+      "risingHeat": true,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "13岁初中生在学校打羽毛球，被同学击中右眼致八级伤残，家长索赔28.5万余元，法院：击球同学不用赔，学校赔偿5.37万",
+          "src": "新浪财经",
+          "time": "2026-12-06 07:19:55",
+          "body": "12月4日，广西高院披露一则案例：在校学生打羽毛球被击伤右眼，构成八级伤残，索赔28.5万余元，法院判决击球的同学不用赔，学校担责20%，5.37万余元由保险公司直接赔付。",
+          "score": 55.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-06 07:19:55",
+      "rank_score": 37.0
+    },
+    {
       "eid": "0f94076c78",
       "ekey": "长春首批雪假开启美团月长春玩雪搜",
       "kind": "event_line",
       "title": "长春首批雪假开启 美团：11月“长春玩雪”搜索量环比上涨超6倍",
-      "body": "格隆汇12月5日｜12月5日，长春首批雪假正式开启，部分区域率先放假。美团数据显示，今年11月，长春滑雪类景区订单量同比增长60%，“长春玩雪”相关搜索量环比上涨超6倍。",
+      "body": "长春首批雪假正式开启，部分区域率先放假。美团数据显示，今年11月，长春滑雪类景区订单量同比增长60%，“长春玩雪”相关搜索量环比上涨超6倍。滑雪场开板早是今年长春雪季的一大特点，各雪场门票和周边酒店的预订在11月已先行起量。（人民财讯）",
       "dim": "risk",
       "dimName": "市场资金面",
       "impact": "bull",
@@ -1493,13 +2002,13 @@
       "heat": 1.0,
       "source_count": 1,
       "sources": [
-        "新浪财经"
+        "同花顺"
       ],
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1507,56 +2016,15 @@
       "members": [
         {
           "title": "长春首批雪假开启 美团：11月“长春玩雪”搜索量环比上涨超6倍",
-          "src": "新浪财经",
-          "time": "2026-12-05 23:17:43",
-          "body": "格隆汇12月5日｜12月5日，长春首批雪假正式开启，部分区域率先放假。美团数据显示，今年11月，长春滑雪类景区订单量同比增长60%，“长春玩雪”相关搜索量环比上涨超6倍。",
+          "src": "同花顺",
+          "time": "2026-12-05 22:12:22",
+          "body": "长春首批雪假正式开启，部分区域率先放假。美团数据显示，今年11月，长春滑雪类景区订单量同比增长60%，“长春玩雪”相关搜索量环比上涨超6倍。滑雪场开板早是今年长春雪季的一大特点，各雪场门票和周边酒店的预订在11月已先行起量。（人民财讯）",
           "score": 55.0
         }
       ],
       "merge_reasons": [],
       "related": [],
-      "time": "2026-12-05 23:17:43",
-      "rank_score": 37.0
-    },
-    {
-      "eid": "cc9716e2da",
-      "ekey": "成渝地区双城经济圈建设年进出口近",
-      "kind": "event_line",
-      "title": "成渝地区双城经济圈建设6年进出口近12万亿元",
-      "body": "转自：四川在线四川在线记者 陈碧红12月5日，记者从成都海关获悉，今年前10个月，成渝地区双城经济圈进出口1.75万亿元，同比增长17.4%，拉动西部地区进出口增长7...",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "impact": "bull",
-      "sectors": [],
-      "ctypeName": "经济数据",
-      "tier": "T2",
-      "score": 55.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "新浪财经"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "成渝地区双城经济圈建设6年进出口近12万亿元",
-          "src": "新浪财经",
-          "time": "2026-12-05 22:41:51",
-          "body": "转自：四川在线四川在线记者 陈碧红12月5日，记者从成都海关获悉，今年前10个月，成渝地区双城经济圈进出口1.75万亿元，同比增长17.4%，拉动西部地区进出口增长7...",
-          "score": 55.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 22:41:51",
+      "time": "2026-12-05 22:12:22",
       "rank_score": 37.0
     },
     {
@@ -1580,8 +2048,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -1598,50 +2066,6 @@
       "merge_reasons": [],
       "related": [],
       "time": "2026-12-05 18:56:35",
-      "rank_score": 36.8
-    },
-    {
-      "eid": "a18fab1972",
-      "ekey": "沙特领导的联军称胡塞武装使用导弹",
-      "kind": "event_line",
-      "title": "沙特领导的联军称胡塞武装使用导弹袭击了法拉桑港 造成港口物资损失",
-      "body": "沙特领导的联军称胡塞武装使用导弹袭击了法拉桑港，造成港口物资损失。",
-      "dim": "military",
-      "dimName": "军事地缘",
-      "impact": "neutral",
-      "sectors": [
-        "军工/国防",
-        "航运/物流"
-      ],
-      "ctypeName": "海外宏观",
-      "tier": "T1.5",
-      "score": 54.5,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": "中东",
-      "topicLabel": "中东局势",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "沙特领导的联军称胡塞武装使用导弹袭击了法拉桑港 造成港口物资损失",
-          "src": "东方财富",
-          "time": "2026-12-05 16:40:59",
-          "body": "沙特领导的联军称胡塞武装使用导弹袭击了法拉桑港，造成港口物资损失。",
-          "score": 54.5
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 16:40:59",
       "rank_score": 36.8
     },
     {
@@ -1777,49 +2201,6 @@
       "rank_score": 36.6
     },
     {
-      "eid": "71269c1dea",
-      "ekey": "油价调整通知",
-      "kind": "event_line",
-      "title": "油价调整通知",
-      "body": "按照成品油的调价规则，下次油价调整将在12月10日（下周四）24时进行。本轮行情变化一波三折。开始统计时，预估涨幅一度接近200元/吨。",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "neutral",
-      "sectors": [
-        "石油/能源"
-      ],
-      "ctypeName": "政策发布",
-      "tier": "T2",
-      "score": 54.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "新浪财经"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "油价调整通知",
-          "src": "新浪财经",
-          "time": "2026-12-05 22:36:41",
-          "body": "按照成品油的调价规则，下次油价调整将在12月10日（下周四）24时进行。本轮行情变化一波三折。开始统计时，预估涨幅一度接近200元/吨。",
-          "score": 54.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 22:36:41",
-      "rank_score": 36.6
-    },
-    {
       "eid": "8a6d9779d0",
       "ekey": "中游材料|华泰证券",
       "kind": "topic_line",
@@ -1844,8 +2225,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": true,
@@ -1939,8 +2320,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": "中东",
       "topicLabel": "中东局势",
       "merged": false,
@@ -1984,8 +2365,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": "中东",
       "topicLabel": "中东局势",
       "merged": false,
@@ -2027,8 +2408,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": null,
       "topicLabel": "",
       "merged": false,
@@ -2045,6 +2426,50 @@
       "merge_reasons": [],
       "related": [],
       "time": "2026-12-05 21:40:07",
+      "rank_score": 36.2
+    },
+    {
+      "eid": "15f961e31e",
+      "ekey": "国际原子能机构扎波罗热核电站相关",
+      "kind": "event_line",
+      "title": "国际原子能机构：扎波罗热核电站相关区域第九次局部停火生效",
+      "body": "国际原子能机构总干事格罗西当地时间12月5日表示，在该机构斡旋下，俄罗斯和乌克兰在扎波罗热核电站相关区域达成的第九次局部停火当天生效，核电站外部供电线路的修复工作已经展开。据国际原子能机构消息，一个多星期前，该核电站失去最后一条外部供电线路，此后一直依靠应急柴油发电机，在零摄氏度以下的低温环境中维持基本的核安全与核安保功能。（央视新闻）",
+      "dim": "military",
+      "dimName": "军事地缘",
+      "impact": "neutral",
+      "sectors": [
+        "石油/能源",
+        "电力/公用"
+      ],
+      "ctypeName": "海外宏观",
+      "tier": "T2",
+      "score": 53.0,
+      "heat": 1.0,
+      "source_count": 1,
+      "sources": [
+        "同花顺"
+      ],
+      "isNew": true,
+      "isRising": false,
+      "heat_delta": 0.0,
+      "fresh6h": false,
+      "risingHeat": false,
+      "topic": null,
+      "topicLabel": "",
+      "merged": false,
+      "member_count": 1,
+      "members": [
+        {
+          "title": "国际原子能机构：扎波罗热核电站相关区域第九次局部停火生效",
+          "src": "同花顺",
+          "time": "2026-12-05 16:45:26",
+          "body": "国际原子能机构总干事格罗西当地时间12月5日表示，在该机构斡旋下，俄罗斯和乌克兰在扎波罗热核电站相关区域达成的第九次局部停火当天生效，核电站外部供电线路的修复工作已经展开。据国际原子能机构消息，一个多星期前，该核电站失去最后一条外部供电线路，此后一直依靠应急柴油发电机，在零摄氏度以下的低温环境中维持基本的核安全与核安保功能。（央视新闻）",
+          "score": 53.0
+        }
+      ],
+      "merge_reasons": [],
+      "related": [],
+      "time": "2026-12-05 16:45:26",
       "rank_score": 36.2
     },
     {
@@ -2070,8 +2495,8 @@
       "isNew": true,
       "isRising": false,
       "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
+      "fresh6h": false,
+      "risingHeat": false,
       "topic": "中东",
       "topicLabel": "中东局势",
       "merged": false,
@@ -2089,452 +2514,23 @@
       "related": [],
       "time": "2026-12-05 22:54:34",
       "rank_score": 36.0
-    },
-    {
-      "eid": "bdf9ee49ba",
-      "ekey": "中信证券|融资趋势中信证券",
-      "kind": "topic_line",
-      "title": "中信证券：预计头部科创企业仍将维持较大规模的本、外币双轨债券融资趋势",
-      "body": "中信证券发布研报称，境内产业动能转换与境外基准利率演变共振，推动中资企业境外融资格局重塑：在美债利率上行、境内新兴产业加速成长一同驱动下，中资美元债与点心债市场呈现“此消彼长”之势。其间，以互联网为代表的中资科创企业融资需求加速释放，币种选择向人民币倾斜。",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "impact": "neutral",
-      "sectors": [
-        "券商/大金融"
-      ],
-      "ctypeName": "行业观点",
-      "tier": "T1.5",
-      "score": 52.5,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "中信证券：预计头部科创企业仍将维持较大规模的本、外币双轨债券融资趋势",
-          "src": "东方财富",
-          "time": "2026-12-05 16:07:53",
-          "body": "中信证券发布研报称，境内产业动能转换与境外基准利率演变共振，推动中资企业境外融资格局重塑：在美债利率上行、境内新兴产业加速成长一同驱动下，中资美元债与点心债市场呈现“此消彼长”之势。其间，以互联网为代表的中资科创企业融资需求加速释放，币种选择向人民币倾斜。",
-          "score": 52.5
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 16:07:53",
-      "rank_score": 36.0
-    },
-    {
-      "eid": "531f42c0ae",
-      "ekey": "从福建省高速集团",
-      "kind": "topic_line",
-      "title": "沈海高速福鼎段吉坑隧道内起火现场示意图公布：着火货车距离宁德方向出口约600米，遇难26人的客车距最近的6号逃生通道约65米",
-      "body": "记者从福建省高速集团有限公司了解到，吉坑隧道总长约2.4公里，着火货车距离宁德方向出口约600米。遇难26人的客车1在着火货车后方，距最近的6号逃生通道约65米；货车1...",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "neutral",
-      "sectors": [
-        "新能源/锂电"
-      ],
-      "ctypeName": "行业观点",
-      "tier": "T2",
-      "score": 52.5,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "新浪财经"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "沈海高速福鼎段吉坑隧道内起火现场示意图公布：着火货车距离宁德方向出口约600米，遇难26人的客车距最近的6号逃生通道约65米",
-          "src": "新浪财经",
-          "time": "2026-12-05 23:58:18",
-          "body": "记者从福建省高速集团有限公司了解到，吉坑隧道总长约2.4公里，着火货车距离宁德方向出口约600米。遇难26人的客车1在着火货车后方，距最近的6号逃生通道约65米；货车1...",
-          "score": 52.5
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 23:58:18",
-      "rank_score": 36.0
-    },
-    {
-      "eid": "531f42c0ae",
-      "ekey": "从福建省高速集团",
-      "kind": "topic_line",
-      "title": "沈海高速福鼎段吉坑隧道内起火事故现场示意图公布",
-      "body": "据@新华社 消息，记者从福建省高速集团有限公司了解到，吉坑隧道总长约2.4公里，着火货车距离宁德方向出口约600米。遇难26人的客车1在着火货车后方...",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "neutral",
-      "sectors": [
-        "新能源/锂电"
-      ],
-      "ctypeName": "行业观点",
-      "tier": "T2",
-      "score": 52.5,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "新浪财经"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "沈海高速福鼎段吉坑隧道内起火事故现场示意图公布",
-          "src": "新浪财经",
-          "time": "2026-12-05 22:26:00",
-          "body": "据@新华社 消息，记者从福建省高速集团有限公司了解到，吉坑隧道总长约2.4公里，着火货车距离宁德方向出口约600米。遇难26人的客车1在着火货车后方...",
-          "score": 52.5
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 22:26:00",
-      "rank_score": 36.0
-    },
-    {
-      "eid": "f2de539522",
-      "ekey": "谷歌#大模型",
-      "kind": "topic_line",
-      "title": "YouTube停发纯AI音乐订阅分成 以保护真人音乐人",
-      "body": "谷歌旗下视频平台YouTube将停止为完全由AI生成的音乐发放订阅分成，以此保护音乐人收益，抵御海量粗制滥造内容的冲击。YouTube唱片音乐业务全球负责人瓦利德迪亚布在接受采访时表示：“我们发现平台涌入了大量粗制滥造的音乐作品，这类内容正在瓜分市场份额，挤占真人音乐人的收入。”",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "impact": "neutral",
-      "sectors": [
-        "AI应用/软件"
-      ],
-      "ctypeName": "技术进展",
-      "tier": "T1.5",
-      "score": 52.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": "大模型",
-      "topicLabel": "大模型与 AI 应用",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "YouTube停发纯AI音乐订阅分成 以保护真人音乐人",
-          "src": "东方财富",
-          "time": "2026-12-05 18:00:12",
-          "body": "谷歌旗下视频平台YouTube将停止为完全由AI生成的音乐发放订阅分成，以此保护音乐人收益，抵御海量粗制滥造内容的冲击。YouTube唱片音乐业务全球负责人瓦利德迪亚布在接受采访时表示：“我们发现平台涌入了大量粗制滥造的音乐作品，这类内容正在瓜分市场份额，挤占真人音乐人的收入。”",
-          "score": 52.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 18:00:12",
-      "rank_score": 35.8
-    },
-    {
-      "eid": "f445e68ed2",
-      "ekey": "台积电#新能源车",
-      "kind": "topic_line",
-      "title": "台积电魏哲家：晶圆产能已无额外分配空间 设备交付不足制约扩产",
-      "body": "当地时间12月4日，台积电董事长兼CEO魏哲家在美国亚利桑那州晶圆厂扩建活动上表示，目前公司已没有额外晶圆产能可供分配。随着客户需求持续增长，半导体制造设备供应商交付不足，正成为制约台积电进一步扩产的因素。",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "impact": "bull",
-      "sectors": [
-        "半导体/AI芯片"
-      ],
-      "ctypeName": "技术进展",
-      "tier": "T1.5",
-      "score": 52.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": "新能源车",
-      "topicLabel": "新能源车",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "台积电魏哲家：晶圆产能已无额外分配空间 设备交付不足制约扩产",
-          "src": "东方财富",
-          "time": "2026-12-05 17:29:54",
-          "body": "当地时间12月4日，台积电董事长兼CEO魏哲家在美国亚利桑那州晶圆厂扩建活动上表示，目前公司已没有额外晶圆产能可供分配。随着客户需求持续增长，半导体制造设备供应商交付不足，正成为制约台积电进一步扩产的因素。",
-          "score": 52.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 17:29:54",
-      "rank_score": 35.8
-    },
-    {
-      "eid": "e8d79b3c1b",
-      "ekey": "意大利网络|胁意大利国家网络#大模型",
-      "kind": "topic_line",
-      "title": "意大利网络安全局敦促机构升级加密系统 应对AI与量子计算威胁",
-      "body": "意大利国家网络安全局（ACN）敦促企业和公共机构识别保护其数字基础设施的加密系统，并做好更换准备。ACN周六发表声明，提出了保护敏感数据免受新兴威胁影响的四项优先措施，并表示，技术进步的速度存在不确定性，不应成为推迟准备工作的理由。",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "impact": "neutral",
-      "sectors": [
-        "AI应用/软件"
-      ],
-      "ctypeName": "技术进展",
-      "tier": "T1.5",
-      "score": 52.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": "大模型",
-      "topicLabel": "大模型与 AI 应用",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "意大利网络安全局敦促机构升级加密系统 应对AI与量子计算威胁",
-          "src": "东方财富",
-          "time": "2026-12-05 17:11:14",
-          "body": "意大利国家网络安全局（ACN）敦促企业和公共机构识别保护其数字基础设施的加密系统，并做好更换准备。ACN周六发表声明，提出了保护敏感数据免受新兴威胁影响的四项优先措施，并表示，技术进步的速度存在不确定性，不应成为推迟准备工作的理由。",
-          "score": 52.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 17:11:14",
-      "rank_score": 35.8
-    },
-    {
-      "eid": "443a363f48",
-      "ekey": "钟南山不认为AI能代替医生",
-      "kind": "event_line",
-      "title": "钟南山：不认为AI能代替医生",
-      "body": "在2026年大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士钟南山表示，不认同“未来医生会失业”的说法。“我不认为AI能代替医生。”钟南山说，“我们看的不只是病，是病人。患者有思想、情绪、顾虑、期待，这些人文层面的沟通、共情、解释工作，AI解决不了，它只能提供客观数据供我们参考评估。一个好的医生应学AI、懂AI、用AI，把它当作辅助工具，并结合患者实际情况综合判断诊断，同时要顾及患者感受，做好沟通。”",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "impact": "neutral",
-      "sectors": [
-        "AI应用/软件"
-      ],
-      "ctypeName": "技术进展",
-      "tier": "T1.5",
-      "score": 52.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": "大模型",
-      "topicLabel": "大模型与 AI 应用",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "钟南山：不认为AI能代替医生",
-          "src": "东方财富",
-          "time": "2026-12-05 16:01:48",
-          "body": "在2026年大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士钟南山表示，不认同“未来医生会失业”的说法。“我不认为AI能代替医生。”钟南山说，“我们看的不只是病，是病人。患者有思想、情绪、顾虑、期待，这些人文层面的沟通、共情、解释工作，AI解决不了，它只能提供客观数据供我们参考评估。一个好的医生应学AI、懂AI、用AI，把它当作辅助工具，并结合患者实际情况综合判断诊断，同时要顾及患者感受，做好沟通。”",
-          "score": 52.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 16:01:48",
-      "rank_score": 35.8
-    },
-    {
-      "eid": "da00067fce",
-      "ekey": "鸿海月销售额达万亿台币同比增长",
-      "kind": "event_line",
-      "title": "鸿海11月销售额达1.26万亿台币 同比增长49%",
-      "body": "鸿海11月销售额达1.26万亿台币，同比增长49%。",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "bull",
-      "sectors": [],
-      "ctypeName": "经济数据",
-      "tier": "T1.5",
-      "score": 52.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": false,
-      "risingHeat": false,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "鸿海11月销售额达1.26万亿台币 同比增长49%",
-          "src": "东方财富",
-          "time": "2026-12-05 15:41:53",
-          "body": "鸿海11月销售额达1.26万亿台币，同比增长49%。",
-          "score": 52.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 15:41:53",
-      "rank_score": 35.8
-    },
-    {
-      "eid": "7b200a69ce",
-      "ekey": "厦金小三通航线年度出入境旅客首次",
-      "kind": "event_line",
-      "title": "厦金“小三通”航线年度出入境旅客首次突破200万人次",
-      "body": "记者从厦门边检总站高崎边检站获悉，截至12月5日，厦金“小三通”航线年度出入境旅客量首次突破200万人次，同比增长超25%，创下2001年通航以来单年度客流历史最高纪录。据介绍，厦金“小三通”航线每日24个往返船班的公交化运营，半小时跨海航程让厦金“早出晚归、当日往返”成为常态。今年以来，该航线客流量持续走高。6月26日年度突破100万人次，创下通航历史上单年度最快破百万纪录；10月26日超越去年全年的174万人次；12月5日叩开单年200万客流大门。（新华社）",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "impact": "bull",
-      "sectors": [],
-      "ctypeName": "经济数据",
-      "tier": "T2",
-      "score": 52.0,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "同花顺"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
-      "topic": null,
-      "topicLabel": "",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "厦金“小三通”航线年度出入境旅客首次突破200万人次",
-          "src": "同花顺",
-          "time": "2026-12-05 19:09:35",
-          "body": "记者从厦门边检总站高崎边检站获悉，截至12月5日，厦金“小三通”航线年度出入境旅客量首次突破200万人次，同比增长超25%，创下2001年通航以来单年度客流历史最高纪录。据介绍，厦金“小三通”航线每日24个往返船班的公交化运营，半小时跨海航程让厦金“早出晚归、当日往返”成为常态。今年以来，该航线客流量持续走高。6月26日年度突破100万人次，创下通航历史上单年度最快破百万纪录；10月26日超越去年全年的174万人次；12月5日叩开单年200万客流大门。（新华社）",
-          "score": 52.0
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 19:09:35",
-      "rank_score": 35.8
-    },
-    {
-      "eid": "b72b66c4c8",
-      "ekey": "乌克兰国家石油天然气公司俄罗斯袭",
-      "kind": "event_line",
-      "title": "乌克兰国家石油天然气公司：俄罗斯袭击了三个地区的天然气和石油设施",
-      "body": "乌克兰国家石油天然气公司称，俄罗斯袭击了三个地区的天然气和石油设施。",
-      "dim": "military",
-      "dimName": "军事地缘",
-      "impact": "neutral",
-      "sectors": [
-        "石油/能源"
-      ],
-      "ctypeName": "海外宏观",
-      "tier": "T1.5",
-      "score": 51.5,
-      "heat": 1.0,
-      "source_count": 1,
-      "sources": [
-        "东方财富"
-      ],
-      "isNew": true,
-      "isRising": false,
-      "heat_delta": 0.0,
-      "fresh6h": true,
-      "risingHeat": true,
-      "topic": "俄乌",
-      "topicLabel": "俄乌局势",
-      "merged": false,
-      "member_count": 1,
-      "members": [
-        {
-          "title": "乌克兰国家石油天然气公司：俄罗斯袭击了三个地区的天然气和石油设施",
-          "src": "东方财富",
-          "time": "2026-12-05 19:53:54",
-          "body": "乌克兰国家石油天然气公司称，俄罗斯袭击了三个地区的天然气和石油设施。",
-          "score": 51.5
-        }
-      ],
-      "merge_reasons": [],
-      "related": [],
-      "time": "2026-12-05 19:53:54",
-      "rank_score": 35.6
     }
   ],
   "topics": [
     {
       "topic": "大模型",
       "label": "大模型与 AI 应用",
-      "count": 7,
+      "count": 4,
       "sources": [
         "东方财富",
         "同花顺"
       ],
-      "heat": 7.0,
+      "heat": 4.0,
       "eids": [
         "5cd6a577a7",
-        "7c4f794052",
+        "decfb1dec1",
         "9d51e88451",
-        "644e0b376a",
-        "f2de539522",
-        "e8d79b3c1b",
-        "443a363f48"
+        "644e0b376a"
       ],
       "lead": "中信建投：AI助力量子计算加速落地 2027年迎来量子计算投资的黄金时点",
       "events": [
@@ -2583,48 +2579,47 @@
           "rank_score": 47.2
         },
         {
-          "eid": "7c4f794052",
-          "ekey": "研发中心韩国半导体#大模型",
+          "eid": "decfb1dec1",
+          "ekey": "Anthropic|OpenAI#大模型",
           "kind": "topic_line",
-          "title": "SK海力士将在日本新设AI研发中心",
-          "body": "韩国半导体巨头SK海力士宣布将在日本新设人工智能（AI）相关研发中心。具体时间、规模等细节尚未公布。SK海力士表示，此举旨在“加强与日本半导体供应链的合作”。作为2027年组织架构调整的一部分，SK海力士将在日本、美国新设研发中心。(新浪财经)",
+          "title": "Anthropic、OpenAI：一些加密技术存在弱点 将把后量子密码技术迁移提前至2027年上半年",
+          "body": "Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。Anthropic和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。",
           "dim": "tech",
           "dimName": "AI 与科技",
           "impact": "bull",
           "sectors": [
-            "AI应用/软件",
-            "半导体/AI芯片"
+            "AI应用/软件"
           ],
           "ctypeName": "技术进展",
-          "tier": "T2",
-          "score": 58.5,
+          "tier": "T1.5",
+          "score": 56.5,
           "heat": 1.0,
           "source_count": 1,
           "sources": [
-            "同花顺"
+            "东方财富"
           ],
-          "isNew": true,
+          "isNew": false,
           "isRising": false,
           "heat_delta": 0.0,
-          "fresh6h": false,
-          "risingHeat": false,
+          "fresh6h": true,
+          "risingHeat": true,
           "topic": "大模型",
           "topicLabel": "大模型与 AI 应用",
           "merged": false,
           "member_count": 1,
           "members": [
             {
-              "title": "SK海力士将在日本新设AI研发中心",
-              "src": "同花顺",
-              "time": "2026-12-05 14:08:02",
-              "body": "韩国半导体巨头SK海力士宣布将在日本新设人工智能（AI）相关研发中心。具体时间、规模等细节尚未公布。SK海力士表示，此举旨在“加强与日本半导体供应链的合作”。作为2027年组织架构调整的一部分，SK海力士将在日本、美国新设研发中心。(新浪财经)",
-              "score": 58.5
+              "title": "Anthropic、OpenAI：一些加密技术存在弱点 将把后量子密码技术迁移提前至2027年上半年",
+              "src": "东方财富",
+              "time": "2026-12-06 02:52:36",
+              "body": "Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。Anthropic和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。",
+              "score": 56.5
             }
           ],
           "merge_reasons": [],
           "related": [],
-          "time": "2026-12-05 14:08:02",
-          "rank_score": 38.4
+          "time": "2026-12-06 02:52:36",
+          "rank_score": 37.6
         },
         {
           "eid": "9d51e88451",
@@ -2713,135 +2708,6 @@
           "related": [],
           "time": "2026-12-05 17:36:56",
           "rank_score": 36.4
-        },
-        {
-          "eid": "f2de539522",
-          "ekey": "谷歌#大模型",
-          "kind": "topic_line",
-          "title": "YouTube停发纯AI音乐订阅分成 以保护真人音乐人",
-          "body": "谷歌旗下视频平台YouTube将停止为完全由AI生成的音乐发放订阅分成，以此保护音乐人收益，抵御海量粗制滥造内容的冲击。YouTube唱片音乐业务全球负责人瓦利德迪亚布在接受采访时表示：“我们发现平台涌入了大量粗制滥造的音乐作品，这类内容正在瓜分市场份额，挤占真人音乐人的收入。”",
-          "dim": "tech",
-          "dimName": "AI 与科技",
-          "impact": "neutral",
-          "sectors": [
-            "AI应用/软件"
-          ],
-          "ctypeName": "技术进展",
-          "tier": "T1.5",
-          "score": 52.0,
-          "heat": 1.0,
-          "source_count": 1,
-          "sources": [
-            "东方财富"
-          ],
-          "isNew": true,
-          "isRising": false,
-          "heat_delta": 0.0,
-          "fresh6h": false,
-          "risingHeat": false,
-          "topic": "大模型",
-          "topicLabel": "大模型与 AI 应用",
-          "merged": false,
-          "member_count": 1,
-          "members": [
-            {
-              "title": "YouTube停发纯AI音乐订阅分成 以保护真人音乐人",
-              "src": "东方财富",
-              "time": "2026-12-05 18:00:12",
-              "body": "谷歌旗下视频平台YouTube将停止为完全由AI生成的音乐发放订阅分成，以此保护音乐人收益，抵御海量粗制滥造内容的冲击。YouTube唱片音乐业务全球负责人瓦利德迪亚布在接受采访时表示：“我们发现平台涌入了大量粗制滥造的音乐作品，这类内容正在瓜分市场份额，挤占真人音乐人的收入。”",
-              "score": 52.0
-            }
-          ],
-          "merge_reasons": [],
-          "related": [],
-          "time": "2026-12-05 18:00:12",
-          "rank_score": 35.8
-        },
-        {
-          "eid": "e8d79b3c1b",
-          "ekey": "意大利网络|胁意大利国家网络#大模型",
-          "kind": "topic_line",
-          "title": "意大利网络安全局敦促机构升级加密系统 应对AI与量子计算威胁",
-          "body": "意大利国家网络安全局（ACN）敦促企业和公共机构识别保护其数字基础设施的加密系统，并做好更换准备。ACN周六发表声明，提出了保护敏感数据免受新兴威胁影响的四项优先措施，并表示，技术进步的速度存在不确定性，不应成为推迟准备工作的理由。",
-          "dim": "tech",
-          "dimName": "AI 与科技",
-          "impact": "neutral",
-          "sectors": [
-            "AI应用/软件"
-          ],
-          "ctypeName": "技术进展",
-          "tier": "T1.5",
-          "score": 52.0,
-          "heat": 1.0,
-          "source_count": 1,
-          "sources": [
-            "东方财富"
-          ],
-          "isNew": true,
-          "isRising": false,
-          "heat_delta": 0.0,
-          "fresh6h": false,
-          "risingHeat": false,
-          "topic": "大模型",
-          "topicLabel": "大模型与 AI 应用",
-          "merged": false,
-          "member_count": 1,
-          "members": [
-            {
-              "title": "意大利网络安全局敦促机构升级加密系统 应对AI与量子计算威胁",
-              "src": "东方财富",
-              "time": "2026-12-05 17:11:14",
-              "body": "意大利国家网络安全局（ACN）敦促企业和公共机构识别保护其数字基础设施的加密系统，并做好更换准备。ACN周六发表声明，提出了保护敏感数据免受新兴威胁影响的四项优先措施，并表示，技术进步的速度存在不确定性，不应成为推迟准备工作的理由。",
-              "score": 52.0
-            }
-          ],
-          "merge_reasons": [],
-          "related": [],
-          "time": "2026-12-05 17:11:14",
-          "rank_score": 35.8
-        },
-        {
-          "eid": "443a363f48",
-          "ekey": "钟南山不认为AI能代替医生",
-          "kind": "event_line",
-          "title": "钟南山：不认为AI能代替医生",
-          "body": "在2026年大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士钟南山表示，不认同“未来医生会失业”的说法。“我不认为AI能代替医生。”钟南山说，“我们看的不只是病，是病人。患者有思想、情绪、顾虑、期待，这些人文层面的沟通、共情、解释工作，AI解决不了，它只能提供客观数据供我们参考评估。一个好的医生应学AI、懂AI、用AI，把它当作辅助工具，并结合患者实际情况综合判断诊断，同时要顾及患者感受，做好沟通。”",
-          "dim": "tech",
-          "dimName": "AI 与科技",
-          "impact": "neutral",
-          "sectors": [
-            "AI应用/软件"
-          ],
-          "ctypeName": "技术进展",
-          "tier": "T1.5",
-          "score": 52.0,
-          "heat": 1.0,
-          "source_count": 1,
-          "sources": [
-            "东方财富"
-          ],
-          "isNew": true,
-          "isRising": false,
-          "heat_delta": 0.0,
-          "fresh6h": false,
-          "risingHeat": false,
-          "topic": "大模型",
-          "topicLabel": "大模型与 AI 应用",
-          "merged": false,
-          "member_count": 1,
-          "members": [
-            {
-              "title": "钟南山：不认为AI能代替医生",
-              "src": "东方财富",
-              "time": "2026-12-05 16:01:48",
-              "body": "在2026年大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士钟南山表示，不认同“未来医生会失业”的说法。“我不认为AI能代替医生。”钟南山说，“我们看的不只是病，是病人。患者有思想、情绪、顾虑、期待，这些人文层面的沟通、共情、解释工作，AI解决不了，它只能提供客观数据供我们参考评估。一个好的医生应学AI、懂AI、用AI，把它当作辅助工具，并结合患者实际情况综合判断诊断，同时要顾及患者感受，做好沟通。”",
-              "score": 52.0
-            }
-          ],
-          "merge_reasons": [],
-          "related": [],
-          "time": "2026-12-05 16:01:48",
-          "rank_score": 35.8
         }
       ]
     },
@@ -2855,29 +2721,30 @@
       ],
       "heat": 4.0,
       "eids": [
-        "a18fab1972",
+        "893e4783e3",
         "a13669814e",
         "dfa74f91d8",
         "ba0766b87a"
       ],
-      "lead": "沙特领导的联军称胡塞武装使用导弹袭击了法拉桑港 造成港口物资损失",
+      "lead": "中国驻沙特使馆发布安全提醒",
       "events": [
         {
-          "eid": "a18fab1972",
-          "ekey": "沙特领导的联军称胡塞武装使用导弹",
+          "eid": "893e4783e3",
+          "ekey": "中国驻沙特使馆发布安全提醒",
           "kind": "event_line",
-          "title": "沙特领导的联军称胡塞武装使用导弹袭击了法拉桑港 造成港口物资损失",
-          "body": "沙特领导的联军称胡塞武装使用导弹袭击了法拉桑港，造成港口物资损失。",
+          "title": "中国驻沙特使馆发布安全提醒",
+          "body": "当地时间12月5日晚，中国驻沙特大使馆发布安全提醒。鉴于地区紧张局势进一步升温，中国驻沙特使领馆再次提醒在沙中资机构和中国公民，非必要不外出，远离标志性高层建筑、机场、能源电力设施和军事基地等敏感区域。收到警报或遇到紧急情况时，应保持冷静，立即就地避险。",
           "dim": "military",
           "dimName": "军事地缘",
           "impact": "neutral",
           "sectors": [
-            "军工/国防",
-            "航运/物流"
+            "黄金/贵金属",
+            "石油/能源",
+            "电力/公用"
           ],
-          "ctypeName": "海外宏观",
+          "ctypeName": "行业观点",
           "tier": "T1.5",
-          "score": 54.5,
+          "score": 70.0,
           "heat": 1.0,
           "source_count": 1,
           "sources": [
@@ -2886,25 +2753,25 @@
           "isNew": true,
           "isRising": false,
           "heat_delta": 0.0,
-          "fresh6h": false,
-          "risingHeat": false,
+          "fresh6h": true,
+          "risingHeat": true,
           "topic": "中东",
           "topicLabel": "中东局势",
           "merged": false,
           "member_count": 1,
           "members": [
             {
-              "title": "沙特领导的联军称胡塞武装使用导弹袭击了法拉桑港 造成港口物资损失",
+              "title": "中国驻沙特使馆发布安全提醒",
               "src": "东方财富",
-              "time": "2026-12-05 16:40:59",
-              "body": "沙特领导的联军称胡塞武装使用导弹袭击了法拉桑港，造成港口物资损失。",
-              "score": 54.5
+              "time": "2026-12-06 02:18:20",
+              "body": "当地时间12月5日晚，中国驻沙特大使馆发布安全提醒。鉴于地区紧张局势进一步升温，中国驻沙特使领馆再次提醒在沙中资机构和中国公民，非必要不外出，远离标志性高层建筑、机场、能源电力设施和军事基地等敏感区域。收到警报或遇到紧急情况时，应保持冷静，立即就地避险。",
+              "score": 70.0
             }
           ],
           "merge_reasons": [],
           "related": [],
-          "time": "2026-12-05 16:40:59",
-          "rank_score": 36.8
+          "time": "2026-12-06 02:18:20",
+          "rank_score": 43.0
         },
         {
           "eid": "a13669814e",
@@ -2929,8 +2796,8 @@
           "isNew": true,
           "isRising": false,
           "heat_delta": 0.0,
-          "fresh6h": true,
-          "risingHeat": true,
+          "fresh6h": false,
+          "risingHeat": false,
           "topic": "中东",
           "topicLabel": "中东局势",
           "merged": false,
@@ -2974,8 +2841,8 @@
           "isNew": true,
           "isRising": false,
           "heat_delta": 0.0,
-          "fresh6h": true,
-          "risingHeat": true,
+          "fresh6h": false,
+          "risingHeat": false,
           "topic": "中东",
           "topicLabel": "中东局势",
           "merged": false,
@@ -3017,8 +2884,8 @@
           "isNew": true,
           "isRising": false,
           "heat_delta": 0.0,
-          "fresh6h": true,
-          "risingHeat": true,
+          "fresh6h": false,
+          "risingHeat": false,
           "topic": "中东",
           "topicLabel": "中东局势",
           "merged": false,
@@ -3051,7 +2918,7 @@
     "method": "rule_based",
     "topic_blocks": 2,
     "compared_with": "2026-12-05 08:00:15",
-    "new_events": 58,
+    "new_events": 57,
     "rising_events": 0
   },
   "provenance": {
