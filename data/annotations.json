@@ -4,6 +4,11 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "gamingwithhomie/larp": {
+    "name": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "tag": "其他",
+    "auto": true
+  },
   "mxhm11cr/WSM": {
     "name": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
     "tag": "其他",
@@ -24,14 +29,14 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "GTA-Vl-Port-PC/.github": {
-    "name": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
-    "tag": "开发工具",
-    "auto": true
-  },
   "luka0x12/Lyra": {
     "name": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
     "tag": "模型/推理",
+    "auto": true
+  },
+  "GTA-Vl-Port-PC/.github": {
+    "name": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+    "tag": "开发工具",
     "auto": true
   },
   "MiniMax-AI/MiniMax-M4": {
@@ -39,14 +44,9 @@
     "tag": "其他",
     "auto": true
   },
-  "RX-003/g1-multiline-research": {
-    "name": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+  "openai/mcpfs": {
+    "name": "MCP Filesystem Tools",
     "tag": "其他",
-    "auto": true
-  },
-  "sarvarbekabdupattoyev/dictator-win": {
-    "name": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-    "tag": "AI Agent",
     "auto": true
   },
   "Nwflower/Reims-Go": {
@@ -54,9 +54,24 @@
     "tag": "其他",
     "auto": true
   },
+  "DimitriFourny/vibeOS": {
+    "name": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+    "tag": "模型/推理",
+    "auto": true
+  },
+  "RX-003/g1-multiline-research": {
+    "name": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+    "tag": "其他",
+    "auto": true
+  },
   "lobomfz/VIctory-xmem": {
     "name": "（官方未提供简介）",
     "tag": "其他",
+    "auto": true
+  },
+  "sarvarbekabdupattoyev/dictator-win": {
+    "name": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+    "tag": "AI Agent",
     "auto": true
   },
   "paipiange/uncensored-nsfw-ai-zh": {
@@ -69,8 +84,8 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "openai/mcpfs": {
-    "name": "MCP Filesystem Tools",
+  "EchoStretch/kstuff-ng": {
+    "name": "（官方未提供简介）",
     "tag": "其他",
     "auto": true
   },
@@ -79,24 +94,9 @@
     "tag": "开发工具",
     "auto": true
   },
-  "EchoStretch/kstuff-ng": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
-    "auto": true
-  },
   "Futureppo/fuck_baidunetdisk": {
     "name": "去你妈的限速，百度网盘不限速下载！",
     "tag": "其他",
-    "auto": true
-  },
-  "antfu/img-auto-parallax": {
-    "name": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-    "tag": "其他",
-    "auto": true
-  },
-  "NebuSec/ArtexPot": {
-    "name": "Honeypots that hack the hacking agent back",
-    "tag": "AI Agent",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -202,7 +202,7 @@
     "note": "48 万星，程序员必备清单"
   },
   "morluto/rea": {
-    "name": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+    "name": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "tag": "AI Agent",
     "auto": true
   },
