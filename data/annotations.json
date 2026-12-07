@@ -1,11 +1,16 @@
 {
-  "gamingwithhomie/larp": {
+  "larpcity/larp": {
     "name": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
     "tag": "其他",
     "auto": true
   },
-  "wrong-nebula/forma": {
+  "wrong-nebula/sculta": {
     "name": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "HKUDS/Game-Anything": {
+    "name": "Game-Anything: Play Games. Learn Anything",
     "tag": "AI Agent",
     "auto": true
   },
@@ -14,43 +19,18 @@
     "tag": "其他",
     "auto": true
   },
-  "HKUDS/Game-Anything": {
-    "name": "Game-Anything: Play Games. Learn Anything",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "atomsprout/vphone-windows": {
     "name": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
     "tag": "其他",
     "auto": true
   },
-  "okimesem1983/blender-ai-mcp-addon": {
-    "name": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-    "tag": "AI Agent",
+  "MiniMax-AI/MFlashKV": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
     "auto": true
   },
   "openai/mcpfs": {
     "name": "MCP Filesystem Tools",
-    "tag": "其他",
-    "auto": true
-  },
-  "luka0x12/Lyra": {
-    "name": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-    "tag": "模型/推理",
-    "auto": true
-  },
-  "Nwflower/Reims-Go": {
-    "name": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-    "tag": "其他",
-    "auto": true
-  },
-  "google-deepmind/formal-papers": {
-    "name": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-    "tag": "其他",
-    "auto": true
-  },
-  "MiniMax-AI/MiniMax-M4": {
-    "name": "（官方未提供简介）",
     "tag": "其他",
     "auto": true
   },
@@ -59,14 +39,14 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "DimitriFourny/vibeOS": {
-    "name": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-    "tag": "模型/推理",
+  "google-deepmind/formal-papers": {
+    "name": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+    "tag": "其他",
     "auto": true
   },
-  "lobomfz/VIctory-xmem": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
+  "luka0x12/Lyra": {
+    "name": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "tag": "模型/推理",
     "auto": true
   },
   "ibelick/skills": {
@@ -74,8 +54,33 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "BilibiliSponsorBlock/plugin": {
+    "name": "小电视空降助手（Re 复活版？）",
+    "tag": "其他",
+    "auto": true
+  },
+  "vercel-labs/tui": {
+    "name": "Fast terminal apps in TypeScript, compiled to native",
+    "tag": "其他",
+    "auto": true
+  },
+  "MiniMax-AI/MiniMax-M4": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
+    "auto": true
+  },
+  "DimitriFourny/vibeOS": {
+    "name": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+    "tag": "模型/推理",
+    "auto": true
+  },
   "RX-003/g1-multiline-research": {
     "name": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+    "tag": "其他",
+    "auto": true
+  },
+  "datawhalechina/how-agentic": {
+    "name": "📚 《从零开始设计智能体》",
     "tag": "其他",
     "auto": true
   },
@@ -90,13 +95,8 @@
     "auto": true
   },
   "sarvarbekabdupattoyev/dictator-win": {
-    "name": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+    "name": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
     "tag": "AI Agent",
-    "auto": true
-  },
-  "Futureppo/fuck_baidunetdisk": {
-    "name": "去你妈的限速，百度网盘不限速下载！",
-    "tag": "其他",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -143,14 +143,14 @@
     "tag": "其他",
     "auto": true
   },
-  "JustVugg/colibri": {
-    "name": "纯 C 写的推理引擎，无依赖，把专家权重从磁盘流式加载，让普通机器也能跑超大 MoE 模型",
-    "tag": "本地推理"
-  },
   "Niko1221/Strata": {
     "name": "让 125B 超大模型跑在 8GB 显卡上：一键安装，本地起 OpenAI/Anthropic 兼容接口",
     "tag": "本地推理",
     "note": "显存不够跑大模型的痛点方案，消费级硬件就能用"
+  },
+  "JustVugg/colibri": {
+    "name": "纯 C 写的推理引擎，无依赖，把专家权重从磁盘流式加载，让普通机器也能跑超大 MoE 模型",
+    "tag": "本地推理"
   },
   "storytold/craft-anything": {
     "name": "Craft Anything: understand how any software works, and craft your own.",
@@ -196,11 +196,6 @@
     "tag": "其他",
     "auto": true
   },
-  "public-apis/public-apis": {
-    "name": "免费 API 大合集，做项目找数据源先看这个",
-    "tag": "资源合集",
-    "note": "48 万星，程序员必备清单"
-  },
   "morluto/rea": {
     "name": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "tag": "AI Agent",
@@ -209,6 +204,11 @@
   "freeCodeCamp/freeCodeCamp": {
     "name": "免费学编程的课程与代码库",
     "tag": "学习资源"
+  },
+  "EbookFoundation/free-programming-books": {
+    "name": ":books: Freely available programming books",
+    "tag": "资源合集",
+    "auto": true
   },
   "openclaw/openclaw": {
     "name": "跨平台通用 AI 助手，主打「真能干活」",
@@ -222,9 +222,13 @@
     "name": "一线工程师的真实 Agent 技能库",
     "tag": "Agent Skill"
   },
-  "vinta/awesome-python": {
-    "name": "Python 工具大全：想做 X，该用哪个库",
-    "tag": "资源合集"
+  "affaan-m/ECC": {
+    "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
+    "tag": "AI Agent"
+  },
+  "practical-tutorials/project-based-learning": {
+    "name": "通过做项目来学编程的教程合集",
+    "tag": "学习资源"
   },
   "NousResearch/hermes-agent": {
     "name": "随你一起成长的 Agent",
