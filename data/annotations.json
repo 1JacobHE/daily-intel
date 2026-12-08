@@ -19,13 +19,13 @@
     "tag": "其他",
     "auto": true
   },
-  "atomsprout/vphone-windows": {
-    "name": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+  "MiniMax-AI/MFlashKV": {
+    "name": "（官方未提供简介）",
     "tag": "其他",
     "auto": true
   },
-  "MiniMax-AI/MFlashKV": {
-    "name": "（官方未提供简介）",
+  "atomsprout/vphone-windows": {
+    "name": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
     "tag": "其他",
     "auto": true
   },
@@ -44,14 +44,29 @@
     "tag": "其他",
     "auto": true
   },
+  "ibelick/skills": {
+    "name": "Making things with agents.",
+    "tag": "AI Agent",
+    "auto": true
+  },
   "luka0x12/Lyra": {
     "name": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
     "tag": "模型/推理",
     "auto": true
   },
-  "ibelick/skills": {
-    "name": "Making things with agents.",
-    "tag": "AI Agent",
+  "MiniMax-AI/MiniMax-M4": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
+    "auto": true
+  },
+  "RX-003/g1-multiline-research": {
+    "name": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+    "tag": "其他",
+    "auto": true
+  },
+  "DimitriFourny/vibeOS": {
+    "name": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+    "tag": "模型/推理",
     "auto": true
   },
   "BilibiliSponsorBlock/plugin": {
@@ -61,21 +76,6 @@
   },
   "vercel-labs/tui": {
     "name": "Fast terminal apps in TypeScript, compiled to native",
-    "tag": "其他",
-    "auto": true
-  },
-  "MiniMax-AI/MiniMax-M4": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
-    "auto": true
-  },
-  "DimitriFourny/vibeOS": {
-    "name": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-    "tag": "模型/推理",
-    "auto": true
-  },
-  "RX-003/g1-multiline-research": {
-    "name": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
     "tag": "其他",
     "auto": true
   },
@@ -94,9 +94,9 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "sarvarbekabdupattoyev/dictator-win": {
-    "name": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-    "tag": "AI Agent",
+  "Futureppo/fuck_baidunetdisk": {
+    "name": "去你妈的限速，百度网盘不限速下载！",
+    "tag": "其他",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -222,6 +222,11 @@
     "name": "一线工程师的真实 Agent 技能库",
     "tag": "Agent Skill"
   },
+  "obra/superpowers": {
+    "name": "An agentic skills framework & software development methodology that works.",
+    "tag": "AI Agent",
+    "auto": true
+  },
   "affaan-m/ECC": {
     "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
     "tag": "AI Agent"
@@ -241,10 +246,5 @@
   "react/react": {
     "name": "React 前端框架源码",
     "tag": "前端框架"
-  },
-  "anomalyco/opencode": {
-    "name": "The open source coding agent.",
-    "tag": "AI Agent",
-    "auto": true
   }
 }
