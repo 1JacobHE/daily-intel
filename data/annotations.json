@@ -5,7 +5,7 @@
     "auto": true
   },
   "wrong-nebula/sculta": {
-    "name": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "name": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "tag": "AI Agent",
     "auto": true
   },
@@ -14,8 +14,18 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "sai2fast/zword": {
+    "name": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "tag": "AI Agent",
+    "auto": true
+  },
   "mxhm11cr/WSM": {
     "name": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "tag": "其他",
+    "auto": true
+  },
+  "shengshu-ai/Vidu-S3": {
+    "name": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
     "tag": "其他",
     "auto": true
   },
@@ -24,9 +34,29 @@
     "tag": "其他",
     "auto": true
   },
+  "liebridunin1973/meshmuse": {
+    "name": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "tag": "模型/推理",
+    "auto": true
+  },
   "atomsprout/vphone-windows": {
     "name": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
     "tag": "其他",
+    "auto": true
+  },
+  "onuncapca1973/patchmind-free-api-for-blender": {
+    "name": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+    "tag": "模型/推理",
+    "auto": true
+  },
+  "peroroti1973/biomewright": {
+    "name": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
+    "tag": "其他",
+    "auto": true
+  },
+  "xikhar/pixelcore": {
+    "name": "An Agent Skill for making pixel art games and animations",
+    "tag": "AI Agent",
     "auto": true
   },
   "openai/mcpfs": {
@@ -34,9 +64,14 @@
     "tag": "其他",
     "auto": true
   },
-  "xikhar/pixelcore": {
-    "name": "An Agent Skill for making pixel art games and animations",
-    "tag": "AI Agent",
+  "Covex-Code/covex-neuron": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
+    "auto": true
+  },
+  "QwinkleTee/fastsh": {
+    "name": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+    "tag": "创意/AI生成",
     "auto": true
   },
   "google-deepmind/formal-papers": {
@@ -54,19 +89,9 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "MiniMax-AI/MiniMax-M4": {
-    "name": "（官方未提供简介）",
+  "datawhalechina/how-agentic": {
+    "name": "📚 《从零开始设计智能体》",
     "tag": "其他",
-    "auto": true
-  },
-  "RX-003/g1-multiline-research": {
-    "name": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-    "tag": "其他",
-    "auto": true
-  },
-  "DimitriFourny/vibeOS": {
-    "name": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-    "tag": "模型/推理",
     "auto": true
   },
   "BilibiliSponsorBlock/plugin": {
@@ -74,40 +99,10 @@
     "tag": "其他",
     "auto": true
   },
-  "vercel-labs/tui": {
-    "name": "Fast terminal apps in TypeScript, compiled to native",
-    "tag": "其他",
-    "auto": true
-  },
-  "datawhalechina/how-agentic": {
-    "name": "📚 《从零开始设计智能体》",
-    "tag": "其他",
-    "auto": true
-  },
-  "paipiange/uncensored-nsfw-ai-zh": {
-    "name": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-    "tag": "其他",
-    "auto": true
-  },
-  "seeARMS/keystone": {
-    "name": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-    "tag": "模型/推理",
-    "auto": true
-  },
-  "Futureppo/fuck_baidunetdisk": {
-    "name": "去你妈的限速，百度网盘不限速下载！",
-    "tag": "其他",
-    "auto": true
-  },
   "deepseek-ai/deepseek-harness": {
     "name": "DeepSeek 官方 Agent 框架，主打「一切皆插件」，半年拿到 24 万星",
     "tag": "AI Agent",
     "note": "本榜增长最快的项目，生态地位类似 Claude Code 的插件体系"
-  },
-  "DietrichGebert/ponytail": {
-    "name": "让 AI 像最懒的资深工程师那样思考——最好的代码是你从没写过的代码",
-    "tag": "Agent Skill",
-    "note": "理念是让 AI 少写代码、多复用，反向优化 token 消耗"
   },
   "Ebony-Vinyl/dsh-our-free-model": {
     "name": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
@@ -133,13 +128,13 @@
     "name": "浏览器里的间谍卫星模拟器，游玩用的是真实开源地理数据",
     "tag": "地理可视化"
   },
-  "boykopovar/AnyPS5": {
-    "name": "Tool for automatic PS5 executables porting to Linux and Windows",
+  "Gathin23/cleanyourtv": {
+    "name": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
     "tag": "其他",
     "auto": true
   },
-  "Gathin23/cleanyourtv": {
-    "name": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+  "boykopovar/AnyPS5": {
+    "name": "Tool for automatic PS5 executables porting to Linux and Windows",
     "tag": "其他",
     "auto": true
   },
@@ -166,11 +161,6 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "vorssaint/vorssaint-utils": {
-    "name": "Free and open-source macOS menu bar toolkit.",
-    "tag": "其他",
-    "auto": true
-  },
   "anywhere-labs/dsh-desktop": {
     "name": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
     "tag": "AI Agent",
@@ -181,19 +171,29 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "KnifeLemon/Filee": {
-    "name": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
-    "tag": "开发工具",
-    "auto": true
-  },
   "BaaRai/ARTEX": {
     "name": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "tag": "AI Agent",
     "auto": true
   },
+  "KnifeLemon/Filee": {
+    "name": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
+    "tag": "开发工具",
+    "auto": true
+  },
   "baidu/Unlimited-OCR": {
     "name": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
     "tag": "其他",
+    "auto": true
+  },
+  "hypit-ai/hypit": {
+    "name": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "milind-soni/OpenMausBot": {
+    "name": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+    "tag": "AI Agent",
     "auto": true
   },
   "morluto/rea": {
@@ -222,6 +222,10 @@
     "name": "一线工程师的真实 Agent 技能库",
     "tag": "Agent Skill"
   },
+  "vinta/awesome-python": {
+    "name": "Python 工具大全：想做 X，该用哪个库",
+    "tag": "资源合集"
+  },
   "obra/superpowers": {
     "name": "An agentic skills framework & software development methodology that works.",
     "tag": "AI Agent",
@@ -242,9 +246,5 @@
   "torvalds/linux": {
     "name": "Linux 内核源码",
     "tag": "操作系统"
-  },
-  "react/react": {
-    "name": "React 前端框架源码",
-    "tag": "前端框架"
   }
 }
