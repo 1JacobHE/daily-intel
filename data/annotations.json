@@ -9,6 +9,16 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "RitOnchain/awesome-claude-trading": {
+    "name": "Curated list of awesome Claude trading resources.",
+    "tag": "资源合集",
+    "auto": true
+  },
+  "tiann/iDroid": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
+    "auto": true
+  },
   "HKUDS/Game-Anything": {
     "name": "Game-Anything: Play Games. Learn Anything",
     "tag": "AI Agent",
@@ -29,18 +39,8 @@
     "tag": "其他",
     "auto": true
   },
-  "atomsprout/vphone-windows": {
-    "name": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-    "tag": "其他",
-    "auto": true
-  },
-  "shengshu-ai/Vidu-S3": {
-    "name": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-    "tag": "其他",
-    "auto": true
-  },
-  "openai/mcpfs": {
-    "name": "MCP Filesystem Tools",
+  "Covex-Code/covex-neuron": {
+    "name": "（官方未提供简介）",
     "tag": "其他",
     "auto": true
   },
@@ -49,33 +49,13 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "xikhar/pixelcore": {
-    "name": "An Agent Skill for making pixel art games and animations",
-    "tag": "AI Agent",
+  "bunnymarcus/nano-banana-3-api": {
+    "name": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+    "tag": "开发工具",
     "auto": true
   },
-  "onuncapca1973/patchmind-free-api-for-blender": {
-    "name": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-    "tag": "模型/推理",
-    "auto": true
-  },
-  "peroroti1973/biomewright": {
-    "name": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
-    "tag": "其他",
-    "auto": true
-  },
-  "Covex-Code/covex-neuron": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
-    "auto": true
-  },
-  "ibelick/skills": {
-    "name": "Making things with agents.",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "google-deepmind/formal-papers": {
-    "name": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+  "openai/mcpfs": {
+    "name": "MCP Filesystem Tools",
     "tag": "其他",
     "auto": true
   },
@@ -84,18 +64,38 @@
     "tag": "创意/AI生成",
     "auto": true
   },
+  "atomsprout/vphone-windows": {
+    "name": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+    "tag": "其他",
+    "auto": true
+  },
+  "xikhar/pixelcore": {
+    "name": "An Agent Skill for making pixel art games and animations",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "shengshu-ai/Vidu-S3": {
+    "name": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+    "tag": "其他",
+    "auto": true
+  },
+  "google-deepmind/formal-papers": {
+    "name": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+    "tag": "其他",
+    "auto": true
+  },
   "luka0x12/Lyra": {
     "name": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
     "tag": "模型/推理",
     "auto": true
   },
-  "datawhalechina/how-agentic": {
-    "name": "📚 《从零开始设计智能体》",
-    "tag": "其他",
+  "onuncapca1973/patchmind-free-api-for-blender": {
+    "name": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+    "tag": "模型/推理",
     "auto": true
   },
-  "MiniMax-AI/MiniMax-M4": {
-    "name": "（官方未提供简介）",
+  "righrasliastif1987/quadsmith": {
+    "name": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
     "tag": "其他",
     "auto": true
   },
@@ -214,6 +214,10 @@
     "name": "跨平台通用 AI 助手，主打「真能干活」",
     "tag": "AI Agent"
   },
+  "nilbuild/developer-roadmap": {
+    "name": "开发者成长路线图，各技术方向该学什么一目了然",
+    "tag": "学习资源"
+  },
   "awesome-selfhosted/awesome-selfhosted": {
     "name": "可自托管的开源网络服务清单",
     "tag": "资源合集"
@@ -231,14 +235,6 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "affaan-m/ECC": {
-    "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
-    "tag": "AI Agent"
-  },
-  "practical-tutorials/project-based-learning": {
-    "name": "通过做项目来学编程的教程合集",
-    "tag": "学习资源"
-  },
   "NousResearch/hermes-agent": {
     "name": "随你一起成长的 Agent",
     "tag": "AI Agent"
@@ -246,5 +242,9 @@
   "torvalds/linux": {
     "name": "Linux 内核源码",
     "tag": "操作系统"
+  },
+  "react/react": {
+    "name": "React 前端框架源码",
+    "tag": "前端框架"
   }
 }
