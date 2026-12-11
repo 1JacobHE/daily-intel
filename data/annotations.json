@@ -1,6 +1,16 @@
 {
+  "51bodila/all-uncensored-ai": {
+    "name": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "tag": "模型/推理",
+    "auto": true
+  },
+  "tiann/iDroid": {
+    "name": "Open an app. You're in iOS.",
+    "tag": "其他",
+    "auto": true
+  },
   "larpcity/larp": {
-    "name": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "name": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
     "tag": "其他",
     "auto": true
   },
@@ -9,14 +19,29 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "51bodila/quant-trading-math": {
+    "name": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "tag": "金融科技",
+    "auto": true
+  },
   "RitOnchain/awesome-claude-trading": {
     "name": "Curated list of awesome Claude trading resources.",
     "tag": "资源合集",
     "auto": true
   },
-  "tiann/iDroid": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
+  "RitOnchain/awesome-free-ai-apis": {
+    "name": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+    "tag": "模型/推理",
+    "auto": true
+  },
+  "anomalyco/tear": {
+    "name": "Deterministic simulation and model-based testing. Verify your code.",
+    "tag": "模型/推理",
+    "auto": true
+  },
+  "Misakago/langcore-live2d-studio": {
+    "name": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "tag": "AI Agent",
     "auto": true
   },
   "HKUDS/Game-Anything": {
@@ -24,9 +49,19 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "mxhm11cr/WSM": {
-    "name": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+  "QwenLM/Qwen-SVG": {
+    "name": "（官方未提供简介）",
     "tag": "其他",
+    "auto": true
+  },
+  "mxhm11cr/WSM": {
+    "name": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+    "tag": "其他",
+    "auto": true
+  },
+  "facebookresearch/universal-brain": {
+    "name": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+    "tag": "模型/推理",
     "auto": true
   },
   "sai2fast/zword": {
@@ -34,28 +69,23 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "MiniMax-AI/MFlashKV": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
-    "auto": true
-  },
   "Covex-Code/covex-neuron": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
-    "auto": true
-  },
-  "liebridunin1973/meshmuse": {
-    "name": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "name": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
     "tag": "模型/推理",
     "auto": true
   },
-  "bunnymarcus/nano-banana-3-api": {
-    "name": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
-    "tag": "开发工具",
+  "skuza-oss/vodka": {
+    "name": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "tag": "其他",
     "auto": true
   },
-  "openai/mcpfs": {
-    "name": "MCP Filesystem Tools",
+  "anshpay/simbox": {
+    "name": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+    "tag": "其他",
+    "auto": true
+  },
+  "MiniMax-AI/MFlashKV": {
+    "name": "（官方未提供简介）",
     "tag": "其他",
     "auto": true
   },
@@ -69,36 +99,6 @@
     "tag": "其他",
     "auto": true
   },
-  "xikhar/pixelcore": {
-    "name": "An Agent Skill for making pixel art games and animations",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "shengshu-ai/Vidu-S3": {
-    "name": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-    "tag": "其他",
-    "auto": true
-  },
-  "google-deepmind/formal-papers": {
-    "name": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-    "tag": "其他",
-    "auto": true
-  },
-  "luka0x12/Lyra": {
-    "name": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-    "tag": "模型/推理",
-    "auto": true
-  },
-  "onuncapca1973/patchmind-free-api-for-blender": {
-    "name": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-    "tag": "模型/推理",
-    "auto": true
-  },
-  "righrasliastif1987/quadsmith": {
-    "name": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
-    "tag": "其他",
-    "auto": true
-  },
   "deepseek-ai/deepseek-harness": {
     "name": "DeepSeek 官方 Agent 框架，主打「一切皆插件」，半年拿到 24 万星",
     "tag": "AI Agent",
@@ -109,14 +109,14 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "storytold/photocraft": {
-    "name": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-    "tag": "开发工具",
-    "auto": true
-  },
   "cloudflare/security-audit-skill": {
     "name": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "tag": "AI Agent",
+    "auto": true
+  },
+  "storytold/photocraft": {
+    "name": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+    "tag": "开发工具",
     "auto": true
   },
   "eternity4719/HowToLiveBetter": {
@@ -161,6 +161,11 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "BaaRai/ARTEX": {
+    "name": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "tag": "AI Agent",
+    "auto": true
+  },
   "anywhere-labs/dsh-desktop": {
     "name": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
     "tag": "AI Agent",
@@ -171,13 +176,8 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "BaaRai/ARTEX": {
-    "name": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "KnifeLemon/Filee": {
-    "name": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
+    "name": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
     "tag": "开发工具",
     "auto": true
   },
@@ -195,6 +195,11 @@
     "name": "Open-source Grok Bot alternative with a virtual machine that bots can use",
     "tag": "AI Agent",
     "auto": true
+  },
+  "public-apis/public-apis": {
+    "name": "免费 API 大合集，做项目找数据源先看这个",
+    "tag": "资源合集",
+    "note": "48 万星，程序员必备清单"
   },
   "morluto/rea": {
     "name": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
@@ -235,16 +240,8 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "NousResearch/hermes-agent": {
-    "name": "随你一起成长的 Agent",
+  "affaan-m/ECC": {
+    "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
     "tag": "AI Agent"
-  },
-  "torvalds/linux": {
-    "name": "Linux 内核源码",
-    "tag": "操作系统"
-  },
-  "react/react": {
-    "name": "React 前端框架源码",
-    "tag": "前端框架"
   }
 }
