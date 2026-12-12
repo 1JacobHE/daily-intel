@@ -1,12 +1,12 @@
 {
-  "51bodila/all-uncensored-ai": {
-    "name": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "tag": "模型/推理",
-    "auto": true
-  },
   "tiann/iDroid": {
     "name": "Open an app. You're in iOS.",
     "tag": "其他",
+    "auto": true
+  },
+  "51bodila/all-uncensored-ai": {
+    "name": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "tag": "模型/推理",
     "auto": true
   },
   "larpcity/larp": {
@@ -14,14 +14,14 @@
     "tag": "其他",
     "auto": true
   },
-  "wrong-nebula/sculta": {
-    "name": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "51bodila/quant-trading-math": {
     "name": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
     "tag": "金融科技",
+    "auto": true
+  },
+  "RitOnchain/awesome-free-ai-apis": {
+    "name": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+    "tag": "模型/推理",
     "auto": true
   },
   "RitOnchain/awesome-claude-trading": {
@@ -29,8 +29,18 @@
     "tag": "资源合集",
     "auto": true
   },
-  "RitOnchain/awesome-free-ai-apis": {
-    "name": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+  "HKUDS/Game-Anything": {
+    "name": "Game-Anything: Play Games. Learn Anything",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "Misakago/langcore-live2d-studio": {
+    "name": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "name": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "tag": "模型/推理",
     "auto": true
   },
@@ -39,14 +49,14 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "Misakago/langcore-live2d-studio": {
-    "name": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-    "tag": "AI Agent",
+  "skuza-oss/vodka": {
+    "name": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "tag": "其他",
     "auto": true
   },
-  "HKUDS/Game-Anything": {
-    "name": "Game-Anything: Play Games. Learn Anything",
-    "tag": "AI Agent",
+  "CustodianSpire/Lossless-Scaling-2026": {
+    "name": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "tag": "开发工具",
     "auto": true
   },
   "QwenLM/Qwen-SVG": {
@@ -54,14 +64,9 @@
     "tag": "其他",
     "auto": true
   },
-  "mxhm11cr/WSM": {
-    "name": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+  "anshpay/simbox": {
+    "name": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
     "tag": "其他",
-    "auto": true
-  },
-  "facebookresearch/universal-brain": {
-    "name": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-    "tag": "模型/推理",
     "auto": true
   },
   "sai2fast/zword": {
@@ -74,14 +79,9 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "skuza-oss/vodka": {
-    "name": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-    "tag": "其他",
-    "auto": true
-  },
-  "anshpay/simbox": {
-    "name": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-    "tag": "其他",
+  "facebookresearch/universal-brain": {
+    "name": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+    "tag": "模型/推理",
     "auto": true
   },
   "MiniMax-AI/MFlashKV": {
@@ -89,14 +89,14 @@
     "tag": "其他",
     "auto": true
   },
-  "QwinkleTee/fastsh": {
-    "name": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-    "tag": "创意/AI生成",
-    "auto": true
-  },
   "atomsprout/vphone-windows": {
     "name": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
     "tag": "其他",
+    "auto": true
+  },
+  "QwinkleTee/fastsh": {
+    "name": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+    "tag": "创意/AI生成",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -152,14 +152,14 @@
     "tag": "其他",
     "auto": true
   },
-  "yetone/magpie": {
-    "name": "一个菜单栏工具，统一管理各家 AI 模型：让 Codex 跑 DeepSeek、Claude Code 跑 Kimi",
-    "tag": "开发工具"
-  },
   "ccch1mneyyy/dsh-Go": {
     "name": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "tag": "AI Agent",
     "auto": true
+  },
+  "yetone/magpie": {
+    "name": "一个菜单栏工具，统一管理各家 AI 模型：让 Codex 跑 DeepSeek、Claude Code 跑 Kimi",
+    "tag": "开发工具"
   },
   "BaaRai/ARTEX": {
     "name": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
