@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 22:42",
+  "generated_at": "2026-12-13 21:15",
   "days_covered": [
     "2026-09-30",
     "2026-10-01",
@@ -55,10 +55,11 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
-  "events_tracked": 3293,
-  "multi_day_events": 176,
+  "events_tracked": 3343,
+  "multi_day_events": 177,
   "timelines": [
     {
       "ekey": "英伟达#AI芯片",
@@ -1051,13 +1052,13 @@
     {
       "ekey": "央行",
       "kind": "topic_line",
-      "title": "加拿大央行上调基准隔夜利率至2.75%，符合预期",
+      "title": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
       "topic": null,
       "topicLabel": "",
       "dim": "宏观经济/政策",
-      "days": 16,
+      "days": 17,
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-13",
       "heat_latest": 1.0,
       "heat_peak": 1.0,
       "trend": "up",
@@ -1218,6 +1219,16 @@
           "date": "2026-12-10",
           "heat": 1.0,
           "title": "加拿大央行上调基准隔夜利率至2.75%，符合预期",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "2b0f197ca2"
+        },
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "安心支付注销牌照，年内13家支付机构离场",
           "source_count": 1,
           "sources": [],
           "impact": null,
@@ -2317,13 +2328,13 @@
     {
       "ekey": "特朗普",
       "kind": "topic_line",
-      "title": "特朗普敦促国会批准1.5万亿美元军费预算申请",
+      "title": "英媒：特朗普指责泽连斯基阻碍结束俄乌冲突的努力",
       "topic": null,
       "topicLabel": "",
       "dim": "军事地缘",
-      "days": 9,
+      "days": 10,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-13",
       "heat_latest": 1.0,
       "heat_peak": 2.0,
       "trend": "up",
@@ -2421,6 +2432,16 @@
           "date": "2026-12-03",
           "heat": 1.0,
           "title": "特朗普敦促国会批准1.5万亿美元军费预算申请",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "英媒：特朗普指责泽连斯基阻碍结束俄乌冲突的努力",
           "source_count": 1,
           "sources": [],
           "impact": null,
@@ -2532,6 +2553,119 @@
           "impact": null,
           "sectors": [],
           "eid": "34843c605a"
+        }
+      ]
+    },
+    {
+      "ekey": "国家统计局",
+      "kind": "topic_line",
+      "title": "857.95亿斤！内蒙古粮食生产实现“二十三连丰” 单产首次超过全国平均水平",
+      "topic": null,
+      "topicLabel": "",
+      "dim": "宏观经济",
+      "days": 9,
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "up",
+      "series": [
+        {
+          "date": "2026-10-01",
+          "heat": 0.6,
+          "title": "9月制造业 PMI 50.1% 重返扩张区间，连续两月回升",
+          "source_count": 1,
+          "sources": [
+            "未知"
+          ],
+          "impact": "bullish",
+          "sectors": [
+            "顺周期",
+            "基建",
+            "制造业",
+            "大宗商品"
+          ],
+          "eid": "f499263e1a"
+        },
+        {
+          "date": "2026-10-19",
+          "heat": 1.0,
+          "title": "陆利平：经济政策正从短期刺激转向长期制度建设",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f499263e1a"
+        },
+        {
+          "date": "2026-10-21",
+          "heat": 1.0,
+          "title": "多家上市公司加码3D打印业务",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f499263e1a"
+        },
+        {
+          "date": "2026-11-05",
+          "heat": 1.0,
+          "title": "玻璃行业持续磨底 盈利分化 企业纷纷谋转型",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f499263e1a"
+        },
+        {
+          "date": "2026-11-10",
+          "heat": 1.0,
+          "title": "10月PPI同比涨5.7%，创52月新高",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f499263e1a"
+        },
+        {
+          "date": "2026-11-17",
+          "heat": 1.0,
+          "title": "一组数据看10月份国民经济运行总体平稳、向新向优",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f499263e1a"
+        },
+        {
+          "date": "2026-11-28",
+          "heat": 1.0,
+          "title": "前10个月规模以上工业企业利润同比增长16.0% 全国工业生产总体平稳 新动能快速成长",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f499263e1a"
+        },
+        {
+          "date": "2026-12-01",
+          "heat": 1.0,
+          "title": "报告显示我国妇女健康状况稳步改善",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f499263e1a"
+        },
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "857.95亿斤！内蒙古粮食生产实现“二十三连丰” 单产首次超过全国平均水平",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f499263e1a"
         }
       ]
     },
@@ -3374,109 +3508,6 @@
           "impact": null,
           "sectors": [],
           "eid": "08efb2cf63"
-        }
-      ]
-    },
-    {
-      "ekey": "国家统计局",
-      "kind": "topic_line",
-      "title": "报告显示我国妇女健康状况稳步改善",
-      "topic": null,
-      "topicLabel": "",
-      "dim": "宏观经济",
-      "days": 8,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-12-01",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "up",
-      "series": [
-        {
-          "date": "2026-10-01",
-          "heat": 0.6,
-          "title": "9月制造业 PMI 50.1% 重返扩张区间，连续两月回升",
-          "source_count": 1,
-          "sources": [
-            "未知"
-          ],
-          "impact": "bullish",
-          "sectors": [
-            "顺周期",
-            "基建",
-            "制造业",
-            "大宗商品"
-          ],
-          "eid": "f499263e1a"
-        },
-        {
-          "date": "2026-10-19",
-          "heat": 1.0,
-          "title": "陆利平：经济政策正从短期刺激转向长期制度建设",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f499263e1a"
-        },
-        {
-          "date": "2026-10-21",
-          "heat": 1.0,
-          "title": "多家上市公司加码3D打印业务",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f499263e1a"
-        },
-        {
-          "date": "2026-11-05",
-          "heat": 1.0,
-          "title": "玻璃行业持续磨底 盈利分化 企业纷纷谋转型",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f499263e1a"
-        },
-        {
-          "date": "2026-11-10",
-          "heat": 1.0,
-          "title": "10月PPI同比涨5.7%，创52月新高",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f499263e1a"
-        },
-        {
-          "date": "2026-11-17",
-          "heat": 1.0,
-          "title": "一组数据看10月份国民经济运行总体平稳、向新向优",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f499263e1a"
-        },
-        {
-          "date": "2026-11-28",
-          "heat": 1.0,
-          "title": "前10个月规模以上工业企业利润同比增长16.0% 全国工业生产总体平稳 新动能快速成长",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f499263e1a"
-        },
-        {
-          "date": "2026-12-01",
-          "heat": 1.0,
-          "title": "报告显示我国妇女健康状况稳步改善",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f499263e1a"
         }
       ]
     },
@@ -4532,6 +4563,76 @@
       ]
     },
     {
+      "ekey": "三星|三星电子",
+      "kind": "topic_line",
+      "title": "三星电子会长李在镕长女入职谷歌 担任数据科学家",
+      "topic": null,
+      "topicLabel": "",
+      "dim": "AI 与科技",
+      "days": 5,
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "up",
+      "series": [
+        {
+          "date": "2026-10-01",
+          "heat": 0.6,
+          "title": "高盛：三星3Q26营业利润与2027年HBM收入均有望突破100万亿韩元 重申“买入”评级",
+          "source_count": 1,
+          "sources": [
+            "未知"
+          ],
+          "impact": "bull",
+          "sectors": [
+            "半导体/AI芯片"
+          ],
+          "eid": "e31c2c27d5"
+        },
+        {
+          "date": "2026-11-05",
+          "heat": 1.0,
+          "title": "日韩股市开盘涨跌不一",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e31c2c27d5"
+        },
+        {
+          "date": "2026-11-27",
+          "heat": 1.0,
+          "title": "三星电子拟引入机器人“造芯” 已成立专门团队 预计年内敲定合作方",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e31c2c27d5"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "三星电子考虑裁减设备体验部门1万名员工",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e31c2c27d5"
+        },
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "三星与SK海力士的全球HBM市场份额差距进一步缩小",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e31c2c27d5"
+        }
+      ]
+    },
+    {
       "ekey": "宁德时代",
       "kind": "topic_line",
       "title": "12月才两天已花近7亿元！宁德时代9月来累计投入68亿元回购",
@@ -4892,66 +4993,6 @@
           "impact": null,
           "sectors": [],
           "eid": "1de9a5e2ea"
-        }
-      ]
-    },
-    {
-      "ekey": "三星|三星电子",
-      "kind": "topic_line",
-      "title": "三星电子考虑裁减设备体验部门1万名员工",
-      "topic": null,
-      "topicLabel": "",
-      "dim": "AI 与科技",
-      "days": 4,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-12-02",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "up",
-      "series": [
-        {
-          "date": "2026-10-01",
-          "heat": 0.6,
-          "title": "高盛：三星3Q26营业利润与2027年HBM收入均有望突破100万亿韩元 重申“买入”评级",
-          "source_count": 1,
-          "sources": [
-            "未知"
-          ],
-          "impact": "bull",
-          "sectors": [
-            "半导体/AI芯片"
-          ],
-          "eid": "e31c2c27d5"
-        },
-        {
-          "date": "2026-11-05",
-          "heat": 1.0,
-          "title": "日韩股市开盘涨跌不一",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "e31c2c27d5"
-        },
-        {
-          "date": "2026-11-27",
-          "heat": 1.0,
-          "title": "三星电子拟引入机器人“造芯” 已成立专门团队 预计年内敲定合作方",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "e31c2c27d5"
-        },
-        {
-          "date": "2026-12-02",
-          "heat": 1.0,
-          "title": "三星电子考虑裁减设备体验部门1万名员工",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "e31c2c27d5"
         }
       ]
     },
@@ -8037,6 +8078,42 @@
       ]
     },
     {
+      "ekey": "华为#大模型",
+      "kind": "topic_line",
+      "title": "软通动力发布基于华为MindAgent的智能体一体机",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 2,
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-11-22",
+          "heat": 1.0,
+          "title": "华为推出星芒 AI手机的故事怎么落地？",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e7fa7700a0"
+        },
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "软通动力发布基于华为MindAgent的智能体一体机",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e7fa7700a0"
+        }
+      ]
+    },
+    {
       "ekey": "中国汽车#新能源车",
       "kind": "topic_line",
       "title": "中国汽车流通协会：10月全国二手车市场交易量150.74万辆，同比下降14.25%",
@@ -8923,6 +9000,32 @@
           "impact": null,
           "sectors": [],
           "eid": "9873e70c7a"
+        }
+      ]
+    },
+    {
+      "ekey": "盛将中国工商银行|高盛",
+      "kind": "topic_line",
+      "title": "高盛将中国工商银行A股评级上调至买进 目标价9.71元",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 2.0,
+      "heat_peak": 2.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 2.0,
+          "title": "高盛将中国工商银行A股评级上调至买进 目标价9.71元",
+          "source_count": 2,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "1cbedcf1dd"
         }
       ]
     },
@@ -29077,32 +29180,6 @@
       ]
     },
     {
-      "ekey": "华为#大模型",
-      "kind": "topic_line",
-      "title": "华为推出星芒 AI手机的故事怎么落地？",
-      "topic": "大模型",
-      "topicLabel": null,
-      "dim": null,
-      "days": 1,
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-11-22",
-          "heat": 1.0,
-          "title": "华为推出星芒 AI手机的故事怎么落地？",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "e7fa7700a0"
-        }
-      ]
-    },
-    {
       "ekey": "冷冻透射电子",
       "kind": "topic_line",
       "title": "国产120kV冷冻透射电子显微镜发布",
@@ -44283,6 +44360,526 @@
           "impact": null,
           "sectors": [],
           "eid": "ec5c004cc3"
+        }
+      ]
+    },
+    {
+      "ekey": "Fluor",
+      "kind": "topic_line",
+      "title": "博迈科：签订12-17亿元液化天然气工厂模块建造合同",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "博迈科：签订12-17亿元液化天然气工厂模块建造合同",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "65aa5fe0cd"
+        }
+      ]
+    },
+    {
+      "ekey": "Inc|三星",
+      "kind": "topic_line",
+      "title": "三星电子据称计划向Rebellions投资2.26亿美元",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "三星电子据称计划向Rebellions投资2.26亿美元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "3d8afcc722"
+        }
+      ]
+    },
+    {
+      "ekey": "与安徽千航新能源|科技股份",
+      "kind": "topic_line",
+      "title": "亿纬锂能与千航锂电达成战略合作 双方将开展1GWh动力电芯深度合作",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "亿纬锂能与千航锂电达成战略合作",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "a54ef55f29"
+        }
+      ]
+    },
+    {
+      "ekey": "密出席二十国集团",
+      "kind": "topic_line",
+      "title": "12月13日 周日《新闻联播》要闻13条",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "12月13日 周日《新闻联播》要闻13条",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "b10fe63e7d"
+        }
+      ]
+    },
+    {
+      "ekey": "发电中国广核集团",
+      "kind": "topic_line",
+      "title": "中广核浙江三澳核电项目2号机组首次并网发电",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "中广核浙江三澳核电项目2号机组首次并网发电",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "9a579d51a6"
+        }
+      ]
+    },
+    {
+      "ekey": "百洋股份",
+      "kind": "topic_line",
+      "title": "百洋股份：连续2个交易日收盘价涨幅偏离值累超20%",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "百洋股份：连续2个交易日收盘价涨幅偏离值累超20%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f39d224734"
+        }
+      ]
+    },
+    {
+      "ekey": "态软件园投资控股",
+      "kind": "topic_line",
+      "title": "注资60亿元 海南生态软件园重组落地",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "注资60亿元 海南生态软件园重组落地",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "3b8e42fa94"
+        }
+      ]
+    },
+    {
+      "ekey": "养老科技",
+      "kind": "topic_line",
+      "title": "养老科技产品需求旺盛 企业订单排到明年3月",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "养老科技产品需求旺盛 企业订单排到明年3月",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "bd5f01cae5"
+        }
+      ]
+    },
+    {
+      "ekey": "伊拉克电力|兆瓦电力#中东",
+      "kind": "topic_line",
+      "title": "伊拉克通过土耳其电网互联线路获得600兆瓦电力",
+      "topic": "中东",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "伊拉克通过土耳其电网互联线路获得600兆瓦电力",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "ad7e17ee69"
+        }
+      ]
+    },
+    {
+      "ekey": "公司控股|股东厦门翔业集团",
+      "kind": "topic_line",
+      "title": "厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7a746a90da"
+        }
+      ]
+    },
+    {
+      "ekey": "央行|欧洲央行#美联储利率",
+      "kind": "topic_line",
+      "title": "多家央行料宣布加息",
+      "topic": "美联储利率",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "多家央行料宣布加息",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "c81fbde484"
+        }
+      ]
+    },
+    {
+      "ekey": "亿元收购利珀科技|亿元狮头股份",
+      "kind": "topic_line",
+      "title": "狮头股份：拟6.62亿元收购利珀科技97.4399%股份并募集配套资金2.2亿元",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "狮头股份：拟6.62亿元收购利珀科技97.4399%股份并募集配套资金2.2亿元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "87fac1785b"
+        }
+      ]
+    },
+    {
+      "ekey": "华福证券|实施效能华福证券",
+      "kind": "topic_line",
+      "title": "华福证券宏观首席分析师陈兴：宏观政策延续积极取向，更重实施效能",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "华福证券宏观首席分析师陈兴：宏观政策延续积极取向，更重实施效能",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "afa62ee739"
+        }
+      ]
+    },
+    {
+      "ekey": "商务部|央行",
+      "kind": "topic_line",
+      "title": "周末要闻回顾：商务部党组传达学习中央经济工作会议精神",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "周末要闻回顾：商务部党组传达学习中央经济工作会议精神",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "a59e796341"
+        }
+      ]
+    },
+    {
+      "ekey": "外贸稳步提速汽车#新能源车",
+      "kind": "topic_line",
+      "title": "汽车出口、海上风电持续领跑 一组数据看经济蓬勃新动能",
+      "topic": "新能源车",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "汽车出口、海上风电持续领跑 一组数据看经济蓬勃新动能",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "1573bf8c3c"
+        }
+      ]
+    },
+    {
+      "ekey": "路呼和浩特局集团",
+      "kind": "topic_line",
+      "title": "中欧班列“中通道”年内通行超4500列",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "中欧班列“中通道”年内通行超4500列",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "42032b0ac2"
+        }
+      ]
+    },
+    {
+      "ekey": "称打击乌军工能源",
+      "kind": "topic_line",
+      "title": "俄国防部称打击乌军工能源设施和黑海船只",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "俄国防部称打击乌军工能源设施和黑海船只",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e07734fe6d"
+        }
+      ]
+    },
+    {
+      "ekey": "香港银行",
+      "kind": "topic_line",
+      "title": "香港银行账户可以直接在内地扫码付款了",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "香港银行账户可以直接在内地扫码付款了",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "20bfeda5fa"
+        }
+      ]
+    },
+    {
+      "ekey": "事等职位华丰科技|华丰科技",
+      "kind": "topic_line",
+      "title": "华丰科技：赖黎辞去独立董事等职位",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "华丰科技：赖黎辞去独立董事等职位",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "c1f5cc8ac6"
+        }
+      ]
+    },
+    {
+      "ekey": "六届中国国际航空",
+      "kind": "topic_line",
+      "title": "超55万人观展 第十六届中国航展落幕",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "超55万人观展 第十六届中国航展落幕",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "0c1d6460a7"
         }
       ]
     },
@@ -90833,6 +91430,760 @@
           "impact": null,
           "sectors": [],
           "eid": "b6e6149de3"
+        }
+      ]
+    },
+    {
+      "ekey": "博迈科签订液化天然气模块合同总价",
+      "kind": "event_line",
+      "title": "博迈科：签订液化天然气模块合同 总价12.00-17.00亿元",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "博迈科：签订液化天然气模块合同 总价12.00-17.00亿元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "ff16d9ba59"
+        }
+      ]
+    },
+    {
+      "ekey": "本周港股市场大模型股涨幅居前MI",
+      "kind": "event_line",
+      "title": "本周港股市场大模型股涨幅居前 MINIMAX-W较年内低点累计反弹超160%",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "本周港股市场大模型股涨幅居前 MINIMAX-W较年内低点累计反弹超160%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "14dc107fae"
+        }
+      ]
+    },
+    {
+      "ekey": "内蒙古策克口岸年度通关过货量突破",
+      "kind": "event_line",
+      "title": "内蒙古策克口岸年度通关过货量突破3500万吨",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "内蒙古策克口岸年度通关过货量突破3500万吨",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "9b654c5a18"
+        }
+      ]
+    },
+    {
+      "ekey": "ST动力公司股票存在可能因股价低",
+      "kind": "event_line",
+      "title": "*ST动力：公司股票存在可能因股价低于面值被终止上市风险",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "*ST动力：公司股票存在可能因股价低于面值被终止上市风险",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "bdf4b07d45"
+        }
+      ]
+    },
+    {
+      "ekey": "融资资金买芯片卖面板摩尔线程U获",
+      "kind": "event_line",
+      "title": "融资资金“买芯片、卖面板” 摩尔线程-U获净买入超10亿元",
+      "topic": "AI芯片",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "融资资金“买芯片、卖面板” 摩尔线程-U获净买入超10亿元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f2d9fbbe82"
+        }
+      ]
+    },
+    {
+      "ekey": "林园最新发声未来几十年最大的投资",
+      "kind": "event_line",
+      "title": "林园最新发声：未来几十年最大的投资机会或在老年消费",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "林园最新发声：未来几十年最大的投资机会或在老年消费",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "4a07da78e9"
+        }
+      ]
+    },
+    {
+      "ekey": "ST动力股票收盘价首次低于元存在",
+      "kind": "event_line",
+      "title": "*ST动力：股票收盘价首次低于1元，存在可能因股价低于面值被终止上市的风险",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "*ST动力：股票收盘价首次低于1元，存在可能因股价低于面值被终止上市的风险",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "188caa579f"
+        }
+      ]
+    },
+    {
+      "ekey": "博迈科全资子公司签订亿元FPSO",
+      "kind": "event_line",
+      "title": "博迈科：全资子公司签订22-28亿元FPSO上部模块建造合同",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "博迈科：全资子公司签订22-28亿元FPSO上部模块建造合同",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "d305da2193"
+        }
+      ]
+    },
+    {
+      "ekey": "三部门向河南湖北湖南调拨万件中央",
+      "kind": "event_line",
+      "title": "三部门向河南湖北湖南调拨1.5万件中央救灾物资",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "三部门向河南湖北湖南调拨1.5万件中央救灾物资",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "af1d861e17"
+        }
+      ]
+    },
+    {
+      "ekey": "深证成指创业板指深证创业板等指数",
+      "kind": "event_line",
+      "title": "深证成指、创业板指、深证100、创业板50等指数将于明日调样",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "深证成指、创业板指、深证100、创业板50等指数将于明日调样",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8091e12d97"
+        }
+      ]
+    },
+    {
+      "ekey": "国内首个抗台型海上风光同场光伏项",
+      "kind": "event_line",
+      "title": "国内首个抗台型海上风光同场光伏项目并网",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "国内首个抗台型海上风光同场光伏项目并网",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "92bc1cc15a"
+        }
+      ]
+    },
+    {
+      "ekey": "中国铁建电池包批量下线年产能万千",
+      "kind": "event_line",
+      "title": "中国铁建电池包批量下线 年产能200万千瓦时",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "中国铁建电池包批量下线 年产能200万千瓦时",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "b7d51d2884"
+        }
+      ]
+    },
+    {
+      "ekey": "新华都子公司补缴税款及滞纳金合计",
+      "kind": "event_line",
+      "title": "新华都：子公司补缴税款及滞纳金合计5507.67万元",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "新华都：子公司补缴税款及滞纳金合计5507.67万元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "5abb1c1080"
+        }
+      ]
+    },
+    {
+      "ekey": "十大机构论市政策暖风来临春季行情",
+      "kind": "event_line",
+      "title": "十大机构论市：政策暖风来临 春季行情还能开启吗？",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "十大机构论市：政策暖风来临 春季行情还能开启吗？",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "ae80f315f8"
+        }
+      ]
+    },
+    {
+      "ekey": "元补贴月日前记得申领",
+      "kind": "event_line",
+      "title": "3600元补贴，12月31日前记得申领",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "3600元补贴，12月31日前记得申领",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6f8dd3e4ce"
+        }
+      ]
+    },
+    {
+      "ekey": "锐科激光筹划向特定对象发行股票",
+      "kind": "event_line",
+      "title": "锐科激光：筹划向特定对象发行股票",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "锐科激光：筹划向特定对象发行股票",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "c320fbf5bb"
+        }
+      ]
+    },
+    {
+      "ekey": "两部门继续联合发布设施农业雪灾和",
+      "kind": "event_line",
+      "title": "两部门继续联合发布设施农业雪灾和油菜冻害风险预警",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "两部门继续联合发布设施农业雪灾和油菜冻害风险预警",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "15438d34f7"
+        }
+      ]
+    },
+    {
+      "ekey": "研究显示人机协作有助提高脑肿瘤影",
+      "kind": "event_line",
+      "title": "研究显示人机协作有助提高脑肿瘤影像判读准确性",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "研究显示人机协作有助提高脑肿瘤影像判读准确性",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "926dcc025c"
+        }
+      ]
+    },
+    {
+      "ekey": "全国首届款脑机接口新产品在津发布",
+      "kind": "event_line",
+      "title": "全国首届 8款脑机接口新产品在津发布",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "全国首届 8款脑机接口新产品在津发布",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "c2eeb810e9"
+        }
+      ]
+    },
+    {
+      "ekey": "湖北发布低温雨雪冰冻黄色预警",
+      "kind": "event_line",
+      "title": "湖北发布低温雨雪冰冻黄色预警",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "湖北发布低温雨雪冰冻黄色预警",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "ed58f5059c"
+        }
+      ]
+    },
+    {
+      "ekey": "雨雪冰冻来袭交通运输部维持低温雨",
+      "kind": "event_line",
+      "title": "雨雪冰冻来袭 交通运输部维持低温雨雪冰冻三级防御响应",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "雨雪冰冻来袭 交通运输部维持低温雨雪冰冻三级防御响应",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "d8ec8721e2"
+        }
+      ]
+    },
+    {
+      "ekey": "海南省人民医院完成省内首批全侵入",
+      "kind": "event_line",
+      "title": "海南省人民医院完成省内首批全侵入式脑机接口植入手术",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "海南省人民医院完成省内首批全侵入式脑机接口植入手术",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "82100aad48"
+        }
+      ]
+    },
+    {
+      "ekey": "韩国涉毒犯罪年轻化警方发起专项打",
+      "kind": "event_line",
+      "title": "韩国涉毒犯罪年轻化 警方发起专项打击",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "韩国涉毒犯罪年轻化 警方发起专项打击",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "019f2fc6c7"
+        }
+      ]
+    },
+    {
+      "ekey": "奥迪AL降至万",
+      "kind": "event_line",
+      "title": "奥迪A6L降至26万",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "奥迪A6L降至26万",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "a8c8068ad5"
+        }
+      ]
+    },
+    {
+      "ekey": "AI续写经典剧集引发热议是否涉及",
+      "kind": "event_line",
+      "title": "AI续写经典剧集引发热议 是否涉及侵权 边界在哪里？",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "AI续写经典剧集引发热议 是否涉及侵权 边界在哪里？",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "b21629938f"
+        }
+      ]
+    },
+    {
+      "ekey": "股南向资金持股量较上周增长超",
+      "kind": "event_line",
+      "title": "13股南向资金持股量较上周增长超20%",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "13股南向资金持股量较上周增长超20%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "ac779a2194"
+        }
+      ]
+    },
+    {
+      "ekey": "金山办公章庆元AI落地卡在不懂企",
+      "kind": "event_line",
+      "title": "金山办公章庆元：AI落地卡在“不懂企业”  要补上三类“上下文”",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "金山办公章庆元：AI落地卡在“不懂企业”  要补上三类“上下文”",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "76dfe40c53"
+        }
+      ]
+    },
+    {
+      "ekey": "连板冰山冷热年截至目前冰雪场馆业",
+      "kind": "event_line",
+      "title": "2连板冰山冷热：2026年截至目前冰雪场馆业务尚未确认收入",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "2连板冰山冷热：2026年截至目前冰雪场馆业务尚未确认收入",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "cb0ca22475"
+        }
+      ]
+    },
+    {
+      "ekey": "中国信通院月国内市场手机出货量万",
+      "kind": "event_line",
+      "title": "中国信通院：11月国内市场手机出货量2090.3万部，同比下降30.7%",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-13",
+          "heat": 1.0,
+          "title": "中国信通院：11月国内市场手机出货量2090.3万部，同比下降30.7%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "3ea93a6d87"
         }
       ]
     },

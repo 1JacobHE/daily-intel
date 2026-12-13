@@ -4,49 +4,19 @@
     "tag": "其他",
     "auto": true
   },
+  "larpcity/larp": {
+    "name": "LarpCity main repository.",
+    "tag": "其他",
+    "auto": true
+  },
   "51bodila/all-uncensored-ai": {
     "name": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "tag": "模型/推理",
     "auto": true
   },
-  "larpcity/larp": {
-    "name": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-    "tag": "其他",
-    "auto": true
-  },
-  "51bodila/quant-trading-math": {
-    "name": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-    "tag": "金融科技",
-    "auto": true
-  },
-  "RitOnchain/awesome-free-ai-apis": {
-    "name": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-    "tag": "模型/推理",
-    "auto": true
-  },
-  "RitOnchain/awesome-claude-trading": {
-    "name": "Curated list of awesome Claude trading resources.",
-    "tag": "资源合集",
-    "auto": true
-  },
-  "HKUDS/Game-Anything": {
-    "name": "Game-Anything: Play Games. Learn Anything",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "Misakago/langcore-live2d-studio": {
-    "name": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "ACE-Music/ACE-Music-V1-Flash": {
-    "name": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "tag": "模型/推理",
-    "auto": true
-  },
-  "anomalyco/tear": {
-    "name": "Deterministic simulation and model-based testing. Verify your code.",
-    "tag": "模型/推理",
+  "anomalyco/blood": {
+    "name": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "tag": "开发工具",
     "auto": true
   },
   "skuza-oss/vodka": {
@@ -54,14 +24,34 @@
     "tag": "其他",
     "auto": true
   },
-  "CustodianSpire/Lossless-Scaling-2026": {
-    "name": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-    "tag": "开发工具",
+  "HKUDS/Game-Anything": {
+    "name": "Game-Anything: Play Games. Learn Anything",
+    "tag": "AI Agent",
     "auto": true
   },
-  "QwenLM/Qwen-SVG": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
+  "51bodila/quant-trading-math": {
+    "name": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "tag": "金融科技",
+    "auto": true
+  },
+  "RitOnchain/awesome-claude-trading": {
+    "name": "Curated list of awesome Claude trading resources.",
+    "tag": "资源合集",
+    "auto": true
+  },
+  "RitOnchain/awesome-free-ai-apis": {
+    "name": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+    "tag": "模型/推理",
+    "auto": true
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "name": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "tag": "模型/推理",
+    "auto": true
+  },
+  "Misakago/langcore-live2d-studio": {
+    "name": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "tag": "AI Agent",
     "auto": true
   },
   "anshpay/simbox": {
@@ -69,18 +59,33 @@
     "tag": "其他",
     "auto": true
   },
+  "QwenLM/Qwen-SVG": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
+    "auto": true
+  },
+  "anomalyco/tear": {
+    "name": "Deterministic simulation and model-based testing. Verify your code.",
+    "tag": "模型/推理",
+    "auto": true
+  },
+  "51bodila/awesome-chatgpt-trading": {
+    "name": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "tag": "AI Agent",
+    "auto": true
+  },
   "sai2fast/zword": {
     "name": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
     "tag": "AI Agent",
     "auto": true
   },
-  "Covex-Code/covex-neuron": {
-    "name": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-    "tag": "模型/推理",
+  "petergpt/cpp-3d-styles": {
+    "name": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "tag": "其他",
     "auto": true
   },
-  "facebookresearch/universal-brain": {
-    "name": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+  "Covex-Code/covex-neuron": {
+    "name": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
     "tag": "模型/推理",
     "auto": true
   },
@@ -89,14 +94,9 @@
     "tag": "其他",
     "auto": true
   },
-  "atomsprout/vphone-windows": {
-    "name": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-    "tag": "其他",
-    "auto": true
-  },
-  "QwinkleTee/fastsh": {
-    "name": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-    "tag": "创意/AI生成",
+  "facebookresearch/universal-brain": {
+    "name": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+    "tag": "模型/推理",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -210,11 +210,6 @@
     "name": "免费学编程的课程与代码库",
     "tag": "学习资源"
   },
-  "EbookFoundation/free-programming-books": {
-    "name": ":books: Freely available programming books",
-    "tag": "资源合集",
-    "auto": true
-  },
   "openclaw/openclaw": {
     "name": "跨平台通用 AI 助手，主打「真能干活」",
     "tag": "AI Agent"
@@ -223,16 +218,12 @@
     "name": "开发者成长路线图，各技术方向该学什么一目了然",
     "tag": "学习资源"
   },
-  "awesome-selfhosted/awesome-selfhosted": {
-    "name": "可自托管的开源网络服务清单",
-    "tag": "资源合集"
-  },
   "mattpocock/skills": {
     "name": "一线工程师的真实 Agent 技能库",
     "tag": "Agent Skill"
   },
-  "vinta/awesome-python": {
-    "name": "Python 工具大全：想做 X，该用哪个库",
+  "awesome-selfhosted/awesome-selfhosted": {
+    "name": "可自托管的开源网络服务清单",
     "tag": "资源合集"
   },
   "obra/superpowers": {
@@ -240,8 +231,16 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "affaan-m/ECC": {
-    "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
+  "NousResearch/hermes-agent": {
+    "name": "随你一起成长的 Agent",
     "tag": "AI Agent"
+  },
+  "torvalds/linux": {
+    "name": "Linux 内核源码",
+    "tag": "操作系统"
+  },
+  "react/react": {
+    "name": "React 前端框架源码",
+    "tag": "前端框架"
   }
 }
