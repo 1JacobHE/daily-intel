@@ -14,11 +14,6 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "anomalyco/blood": {
-    "name": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-    "tag": "开发工具",
-    "auto": true
-  },
   "skuza-oss/vodka": {
     "name": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
     "tag": "其他",
@@ -27,6 +22,11 @@
   "HKUDS/Game-Anything": {
     "name": "Game-Anything: Play Games. Learn Anything",
     "tag": "AI Agent",
+    "auto": true
+  },
+  "anomalyco/blood": {
+    "name": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "tag": "开发工具",
     "auto": true
   },
   "51bodila/quant-trading-math": {
@@ -39,18 +39,18 @@
     "tag": "资源合集",
     "auto": true
   },
-  "RitOnchain/awesome-free-ai-apis": {
-    "name": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-    "tag": "模型/推理",
-    "auto": true
-  },
   "ACE-Music/ACE-Music-V1-Flash": {
     "name": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "tag": "模型/推理",
     "auto": true
   },
+  "RitOnchain/awesome-free-ai-apis": {
+    "name": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+    "tag": "模型/推理",
+    "auto": true
+  },
   "Misakago/langcore-live2d-studio": {
-    "name": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "name": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
     "tag": "AI Agent",
     "auto": true
   },
@@ -64,24 +64,24 @@
     "tag": "其他",
     "auto": true
   },
+  "petergpt/cpp-3d-styles": {
+    "name": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "tag": "其他",
+    "auto": true
+  },
   "anomalyco/tear": {
     "name": "Deterministic simulation and model-based testing. Verify your code.",
     "tag": "模型/推理",
     "auto": true
   },
-  "51bodila/awesome-chatgpt-trading": {
-    "name": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-    "tag": "AI Agent",
+  "huami1314/Facet": {
+    "name": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+    "tag": "其他",
     "auto": true
   },
   "sai2fast/zword": {
     "name": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
     "tag": "AI Agent",
-    "auto": true
-  },
-  "petergpt/cpp-3d-styles": {
-    "name": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "tag": "其他",
     "auto": true
   },
   "Covex-Code/covex-neuron": {
@@ -94,9 +94,9 @@
     "tag": "其他",
     "auto": true
   },
-  "facebookresearch/universal-brain": {
-    "name": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-    "tag": "模型/推理",
+  "51bodila/awesome-chatgpt-trading": {
+    "name": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "tag": "AI Agent",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -147,14 +147,14 @@
     "name": "纯 C 写的推理引擎，无依赖，把专家权重从磁盘流式加载，让普通机器也能跑超大 MoE 模型",
     "tag": "本地推理"
   },
-  "storytold/craft-anything": {
-    "name": "Craft Anything: understand how any software works, and craft your own.",
-    "tag": "其他",
-    "auto": true
-  },
   "ccch1mneyyy/dsh-Go": {
     "name": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "tag": "AI Agent",
+    "auto": true
+  },
+  "storytold/craft-anything": {
+    "name": "Craft Anything: understand how any software works, and craft your own.",
+    "tag": "其他",
     "auto": true
   },
   "yetone/magpie": {
@@ -210,6 +210,11 @@
     "name": "免费学编程的课程与代码库",
     "tag": "学习资源"
   },
+  "EbookFoundation/free-programming-books": {
+    "name": ":books: Freely available programming books",
+    "tag": "资源合集",
+    "auto": true
+  },
   "openclaw/openclaw": {
     "name": "跨平台通用 AI 助手，主打「真能干活」",
     "tag": "AI Agent"
@@ -231,16 +236,12 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "NousResearch/hermes-agent": {
-    "name": "随你一起成长的 Agent",
+  "affaan-m/ECC": {
+    "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
     "tag": "AI Agent"
   },
-  "torvalds/linux": {
-    "name": "Linux 内核源码",
-    "tag": "操作系统"
-  },
-  "react/react": {
-    "name": "React 前端框架源码",
-    "tag": "前端框架"
+  "practical-tutorials/project-based-learning": {
+    "name": "通过做项目来学编程的教程合集",
+    "tag": "学习资源"
   }
 }
