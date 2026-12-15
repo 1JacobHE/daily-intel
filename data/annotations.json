@@ -1,11 +1,11 @@
 {
-  "tiann/iDroid": {
-    "name": "Open an app. You're in iOS.",
-    "tag": "其他",
+  "walidboulanouar/freefall": {
+    "name": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "tag": "AI Agent",
     "auto": true
   },
-  "larpcity/larp": {
-    "name": "LarpCity main repository.",
+  "tiann/iDroid": {
+    "name": "Open an app. You're in iOS.",
     "tag": "其他",
     "auto": true
   },
@@ -14,19 +14,14 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "skuza-oss/vodka": {
-    "name": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-    "tag": "其他",
-    "auto": true
-  },
-  "HKUDS/Game-Anything": {
-    "name": "Game-Anything: Play Games. Learn Anything",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "anomalyco/blood": {
     "name": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
     "tag": "开发工具",
+    "auto": true
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "name": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "tag": "模型/推理",
     "auto": true
   },
   "51bodila/quant-trading-math": {
@@ -37,11 +32,6 @@
   "RitOnchain/awesome-claude-trading": {
     "name": "Curated list of awesome Claude trading resources.",
     "tag": "资源合集",
-    "auto": true
-  },
-  "ACE-Music/ACE-Music-V1-Flash": {
-    "name": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "tag": "模型/推理",
     "auto": true
   },
   "RitOnchain/awesome-free-ai-apis": {
@@ -55,7 +45,12 @@
     "auto": true
   },
   "anshpay/simbox": {
-    "name": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+    "name": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+    "tag": "其他",
+    "auto": true
+  },
+  "petergpt/cpp-3d-styles": {
+    "name": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
     "tag": "其他",
     "auto": true
   },
@@ -64,9 +59,14 @@
     "tag": "其他",
     "auto": true
   },
-  "petergpt/cpp-3d-styles": {
-    "name": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "tag": "其他",
+  "cayden970207/nb3-pixel-character-craft": {
+    "name": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "sai2fast/zword": {
+    "name": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "tag": "AI Agent",
     "auto": true
   },
   "anomalyco/tear": {
@@ -79,23 +79,23 @@
     "tag": "其他",
     "auto": true
   },
-  "sai2fast/zword": {
-    "name": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-    "tag": "AI Agent",
+  "zhenbai123/GPT-code-video-skills": {
+    "name": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+    "tag": "开发工具",
     "auto": true
   },
-  "Covex-Code/covex-neuron": {
-    "name": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+  "facebookresearch/universal-brain": {
+    "name": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
     "tag": "模型/推理",
-    "auto": true
-  },
-  "MiniMax-AI/MFlashKV": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
     "auto": true
   },
   "51bodila/awesome-chatgpt-trading": {
     "name": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "hejingzhouai/geminidock": {
+    "name": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
     "tag": "AI Agent",
     "auto": true
   },
@@ -106,11 +106,6 @@
   },
   "Ebony-Vinyl/dsh-our-free-model": {
     "name": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "cloudflare/security-audit-skill": {
-    "name": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "tag": "AI Agent",
     "auto": true
   },
@@ -133,24 +128,24 @@
     "tag": "其他",
     "auto": true
   },
-  "boykopovar/AnyPS5": {
-    "name": "Tool for automatic PS5 executables porting to Linux and Windows",
-    "tag": "其他",
-    "auto": true
-  },
   "Niko1221/Strata": {
     "name": "让 125B 超大模型跑在 8GB 显卡上：一键安装，本地起 OpenAI/Anthropic 兼容接口",
     "tag": "本地推理",
     "note": "显存不够跑大模型的痛点方案，消费级硬件就能用"
   },
-  "JustVugg/colibri": {
-    "name": "纯 C 写的推理引擎，无依赖，把专家权重从磁盘流式加载，让普通机器也能跑超大 MoE 模型",
-    "tag": "本地推理"
+  "boykopovar/AnyPS5": {
+    "name": "Tool for automatic PS5 executables porting to Linux and Windows",
+    "tag": "其他",
+    "auto": true
   },
   "ccch1mneyyy/dsh-Go": {
     "name": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "tag": "AI Agent",
     "auto": true
+  },
+  "JustVugg/colibri": {
+    "name": "纯 C 写的推理引擎，无依赖，把专家权重从磁盘流式加载，让普通机器也能跑超大 MoE 模型",
+    "tag": "本地推理"
   },
   "storytold/craft-anything": {
     "name": "Craft Anything: understand how any software works, and craft your own.",
@@ -171,19 +166,14 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "NandhaKishorM/laya": {
-    "name": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
-    "tag": "模型/推理",
-    "auto": true
-  },
   "KnifeLemon/Filee": {
     "name": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
     "tag": "开发工具",
     "auto": true
   },
-  "baidu/Unlimited-OCR": {
-    "name": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
-    "tag": "其他",
+  "NandhaKishorM/laya": {
+    "name": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
+    "tag": "模型/推理",
     "auto": true
   },
   "hypit-ai/hypit": {
@@ -196,10 +186,15 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "public-apis/public-apis": {
-    "name": "免费 API 大合集，做项目找数据源先看这个",
-    "tag": "资源合集",
-    "note": "48 万星，程序员必备清单"
+  "wheresryan22/anatomy": {
+    "name": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "guillaumemeyer/watermarks-remover": {
+    "name": "A privacy-first app that strips AI watermarks from content you own.",
+    "tag": "AI Agent",
+    "auto": true
   },
   "morluto/rea": {
     "name": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
@@ -227,15 +222,6 @@
     "name": "一线工程师的真实 Agent 技能库",
     "tag": "Agent Skill"
   },
-  "awesome-selfhosted/awesome-selfhosted": {
-    "name": "可自托管的开源网络服务清单",
-    "tag": "资源合集"
-  },
-  "obra/superpowers": {
-    "name": "An agentic skills framework & software development methodology that works.",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "affaan-m/ECC": {
     "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
     "tag": "AI Agent"
@@ -243,5 +229,17 @@
   "practical-tutorials/project-based-learning": {
     "name": "通过做项目来学编程的教程合集",
     "tag": "学习资源"
+  },
+  "NousResearch/hermes-agent": {
+    "name": "随你一起成长的 Agent",
+    "tag": "AI Agent"
+  },
+  "torvalds/linux": {
+    "name": "Linux 内核源码",
+    "tag": "操作系统"
+  },
+  "react/react": {
+    "name": "React 前端框架源码",
+    "tag": "前端框架"
   }
 }
