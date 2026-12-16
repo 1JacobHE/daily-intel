@@ -9,9 +9,19 @@
     "tag": "其他",
     "auto": true
   },
+  "saadkamal/opensky": {
+    "name": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "tag": "AI Agent",
+    "auto": true
+  },
   "51bodila/all-uncensored-ai": {
     "name": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "tag": "模型/推理",
+    "auto": true
+  },
+  "lymvista/DeskDive": {
+    "name": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "tag": "AI Agent",
     "auto": true
   },
   "RitOnchain/awesome-claude-trading": {
@@ -19,14 +29,14 @@
     "tag": "资源合集",
     "auto": true
   },
-  "51bodila/quant-trading-math": {
-    "name": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-    "tag": "金融科技",
-    "auto": true
-  },
   "ACE-Music/ACE-Music-V1-Flash": {
     "name": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "tag": "模型/推理",
+    "auto": true
+  },
+  "51bodila/quant-trading-math": {
+    "name": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "tag": "金融科技",
     "auto": true
   },
   "anomalyco/blood": {
@@ -49,11 +59,6 @@
     "tag": "其他",
     "auto": true
   },
-  "saadkamal/opensky": {
-    "name": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "QwenLM/Qwen-SVG": {
     "name": "（官方未提供简介）",
     "tag": "其他",
@@ -64,9 +69,9 @@
     "tag": "其他",
     "auto": true
   },
-  "sai2fast/zword": {
-    "name": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-    "tag": "AI Agent",
+  "lostfnm/hotd0g": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
     "auto": true
   },
   "anomalyco/tear": {
@@ -84,19 +89,14 @@
     "tag": "其他",
     "auto": true
   },
-  "facebookresearch/universal-brain": {
-    "name": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-    "tag": "模型/推理",
-    "auto": true
-  },
-  "lostfnm/hotd0g": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
-    "auto": true
-  },
   "zhenbai123/GPT-code-video-skills": {
     "name": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
     "tag": "开发工具",
+    "auto": true
+  },
+  "erkamyaman/sleepytoken": {
+    "name": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "tag": "AI Agent",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -191,8 +191,8 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "guillaumemeyer/watermarks-remover": {
-    "name": "A privacy-first app that strips AI watermarks from content you own.",
+  "heydamir/unslop": {
+    "name": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
     "tag": "AI Agent",
     "auto": true
   },
@@ -235,12 +235,12 @@
     "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
     "tag": "AI Agent"
   },
-  "practical-tutorials/project-based-learning": {
-    "name": "通过做项目来学编程的教程合集",
-    "tag": "学习资源"
-  },
   "NousResearch/hermes-agent": {
     "name": "随你一起成长的 Agent",
     "tag": "AI Agent"
+  },
+  "torvalds/linux": {
+    "name": "Linux 内核源码",
+    "tag": "操作系统"
   }
 }
