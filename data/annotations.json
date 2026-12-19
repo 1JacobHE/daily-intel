@@ -4,6 +4,11 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "anthropics/rattle": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
+    "auto": true
+  },
   "jonathanmuller/NoModem": {
     "name": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
     "tag": "其他",
@@ -14,9 +19,14 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "anthropics/rattle": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
+  "stefaniaeth2/uncensored-ai-photo-video-generator": {
+    "name": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+    "tag": "开发工具",
+    "auto": true
+  },
+  "51bodila/all-uncensored-ai": {
+    "name": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "tag": "模型/推理",
     "auto": true
   },
   "lymvista/DeskDive": {
@@ -29,14 +39,9 @@
     "tag": "其他",
     "auto": true
   },
-  "51bodila/all-uncensored-ai": {
-    "name": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "name": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "tag": "模型/推理",
-    "auto": true
-  },
-  "51bodila/101-percent-of-astra-6.3": {
-    "name": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-    "tag": "AI Agent",
     "auto": true
   },
   "azakhary/humanoit": {
@@ -44,23 +49,8 @@
     "tag": "开发工具",
     "auto": true
   },
-  "ACE-Music/ACE-Music-V1-Flash": {
-    "name": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "tag": "模型/推理",
-    "auto": true
-  },
-  "yushu-ing/MacOverseas": {
-    "name": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）",
-    "tag": "其他",
-    "auto": true
-  },
-  "xzx34/PaperDraw": {
-    "name": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "TiElixir/blender-anything": {
-    "name": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+  "51bodila/101-percent-of-astra-6.3": {
+    "name": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
     "tag": "AI Agent",
     "auto": true
   },
@@ -74,9 +64,14 @@
     "tag": "模型/推理",
     "auto": true
   },
-  "naklecha/caramel-2": {
-    "name": "Caramel-2, a voice model that runs on your MacBook",
-    "tag": "模型/推理",
+  "lostfnm/hotd0g": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
+    "auto": true
+  },
+  "TiElixir/blender-anything": {
+    "name": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "tag": "AI Agent",
     "auto": true
   },
   "nexu-io/opentv": {
@@ -84,9 +79,14 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "lostfnm/hotd0g": {
-    "name": "（官方未提供简介）",
+  "yushu-ing/MacOverseas": {
+    "name": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）",
     "tag": "其他",
+    "auto": true
+  },
+  "xzx34/PaperDraw": {
+    "name": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+    "tag": "AI Agent",
     "auto": true
   },
   "petergpt/cpp-3d-styles": {
@@ -94,9 +94,9 @@
     "tag": "其他",
     "auto": true
   },
-  "kesnsandi/Uncensored-AI-Image-Video-Generator": {
-    "name": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
-    "tag": "开发工具",
+  "huizhi-ai/AI-IAM": {
+    "name": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+    "tag": "AI Agent",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -105,7 +105,7 @@
     "note": "本榜增长最快的项目，生态地位类似 Claude Code 的插件体系"
   },
   "Ebony-Vinyl/dsh-our-free-model": {
-    "name": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+    "name": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
     "tag": "AI Agent",
     "auto": true
   },
