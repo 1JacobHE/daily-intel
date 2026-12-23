@@ -19,6 +19,11 @@
     "tag": "其他",
     "auto": true
   },
+  "21ar/open-ui": {
+    "name": "（官方未提供简介）",
+    "tag": "其他",
+    "auto": true
+  },
   "azakhary/humanoit": {
     "name": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "tag": "开发工具",
@@ -35,7 +40,7 @@
     "auto": true
   },
   "Bndrwe/bob": {
-    "name": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+    "name": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "tag": "AI Agent",
     "auto": true
   },
@@ -44,24 +49,19 @@
     "tag": "其他",
     "auto": true
   },
-  "Sudhendra/pretrain-index": {
-    "name": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "julianpatrick73/Anime-AI-Image-Video-Generator": {
-    "name": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-    "tag": "开发工具",
-    "auto": true
-  },
   "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
     "name": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
     "tag": "开发工具",
     "auto": true
   },
-  "RitOnchain/opentick": {
-    "name": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-    "tag": "金融科技",
+  "whstudio123/ChipCell": {
+    "name": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+    "tag": "其他",
+    "auto": true
+  },
+  "Sudhendra/pretrain-index": {
+    "name": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "tag": "AI Agent",
     "auto": true
   },
   "SirilLM/siri-llm": {
@@ -69,9 +69,9 @@
     "tag": "其他",
     "auto": true
   },
-  "LEXUGE/robotic": {
-    "name": "Block known Anthropic source networks",
-    "tag": "其他",
+  "julianpatrick73/Anime-AI-Image-Video-Generator": {
+    "name": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+    "tag": "开发工具",
     "auto": true
   },
   "emberian/swarmholler": {
@@ -79,24 +79,24 @@
     "tag": "资源合集",
     "auto": true
   },
+  "RitOnchain/opentick": {
+    "name": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "tag": "金融科技",
+    "auto": true
+  },
   "stefaniaeth2/uncensored-ai-photo-video-generator": {
     "name": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
     "tag": "开发工具",
     "auto": true
   },
+  "LEXUGE/robotic": {
+    "name": "Block known Anthropic source networks",
+    "tag": "其他",
+    "auto": true
+  },
   "TiElixir/blender-anything": {
     "name": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
     "tag": "AI Agent",
-    "auto": true
-  },
-  "51bodila/101-percent-of-astra-6.3": {
-    "name": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "soci-art/3uFPSync-iOS": {
-    "name": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。",
-    "tag": "其他",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -120,7 +120,7 @@
     "note": "你正在办跨省医保备案，里面医保社保那一节可能用得上"
   },
   "ccch1mneyyy/dsh-Go": {
-    "name": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "name": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
     "tag": "AI Agent",
     "auto": true
   },
@@ -228,10 +228,6 @@
     "name": "一线工程师的真实 Agent 技能库",
     "tag": "Agent Skill"
   },
-  "awesome-selfhosted/awesome-selfhosted": {
-    "name": "可自托管的开源网络服务清单",
-    "tag": "资源合集"
-  },
   "vinta/awesome-python": {
     "name": "Python 工具大全：想做 X，该用哪个库",
     "tag": "资源合集"
@@ -243,5 +239,9 @@
   "practical-tutorials/project-based-learning": {
     "name": "通过做项目来学编程的教程合集",
     "tag": "学习资源"
+  },
+  "NousResearch/hermes-agent": {
+    "name": "随你一起成长的 Agent",
+    "tag": "AI Agent"
   }
 }
