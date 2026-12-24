@@ -20,8 +20,8 @@
     "auto": true
   },
   "21ar/open-ui": {
-    "name": "（官方未提供简介）",
-    "tag": "其他",
+    "name": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "tag": "开发工具",
     "auto": true
   },
   "azakhary/humanoit": {
@@ -29,13 +29,8 @@
     "tag": "开发工具",
     "auto": true
   },
-  "saadkamal/opensky": {
-    "name": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "lymvista/DeskDive": {
-    "name": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "name": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
     "tag": "AI Agent",
     "auto": true
   },
@@ -44,14 +39,19 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+    "name": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+    "tag": "开发工具",
+    "auto": true
+  },
   "khanhduytran0/3uFPSync": {
     "name": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
     "tag": "其他",
     "auto": true
   },
-  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
-    "name": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-    "tag": "开发工具",
+  "PycKamil/skyfall": {
+    "name": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "tag": "AI Agent",
     "auto": true
   },
   "whstudio123/ChipCell": {
@@ -69,11 +69,6 @@
     "tag": "其他",
     "auto": true
   },
-  "julianpatrick73/Anime-AI-Image-Video-Generator": {
-    "name": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-    "tag": "开发工具",
-    "auto": true
-  },
   "emberian/swarmholler": {
     "name": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
     "tag": "资源合集",
@@ -84,18 +79,23 @@
     "tag": "金融科技",
     "auto": true
   },
-  "stefaniaeth2/uncensored-ai-photo-video-generator": {
-    "name": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+  "julianpatrick73/Anime-AI-Image-Video-Generator": {
+    "name": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
     "tag": "开发工具",
-    "auto": true
-  },
-  "LEXUGE/robotic": {
-    "name": "Block known Anthropic source networks",
-    "tag": "其他",
     "auto": true
   },
   "TiElixir/blender-anything": {
     "name": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "qybaihe/skyphone": {
+    "name": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "51bodila/101-percent-of-astra-6.3": {
+    "name": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
     "tag": "AI Agent",
     "auto": true
   },
@@ -167,23 +167,23 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "NandhaKishorM/laya": {
-    "name": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
-    "tag": "模型/推理",
-    "auto": true
-  },
   "wrong-nebula/sculta": {
     "name": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "tag": "AI Agent",
     "auto": true
   },
-  "hypit-ai/hypit": {
-    "name": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-    "tag": "AI Agent",
+  "NandhaKishorM/laya": {
+    "name": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
+    "tag": "模型/推理",
     "auto": true
   },
-  "milind-soni/OpenMausBot": {
-    "name": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+  "Ray-lea/Argus": {
+    "name": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "tag": "其他",
+    "auto": true
+  },
+  "hypit-ai/hypit": {
+    "name": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
     "tag": "AI Agent",
     "auto": true
   },
@@ -202,19 +202,9 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "public-apis/public-apis": {
-    "name": "免费 API 大合集，做项目找数据源先看这个",
-    "tag": "资源合集",
-    "note": "48 万星，程序员必备清单"
-  },
   "freeCodeCamp/freeCodeCamp": {
     "name": "免费学编程的课程与代码库",
     "tag": "学习资源"
-  },
-  "EbookFoundation/free-programming-books": {
-    "name": ":books: Freely available programming books",
-    "tag": "资源合集",
-    "auto": true
   },
   "openclaw/openclaw": {
     "name": "跨平台通用 AI 助手，主打「真能干活」",
@@ -236,12 +226,16 @@
     "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
     "tag": "AI Agent"
   },
-  "practical-tutorials/project-based-learning": {
-    "name": "通过做项目来学编程的教程合集",
-    "tag": "学习资源"
-  },
   "NousResearch/hermes-agent": {
     "name": "随你一起成长的 Agent",
     "tag": "AI Agent"
+  },
+  "torvalds/linux": {
+    "name": "Linux 内核源码",
+    "tag": "操作系统"
+  },
+  "react/react": {
+    "name": "React 前端框架源码",
+    "tag": "前端框架"
   }
 }
