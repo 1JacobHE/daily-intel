@@ -1,24 +1,40 @@
 {
   "week": "2026-W52",
   "date_range": [
-    "2026-12-24",
-    "2026-12-18"
+    "2026-12-25",
+    "2026-12-19"
   ],
-  "generated_at": "2026-12-24 08:00",
+  "generated_at": "2026-12-25 08:00",
   "github_persistent": [
+    {
+      "full_name": "anthropics/rattle",
+      "desc": "",
+      "lang": "Rust",
+      "days_on_board": 7,
+      "boards": [
+        "火箭榜"
+      ],
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 8008,
+      "stars_last": 32937,
+      "stars_growth": 24929,
+      "trend": "flat"
+    },
     {
       "full_name": "walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "lang": "Python",
       "days_on_board": 7,
       "boards": [
+        "势能榜",
         "火箭榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 25725,
-      "stars_last": 41593,
-      "stars_growth": 15868,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 30556,
+      "stars_last": 42690,
+      "stars_growth": 12134,
       "trend": "down"
     },
     {
@@ -29,12 +45,27 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 61516,
-      "stars_last": 71393,
-      "stars_growth": 9877,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 63568,
+      "stars_last": 75298,
+      "stars_growth": 11730,
       "trend": "flat"
+    },
+    {
+      "full_name": "jonathanmuller/NoModem",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "lang": "C",
+      "days_on_board": 7,
+      "boards": [
+        "火箭榜"
+      ],
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 2296,
+      "stars_last": 11317,
+      "stars_growth": 9021,
+      "trend": "down"
     },
     {
       "full_name": "morluto/rea",
@@ -44,11 +75,11 @@
       "boards": [
         "活跃榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 502908,
-      "stars_last": 508927,
-      "stars_growth": 6019,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 503965,
+      "stars_last": 509911,
+      "stars_growth": 5946,
       "trend": "flat"
     },
     {
@@ -59,27 +90,27 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 45099,
-      "stars_last": 50784,
-      "stars_growth": 5685,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 46163,
+      "stars_last": 51659,
+      "stars_growth": 5496,
       "trend": "flat"
     },
     {
-      "full_name": "azakhary/humanoit",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "lang": "JavaScript",
+      "full_name": "wrong-nebula/sculta",
+      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "lang": "Rust",
       "days_on_board": 7,
       "boards": [
-        "火箭榜"
+        "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 1593,
-      "stars_last": 7221,
-      "stars_growth": 5628,
-      "trend": "up"
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 32290,
+      "stars_last": 37526,
+      "stars_growth": 5236,
+      "trend": "flat"
     },
     {
       "full_name": "mattpocock/skills",
@@ -89,27 +120,12 @@
       "boards": [
         "活跃榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 350822,
-      "stars_last": 356200,
-      "stars_growth": 5378,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 352023,
+      "stars_last": 356922,
+      "stars_growth": 4899,
       "trend": "flat"
-    },
-    {
-      "full_name": "lymvista/DeskDive",
-      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "lang": "Rust",
-      "days_on_board": 7,
-      "boards": [
-        "火箭榜"
-      ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 2247,
-      "stars_last": 5845,
-      "stars_growth": 3598,
-      "trend": "down"
     },
     {
       "full_name": "affaan-m/ECC",
@@ -119,11 +135,11 @@
       "boards": [
         "活跃榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 324371,
-      "stars_last": 327479,
-      "stars_growth": 3108,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 324713,
+      "stars_last": 328119,
+      "stars_growth": 3406,
       "trend": "flat"
     },
     {
@@ -134,11 +150,11 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 65405,
-      "stars_last": 68395,
-      "stars_growth": 2990,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 65934,
+      "stars_last": 68808,
+      "stars_growth": 2874,
       "trend": "flat"
     },
     {
@@ -149,11 +165,11 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 296697,
-      "stars_last": 299282,
-      "stars_growth": 2585,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 297226,
+      "stars_last": 299830,
+      "stars_growth": 2604,
       "trend": "flat"
     },
     {
@@ -164,41 +180,26 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 31304,
-      "stars_last": 33270,
-      "stars_growth": 1966,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 31618,
+      "stars_last": 33581,
+      "stars_growth": 1963,
       "trend": "flat"
     },
     {
       "full_name": "Ebony-Vinyl/dsh-our-free-model",
-      "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "desc": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
       "lang": "JavaScript",
       "days_on_board": 7,
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 99336,
-      "stars_last": 101259,
-      "stars_growth": 1923,
-      "trend": "flat"
-    },
-    {
-      "full_name": "yetone/magpie",
-      "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "lang": "Go",
-      "days_on_board": 7,
-      "boards": [
-        "势能榜"
-      ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 49884,
-      "stars_last": 51627,
-      "stars_growth": 1743,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 99686,
+      "stars_last": 101581,
+      "stars_growth": 1895,
       "trend": "flat"
     },
     {
@@ -209,11 +210,26 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 53636,
-      "stars_last": 55278,
-      "stars_growth": 1642,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 53916,
+      "stars_last": 55655,
+      "stars_growth": 1739,
+      "trend": "flat"
+    },
+    {
+      "full_name": "yetone/magpie",
+      "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "lang": "Go",
+      "days_on_board": 7,
+      "boards": [
+        "势能榜"
+      ],
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 50227,
+      "stars_last": 51964,
+      "stars_growth": 1737,
       "trend": "flat"
     },
     {
@@ -224,26 +240,26 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 37277,
-      "stars_last": 38846,
-      "stars_growth": 1569,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 37486,
+      "stars_last": 39131,
+      "stars_growth": 1645,
       "trend": "flat"
     },
     {
-      "full_name": "SirilLM/siri-llm",
-      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "lang": "JavaScript",
+      "full_name": "TiElixir/blender-anything",
+      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "lang": "Python",
       "days_on_board": 7,
       "boards": [
         "火箭榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 1500,
-      "stars_last": 2700,
-      "stars_growth": 1200,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 883,
+      "stars_last": 2178,
+      "stars_growth": 1295,
       "trend": "down"
     },
     {
@@ -254,11 +270,11 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 65256,
-      "stars_last": 66315,
-      "stars_growth": 1059,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 65370,
+      "stars_last": 66489,
+      "stars_growth": 1119,
       "trend": "flat"
     },
     {
@@ -269,12 +285,27 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 84940,
-      "stars_last": 85725,
-      "stars_growth": 785,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 85074,
+      "stars_last": 85839,
+      "stars_growth": 765,
       "trend": "flat"
+    },
+    {
+      "full_name": "SirilLM/siri-llm",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "lang": "JavaScript",
+      "days_on_board": 7,
+      "boards": [
+        "火箭榜"
+      ],
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 2027,
+      "stars_last": 2756,
+      "stars_growth": 729,
+      "trend": "down"
     },
     {
       "full_name": "JustVugg/colibri",
@@ -284,11 +315,11 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 56991,
-      "stars_last": 57517,
-      "stars_growth": 526,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 57120,
+      "stars_last": 57605,
+      "stars_growth": 485,
       "trend": "flat"
     },
     {
@@ -299,11 +330,11 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 79532,
-      "stars_last": 79970,
-      "stars_growth": 438,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 79613,
+      "stars_last": 80042,
+      "stars_growth": 429,
       "trend": "flat"
     },
     {
@@ -314,11 +345,11 @@
       "boards": [
         "活跃榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 396374,
-      "stars_last": 396684,
-      "stars_growth": 310,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 396416,
+      "stars_last": 396748,
+      "stars_growth": 332,
       "trend": "flat"
     },
     {
@@ -329,11 +360,11 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 37880,
-      "stars_last": 38146,
-      "stars_growth": 266,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 37942,
+      "stars_last": 38190,
+      "stars_growth": 248,
       "trend": "flat"
     },
     {
@@ -344,11 +375,11 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 33156,
-      "stars_last": 33360,
-      "stars_growth": 204,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 33244,
+      "stars_last": 33456,
+      "stars_growth": 212,
       "trend": "flat"
     },
     {
@@ -359,11 +390,11 @@
       "boards": [
         "活跃榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 460341,
-      "stars_last": 460507,
-      "stars_growth": 166,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 460383,
+      "stars_last": 460533,
+      "stars_growth": 150,
       "trend": "flat"
     },
     {
@@ -374,11 +405,11 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 36412,
-      "stars_last": 36496,
-      "stars_growth": 84,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 36421,
+      "stars_last": 36508,
+      "stars_growth": 87,
       "trend": "flat"
     },
     {
@@ -389,87 +420,51 @@
       "boards": [
         "势能榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-24",
-      "stars_first": 63959,
-      "stars_last": 64014,
-      "stars_growth": 55,
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-25",
+      "stars_first": 63968,
+      "stars_last": 64030,
+      "stars_growth": 62,
       "trend": "flat"
     },
     {
-      "full_name": "anthropics/rattle",
-      "desc": "",
-      "lang": "Rust",
+      "full_name": "the-shop/mitnc",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "lang": "Other",
       "days_on_board": 6,
       "boards": [
         "火箭榜"
       ],
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-24",
-      "stars_first": 8008,
-      "stars_last": 32398,
-      "stars_growth": 24390,
-      "trend": "down"
-    },
-    {
-      "full_name": "jonathanmuller/NoModem",
-      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "lang": "C",
-      "days_on_board": 6,
-      "boards": [
-        "火箭榜"
-      ],
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-24",
-      "stars_first": 2296,
-      "stars_last": 11029,
-      "stars_growth": 8733,
-      "trend": "down"
-    },
-    {
-      "full_name": "wrong-nebula/sculta",
-      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "lang": "Rust",
-      "days_on_board": 6,
-      "boards": [
-        "势能榜"
-      ],
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-24",
-      "stars_first": 32290,
-      "stars_last": 36838,
-      "stars_growth": 4548,
+      "first_date": "2026-12-20",
+      "last_date": "2026-12-25",
+      "stars_first": 1560,
+      "stars_last": 24085,
+      "stars_growth": 22525,
       "trend": "flat"
     },
     {
-      "full_name": "saadkamal/opensky",
-      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "full_name": "azakhary/humanoit",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "lang": "JavaScript",
       "days_on_board": 6,
       "boards": [
         "火箭榜"
       ],
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-23",
-      "stars_first": 4777,
-      "stars_last": 7432,
-      "stars_growth": 2655,
-      "trend": "down"
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-24",
+      "stars_first": 2166,
+      "stars_last": 7221,
+      "stars_growth": 5055,
+      "trend": "up"
     }
   ],
   "news_mainlines": [
     {
       "topicLabel": "宏观经济/政策",
-      "title": "美联储观察：美联储明年1月加息25个基点的概率为85%",
+      "title": "美联储观察：明年1月加息25个基点的概率为85%",
       "days": 5,
       "kind": "topic_line",
       "points": [
-        {
-          "date": "2026-12-18",
-          "title": "美联储明年1月加息25个基点的概率为87.3%",
-          "heat": 1.0,
-          "sources": 1
-        },
         {
           "date": "2026-12-21",
           "title": "美联储明年1月加息25个基点的概率为83.8%",
@@ -493,38 +488,12 @@
           "title": "美联储观察：美联储明年1月加息25个基点的概率为85%",
           "heat": 2.0,
           "sources": 2
-        }
-      ]
-    },
-    {
-      "topicLabel": "综合",
-      "title": "A股限售股解禁一览：61.75亿元市值限售股今日解禁",
-      "days": 4,
-      "kind": "event_line",
-      "points": [
-        {
-          "date": "2026-12-18",
-          "title": "A股限售股解禁一览：37.56亿元市值限售股今日解禁",
-          "heat": 1.0,
-          "sources": 1
         },
         {
-          "date": "2026-12-21",
-          "title": "A股限售股解禁一览：189.42亿元市值限售股今日解禁",
-          "heat": 1.0,
-          "sources": 1
-        },
-        {
-          "date": "2026-12-23",
-          "title": "A股限售股解禁一览：40.48亿元市值限售股今日解禁",
-          "heat": 1.0,
-          "sources": 1
-        },
-        {
-          "date": "2026-12-24",
-          "title": "A股限售股解禁一览：61.75亿元市值限售股今日解禁",
-          "heat": 1.0,
-          "sources": 1
+          "date": "2026-12-25",
+          "title": "美联储观察：明年1月加息25个基点的概率为85%",
+          "heat": 2.0,
+          "sources": 2
         }
       ]
     },
@@ -555,17 +524,37 @@
       ]
     },
     {
-      "topicLabel": "宏观经济/政策",
-      "title": "韩国央行工会宣布与政府“全面开战” 上千员工集会抗议搬迁",
+      "topicLabel": "综合",
+      "title": "A股限售股解禁一览：61.75亿元市值限售股今日解禁",
       "days": 3,
-      "kind": "topic_line",
+      "kind": "event_line",
       "points": [
         {
-          "date": "2026-12-18",
-          "title": "墨西哥央行如期按兵不动，维持基准利率在6.25%",
+          "date": "2026-12-21",
+          "title": "A股限售股解禁一览：189.42亿元市值限售股今日解禁",
           "heat": 1.0,
           "sources": 1
         },
+        {
+          "date": "2026-12-23",
+          "title": "A股限售股解禁一览：40.48亿元市值限售股今日解禁",
+          "heat": 1.0,
+          "sources": 1
+        },
+        {
+          "date": "2026-12-24",
+          "title": "A股限售股解禁一览：61.75亿元市值限售股今日解禁",
+          "heat": 1.0,
+          "sources": 1
+        }
+      ]
+    },
+    {
+      "topicLabel": "宏观经济/政策",
+      "title": "韩国央行工会宣布与政府“全面开战” 上千员工集会抗议搬迁",
+      "days": 2,
+      "kind": "topic_line",
+      "points": [
         {
           "date": "2026-12-19",
           "title": "哥伦比亚央行将贷款利率从12.25%上调至12.50%",
@@ -575,26 +564,6 @@
         {
           "date": "2026-12-24",
           "title": "韩国央行工会宣布与政府“全面开战” 上千员工集会抗议搬迁",
-          "heat": 1.0,
-          "sources": 1
-        }
-      ]
-    },
-    {
-      "topicLabel": "综合",
-      "title": "黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算",
-      "days": 2,
-      "kind": "topic_line",
-      "points": [
-        {
-          "date": "2026-12-18",
-          "title": "美股收盘：三大指数均大幅收涨 英伟达大涨近12%",
-          "heat": 1.0,
-          "sources": 1
-        },
-        {
-          "date": "2026-12-22",
-          "title": "黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算",
           "heat": 1.0,
           "sources": 1
         }
@@ -642,6 +611,26 @@
     },
     {
       "topicLabel": "综合",
+      "title": "我国二手商品交易市场加速扩容 二手经济迎来黄金发展期",
+      "days": 2,
+      "kind": "topic_line",
+      "points": [
+        {
+          "date": "2026-12-21",
+          "title": "商务部召开党组扩大会议",
+          "heat": 1.0,
+          "sources": 1
+        },
+        {
+          "date": "2026-12-25",
+          "title": "我国二手商品交易市场加速扩容 二手经济迎来黄金发展期",
+          "heat": 1.0,
+          "sources": 1
+        }
+      ]
+    },
+    {
+      "topicLabel": "综合",
       "title": "具身智能公司 要和通用大模型巨头“抢窗口”",
       "days": 2,
       "kind": "topic_line",
@@ -661,20 +650,20 @@
       ]
     },
     {
-      "topicLabel": "综合",
-      "title": "商务部召开党组扩大会议",
+      "topicLabel": "军事地缘",
+      "title": "特朗普：将在几周内决定是否对古巴动武",
       "days": 2,
       "kind": "topic_line",
       "points": [
         {
-          "date": "2026-12-18",
-          "title": "商务部公布名单！江西一地入选",
+          "date": "2026-12-20",
+          "title": "美就驻韩美军费用向韩“开价”美韩还能否“兄弟同心”？",
           "heat": 1.0,
           "sources": 1
         },
         {
-          "date": "2026-12-21",
-          "title": "商务部召开党组扩大会议",
+          "date": "2026-12-25",
+          "title": "特朗普：将在几周内决定是否对古巴动武",
           "heat": 1.0,
           "sources": 1
         }
@@ -702,19 +691,19 @@
     },
     {
       "topicLabel": "综合",
-      "title": "赖茅酒（臻信）新品正式登陆i茅台",
+      "title": "“房企重整第一股”遭遇面值退市 结束15年上市历程",
       "days": 2,
       "kind": "topic_line",
       "points": [
         {
-          "date": "2026-12-18",
-          "title": "贵州茅台拟今日发放320亿元现金红利",
+          "date": "2026-12-19",
+          "title": "连续18日收盘低于1元 “房企重整第一股”面值退市风险逼近",
           "heat": 1.0,
           "sources": 1
         },
         {
-          "date": "2026-12-20",
-          "title": "赖茅酒（臻信）新品正式登陆i茅台",
+          "date": "2026-12-24",
+          "title": "“房企重整第一股”遭遇面值退市 结束15年上市历程",
           "heat": 1.0,
           "sources": 1
         }
@@ -722,19 +711,19 @@
     },
     {
       "topicLabel": "综合",
-      "title": "消费税改革，地方收入格局如何变？",
+      "title": "中核三门核电3号机组开始首次装料",
       "days": 2,
       "kind": "topic_line",
       "points": [
         {
-          "date": "2026-12-18",
-          "title": "从放宽到放开 平潭对台融合开放升级",
+          "date": "2026-12-19",
+          "title": "中核三门核电3号机组开始首次装料",
           "heat": 1.0,
           "sources": 1
         },
         {
-          "date": "2026-12-23",
-          "title": "消费税改革，地方收入格局如何变？",
+          "date": "2026-12-20",
+          "title": "中核三门核电3号机组开始首次装料",
           "heat": 1.0,
           "sources": 1
         }
@@ -742,9 +731,9 @@
     }
   ],
   "stat": {
-    "repos_tracked": 84,
+    "repos_tracked": 81,
     "repos_multi_day": 66,
-    "mainlines": 16
+    "mainlines": 14
   },
   "provenance": {
     "method": "aggregate_over_archives",
