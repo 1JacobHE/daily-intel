@@ -1,17 +1,17 @@
 {
-  "the-shop/mitnc": {
-    "name": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-    "tag": "其他",
-    "auto": true
-  },
   "anthropics/rattle": {
     "name": "（官方未提供简介）",
     "tag": "其他",
     "auto": true
   },
-  "walidboulanouar/freefall": {
-    "name": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "tag": "AI Agent",
+  "the-shop/mitnc": {
+    "name": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "tag": "其他",
+    "auto": true
+  },
+  "cvhris144/uncensored-ai-photo-video-generators": {
+    "name": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+    "tag": "开发工具",
     "auto": true
   },
   "jonathanmuller/NoModem": {
@@ -19,18 +19,18 @@
     "tag": "其他",
     "auto": true
   },
+  "adaptyteam/paywall-expert": {
+    "name": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "tag": "AI Agent",
+    "auto": true
+  },
   "21ar/open-ui": {
     "name": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
     "tag": "开发工具",
     "auto": true
   },
-  "azakhary/humanoit": {
-    "name": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "tag": "开发工具",
-    "auto": true
-  },
-  "lymvista/DeskDive": {
-    "name": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+  "yetone/alma": {
+    "name": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
     "tag": "AI Agent",
     "auto": true
   },
@@ -39,9 +39,29 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "PycKamil/skyfall": {
+    "name": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "tag": "AI Agent",
+    "auto": true
+  },
   "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
     "name": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
     "tag": "开发工具",
+    "auto": true
+  },
+  "khang99kl/ai-pentest": {
+    "name": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+    "tag": "开发工具",
+    "auto": true
+  },
+  "vunokfertoas/codex-jailbreak": {
+    "name": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "Taichu-AI/ZDTaichu5.1-4B": {
+    "name": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+    "tag": "模型/推理",
     "auto": true
   },
   "khanhduytran0/3uFPSync": {
@@ -49,13 +69,8 @@
     "tag": "其他",
     "auto": true
   },
-  "PycKamil/skyfall": {
-    "name": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "whstudio123/ChipCell": {
-    "name": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+  "SirilLM/siri-llm": {
+    "name": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
     "tag": "其他",
     "auto": true
   },
@@ -64,14 +79,14 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "SirilLM/siri-llm": {
-    "name": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-    "tag": "其他",
-    "auto": true
-  },
   "emberian/swarmholler": {
     "name": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
     "tag": "资源合集",
+    "auto": true
+  },
+  "whstudio123/ChipCell": {
+    "name": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+    "tag": "其他",
     "auto": true
   },
   "RitOnchain/opentick": {
@@ -79,23 +94,8 @@
     "tag": "金融科技",
     "auto": true
   },
-  "julianpatrick73/Anime-AI-Image-Video-Generator": {
-    "name": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-    "tag": "开发工具",
-    "auto": true
-  },
   "TiElixir/blender-anything": {
     "name": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "qybaihe/skyphone": {
-    "name": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-    "tag": "AI Agent",
-    "auto": true
-  },
-  "51bodila/101-percent-of-astra-6.3": {
-    "name": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
     "tag": "AI Agent",
     "auto": true
   },
@@ -157,6 +157,11 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "walidboulanouar/freefall": {
+    "name": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "tag": "AI Agent",
+    "auto": true
+  },
   "KnifeLemon/Filee": {
     "name": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
     "tag": "开发工具",
@@ -182,19 +187,14 @@
     "tag": "其他",
     "auto": true
   },
-  "hypit-ai/hypit": {
-    "name": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "heydamir/unslop": {
     "name": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
     "tag": "AI Agent",
     "auto": true
   },
-  "codecrafters-io/build-your-own-x": {
-    "name": "Master programming by recreating your favorite technologies from scratch.",
-    "tag": "资源合集",
+  "hypit-ai/hypit": {
+    "name": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
+    "tag": "AI Agent",
     "auto": true
   },
   "morluto/rea": {
@@ -210,13 +210,14 @@
     "name": "跨平台通用 AI 助手，主打「真能干活」",
     "tag": "AI Agent"
   },
-  "nilbuild/developer-roadmap": {
-    "name": "开发者成长路线图，各技术方向该学什么一目了然",
-    "tag": "学习资源"
-  },
   "mattpocock/skills": {
     "name": "一线工程师的真实 Agent 技能库",
     "tag": "Agent Skill"
+  },
+  "obra/superpowers": {
+    "name": "An agentic skills framework & software development methodology that works.",
+    "tag": "AI Agent",
+    "auto": true
   },
   "vinta/awesome-python": {
     "name": "Python 工具大全：想做 X，该用哪个库",
@@ -237,5 +238,10 @@
   "react/react": {
     "name": "React 前端框架源码",
     "tag": "前端框架"
+  },
+  "anomalyco/opencode": {
+    "name": "The open source coding agent.",
+    "tag": "AI Agent",
+    "auto": true
   }
 }
