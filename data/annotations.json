@@ -9,13 +9,33 @@
     "tag": "其他",
     "auto": true
   },
+  "yetone/alma": {
+    "name": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "tag": "AI Agent",
+    "auto": true
+  },
+  "fursonek/smooth": {
+    "name": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "tag": "创意/AI生成",
+    "auto": true
+  },
+  "jonathanmuller/NoModem": {
+    "name": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "tag": "其他",
+    "auto": true
+  },
   "cvhris144/uncensored-ai-photo-video-generators": {
     "name": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
     "tag": "开发工具",
     "auto": true
   },
-  "jonathanmuller/NoModem": {
-    "name": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+  "21ar/open-ui": {
+    "name": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "tag": "开发工具",
+    "auto": true
+  },
+  "Symbolia-Assurance/hybrid-cls-v2": {
+    "name": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
     "tag": "其他",
     "auto": true
   },
@@ -24,18 +44,8 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "21ar/open-ui": {
-    "name": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-    "tag": "开发工具",
-    "auto": true
-  },
-  "yetone/alma": {
-    "name": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "Bndrwe/bob": {
-    "name": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+    "name": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
     "tag": "AI Agent",
     "auto": true
   },
@@ -44,14 +54,9 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
-    "name": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-    "tag": "开发工具",
-    "auto": true
-  },
-  "khang99kl/ai-pentest": {
-    "name": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
-    "tag": "开发工具",
+  "Taichu-AI/ZDTaichu5.1-4B": {
+    "name": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+    "tag": "模型/推理",
     "auto": true
   },
   "vunokfertoas/codex-jailbreak": {
@@ -59,29 +64,19 @@
     "tag": "AI Agent",
     "auto": true
   },
-  "Taichu-AI/ZDTaichu5.1-4B": {
-    "name": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-    "tag": "模型/推理",
-    "auto": true
-  },
   "khanhduytran0/3uFPSync": {
     "name": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
     "tag": "其他",
     "auto": true
   },
-  "SirilLM/siri-llm": {
-    "name": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-    "tag": "其他",
+  "khang99kl/ai-pentest": {
+    "name": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+    "tag": "开发工具",
     "auto": true
   },
   "Sudhendra/pretrain-index": {
     "name": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
     "tag": "AI Agent",
-    "auto": true
-  },
-  "emberian/swarmholler": {
-    "name": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-    "tag": "资源合集",
     "auto": true
   },
   "whstudio123/ChipCell": {
@@ -94,9 +89,14 @@
     "tag": "金融科技",
     "auto": true
   },
-  "TiElixir/blender-anything": {
-    "name": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-    "tag": "AI Agent",
+  "imetn/homelab-os": {
+    "name": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+    "tag": "其他",
+    "auto": true
+  },
+  "julianpatrick73/Anime-AI-Image-Video-Generator": {
+    "name": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+    "tag": "开发工具",
     "auto": true
   },
   "deepseek-ai/deepseek-harness": {
@@ -148,14 +148,14 @@
     "tag": "其他",
     "auto": true
   },
-  "yetone/magpie": {
-    "name": "一个菜单栏工具，统一管理各家 AI 模型：让 Codex 跑 DeepSeek、Claude Code 跑 Kimi",
-    "tag": "开发工具"
-  },
   "BaaRai/ARTEX": {
     "name": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "tag": "AI Agent",
     "auto": true
+  },
+  "yetone/magpie": {
+    "name": "一个菜单栏工具，统一管理各家 AI 模型：让 Codex 跑 DeepSeek、Claude Code 跑 Kimi",
+    "tag": "开发工具"
   },
   "walidboulanouar/freefall": {
     "name": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
@@ -167,24 +167,24 @@
     "tag": "开发工具",
     "auto": true
   },
-  "anywhere-labs/dsh-desktop": {
-    "name": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
-    "tag": "AI Agent",
-    "auto": true
-  },
   "wrong-nebula/sculta": {
     "name": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "tag": "AI Agent",
     "auto": true
   },
-  "NandhaKishorM/laya": {
-    "name": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
-    "tag": "模型/推理",
+  "anywhere-labs/dsh-desktop": {
+    "name": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
+    "tag": "AI Agent",
     "auto": true
   },
   "Ray-lea/Argus": {
     "name": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
     "tag": "其他",
+    "auto": true
+  },
+  "NandhaKishorM/laya": {
+    "name": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
+    "tag": "模型/推理",
     "auto": true
   },
   "heydamir/unslop": {
@@ -202,6 +202,11 @@
     "tag": "AI Agent",
     "auto": true
   },
+  "public-apis/public-apis": {
+    "name": "免费 API 大合集，做项目找数据源先看这个",
+    "tag": "资源合集",
+    "note": "48 万星，程序员必备清单"
+  },
   "freeCodeCamp/freeCodeCamp": {
     "name": "免费学编程的课程与代码库",
     "tag": "学习资源"
@@ -210,9 +215,13 @@
     "name": "跨平台通用 AI 助手，主打「真能干活」",
     "tag": "AI Agent"
   },
-  "mattpocock/skills": {
-    "name": "一线工程师的真实 Agent 技能库",
-    "tag": "Agent Skill"
+  "nilbuild/developer-roadmap": {
+    "name": "开发者成长路线图，各技术方向该学什么一目了然",
+    "tag": "学习资源"
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+    "name": "可自托管的开源网络服务清单",
+    "tag": "资源合集"
   },
   "obra/superpowers": {
     "name": "An agentic skills framework & software development methodology that works.",
@@ -222,10 +231,6 @@
   "vinta/awesome-python": {
     "name": "Python 工具大全：想做 X，该用哪个库",
     "tag": "资源合集"
-  },
-  "affaan-m/ECC": {
-    "name": "Agent 运行框架的性能优化系统：技能、直觉、记忆、安全",
-    "tag": "AI Agent"
   },
   "NousResearch/hermes-agent": {
     "name": "随你一起成长的 Agent",
