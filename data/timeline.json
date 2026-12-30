@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 08:01",
+  "generated_at": "2026-12-30 08:00",
   "days_covered": [
     "2026-09-30",
     "2026-10-01",
@@ -65,21 +65,22 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
-  "events_tracked": 3035,
-  "multi_day_events": 159,
+  "events_tracked": 3078,
+  "multi_day_events": 162,
   "timelines": [
     {
       "ekey": "美联储#全球债市",
       "kind": "topic_line",
-      "title": "美联储明年1月加息25个基点的概率为82.7%",
+      "title": "美联储观察：明年1月加息25个基点的概率为85%",
       "topic": "美联储利率",
       "topicLabel": null,
       "dim": "宏观经济/政策",
-      "days": 34,
+      "days": 35,
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "heat_latest": 1.0,
       "heat_peak": 2.0,
       "trend": "up",
@@ -425,19 +426,29 @@
           "impact": null,
           "sectors": [],
           "eid": "eb17075540"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "美联储观察：明年1月加息25个基点的概率为85%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "eb17075540"
         }
       ]
     },
     {
       "ekey": "英伟达#AI芯片",
       "kind": "topic_line",
-      "title": "英伟达CEO黄仁勋于12月22日赠出93.3万股股票",
+      "title": "国产芯片厂商新品卖点：对标英伟达、支撑万亿参数模型训练",
       "topic": "AI芯片",
       "topicLabel": null,
       "dim": null,
-      "days": 30,
+      "days": 31,
       "first_seen": "2026-10-03",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "heat_latest": 1.0,
       "heat_peak": 2.0,
       "trend": "flat",
@@ -736,6 +747,16 @@
           "date": "2026-12-29",
           "heat": 1.0,
           "title": "没有英伟达？美银预测芯片股明年Q1触底反弹 点名“五大首选股”！",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "22fa1242af"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "国产芯片厂商新品卖点：对标英伟达、支撑万亿参数模型训练",
           "source_count": 1,
           "sources": [],
           "impact": null,
@@ -1389,13 +1410,13 @@
     {
       "ekey": "证监会",
       "kind": "topic_line",
-      "title": "A股市场蓄势筑底 机构：跨年行情仍值得期待",
+      "title": "300430被证监会立案",
       "topic": null,
       "topicLabel": null,
       "dim": null,
-      "days": 16,
+      "days": 17,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
       "heat_latest": 1.0,
       "heat_peak": 2.0,
       "trend": "flat",
@@ -1554,6 +1575,16 @@
           "date": "2026-12-28",
           "heat": 1.0,
           "title": "A股市场蓄势筑底 机构：跨年行情仍值得期待",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "56ccebe1b0"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "300430被证监会立案",
           "source_count": 1,
           "sources": [],
           "impact": null,
@@ -2063,6 +2094,161 @@
       ]
     },
     {
+      "ekey": "特朗普",
+      "kind": "topic_line",
+      "title": "每月付10万美元就能抢先看特朗普发帖 法官：很可能违反宪法",
+      "topic": null,
+      "topicLabel": "",
+      "dim": "军事地缘",
+      "days": 13,
+      "first_seen": "2026-09-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "up",
+      "series": [
+        {
+          "date": "2026-09-30",
+          "heat": 0.6,
+          "title": "美伊僵局未破，霍尔木兹海峡封锁超 200 天，布伦特油价站上 100 美元",
+          "source_count": 1,
+          "sources": [
+            "未知"
+          ],
+          "impact": "mixed",
+          "sectors": [
+            "石油石化",
+            "油气开采",
+            "油运",
+            "煤化工",
+            "新能源（替代逻辑）",
+            "航空（受损）"
+          ],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-10-02",
+          "heat": 1.0,
+          "title": "特朗普：参议院必须通过“不再调时法案”",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-10-03",
+          "heat": 1.0,
+          "title": "据韩国媒体报道 韩国产业通商资源部官员表示 美国总统特朗普提到的84亿美元石油项目并非韩美协议的一部分",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-10-07",
+          "heat": 1.0,
+          "title": "美国总统特朗普表示 战争结束后，油价将会下跌",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-10-10",
+          "heat": 1.0,
+          "title": "周六你需要知道的隔夜全球要闻",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-11-14",
+          "heat": 1.0,
+          "title": "特朗普将针对石油和化肥运输的航运豁免延长90天",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-11-22",
+          "heat": 1.0,
+          "title": "特朗普拟联手民主党，将信用卡利率上限设为10%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-11-27",
+          "heat": 1.0,
+          "title": "美国GDP大幅上调 特朗普猛批“误导选民”：为什么中期选举前不早说？",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-12-03",
+          "heat": 1.0,
+          "title": "特朗普敦促国会批准1.5万亿美元军费预算申请",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-12-20",
+          "heat": 1.0,
+          "title": "美就驻韩美军费用向韩“开价”美韩还能否“兄弟同心”？",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-12-25",
+          "heat": 1.0,
+          "title": "特朗普：将在几周内决定是否对古巴动武",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-12-29",
+          "heat": 1.0,
+          "title": "贝森特：马斯克与SpaceX将向新增400万个特朗普账户存入SpaceX股票",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "每月付10万美元就能抢先看特朗普发帖 法官：很可能违反宪法",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7f57090708"
+        }
+      ]
+    },
+    {
       "ekey": "OpenAI#大模型",
       "kind": "topic_line",
       "title": "投资者认为OpenAI必须大幅提高营收才能支撑超万亿美元潜在估值",
@@ -2205,151 +2391,6 @@
           "impact": null,
           "sectors": [],
           "eid": "6a8184585c"
-        }
-      ]
-    },
-    {
-      "ekey": "特朗普",
-      "kind": "topic_line",
-      "title": "专家称特朗普政府公布的无人机照片难证古巴构成“实质威胁”",
-      "topic": null,
-      "topicLabel": "",
-      "dim": "军事地缘",
-      "days": 12,
-      "first_seen": "2026-09-30",
-      "last_seen": "2026-12-29",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "up",
-      "series": [
-        {
-          "date": "2026-09-30",
-          "heat": 0.6,
-          "title": "美伊僵局未破，霍尔木兹海峡封锁超 200 天，布伦特油价站上 100 美元",
-          "source_count": 1,
-          "sources": [
-            "未知"
-          ],
-          "impact": "mixed",
-          "sectors": [
-            "石油石化",
-            "油气开采",
-            "油运",
-            "煤化工",
-            "新能源（替代逻辑）",
-            "航空（受损）"
-          ],
-          "eid": "7f57090708"
-        },
-        {
-          "date": "2026-10-02",
-          "heat": 1.0,
-          "title": "特朗普：参议院必须通过“不再调时法案”",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "7f57090708"
-        },
-        {
-          "date": "2026-10-03",
-          "heat": 1.0,
-          "title": "据韩国媒体报道 韩国产业通商资源部官员表示 美国总统特朗普提到的84亿美元石油项目并非韩美协议的一部分",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "7f57090708"
-        },
-        {
-          "date": "2026-10-07",
-          "heat": 1.0,
-          "title": "美国总统特朗普表示 战争结束后，油价将会下跌",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "7f57090708"
-        },
-        {
-          "date": "2026-10-10",
-          "heat": 1.0,
-          "title": "周六你需要知道的隔夜全球要闻",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "7f57090708"
-        },
-        {
-          "date": "2026-11-14",
-          "heat": 1.0,
-          "title": "特朗普将针对石油和化肥运输的航运豁免延长90天",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "7f57090708"
-        },
-        {
-          "date": "2026-11-22",
-          "heat": 1.0,
-          "title": "特朗普拟联手民主党，将信用卡利率上限设为10%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "7f57090708"
-        },
-        {
-          "date": "2026-11-27",
-          "heat": 1.0,
-          "title": "美国GDP大幅上调 特朗普猛批“误导选民”：为什么中期选举前不早说？",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "7f57090708"
-        },
-        {
-          "date": "2026-12-03",
-          "heat": 1.0,
-          "title": "特朗普敦促国会批准1.5万亿美元军费预算申请",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "7f57090708"
-        },
-        {
-          "date": "2026-12-20",
-          "heat": 1.0,
-          "title": "美就驻韩美军费用向韩“开价”美韩还能否“兄弟同心”？",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "7f57090708"
-        },
-        {
-          "date": "2026-12-25",
-          "heat": 1.0,
-          "title": "特朗普：将在几周内决定是否对古巴动武",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "7f57090708"
-        },
-        {
-          "date": "2026-12-29",
-          "heat": 1.0,
-          "title": "贝森特：马斯克与SpaceX将向新增400万个特朗普账户存入SpaceX股票",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "7f57090708"
         }
       ]
     },
@@ -2603,6 +2644,116 @@
       ]
     },
     {
+      "ekey": "谷歌",
+      "kind": "topic_line",
+      "title": "美国联邦调查局据报调查谷歌Gemini模型代码失窃事件",
+      "topic": null,
+      "topicLabel": "",
+      "dim": "AI 与科技",
+      "days": 9,
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "up",
+      "series": [
+        {
+          "date": "2026-10-01",
+          "heat": 0.6,
+          "title": "Alphabet盘前股价上涨2.6%",
+          "source_count": 1,
+          "sources": [
+            "未知"
+          ],
+          "impact": "bull",
+          "sectors": [
+            "AI应用/软件"
+          ],
+          "eid": "6b3d3b354a"
+        },
+        {
+          "date": "2026-10-03",
+          "heat": 1.0,
+          "title": "谷歌宣布Spanner Queues正式全面开放",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6b3d3b354a"
+        },
+        {
+          "date": "2026-11-06",
+          "heat": 1.0,
+          "title": "谷歌将投资170亿美元 在怀俄明州建设其首个数据中心",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6b3d3b354a"
+        },
+        {
+          "date": "2026-11-07",
+          "heat": 1.0,
+          "title": "谷歌公司收购Crusoe位于美国怀俄明州的数据中心选址",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6b3d3b354a"
+        },
+        {
+          "date": "2026-11-17",
+          "heat": 1.0,
+          "title": "谷歌云公布了第七代Ironwood TPU的10项测试结果",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6b3d3b354a"
+        },
+        {
+          "date": "2026-12-03",
+          "heat": 1.0,
+          "title": "谷歌宣布投资170亿美元在佐治亚州哥伦比亚县开发新的数据中心园区",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6b3d3b354a"
+        },
+        {
+          "date": "2026-12-06",
+          "heat": 1.0,
+          "title": "谷歌、火狐浏览器制造商Mozilla将弃用加密算法P-256",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6b3d3b354a"
+        },
+        {
+          "date": "2026-12-16",
+          "heat": 1.0,
+          "title": "谷歌发布Gemini Decision2",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6b3d3b354a"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "美国联邦调查局据报调查谷歌Gemini模型代码失窃事件",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6b3d3b354a"
+        }
+      ]
+    },
+    {
       "ekey": "苹果",
       "kind": "topic_line",
       "title": "苹果Vision Pro前景堪忧 销售规模和研发投入双双缩减",
@@ -2811,6 +2962,112 @@
           "impact": null,
           "sectors": [],
           "eid": "0658b81a91"
+        }
+      ]
+    },
+    {
+      "ekey": "国务院|国资委",
+      "kind": "topic_line",
+      "title": "国务院国资委将指导央企开展常态化稳市工作",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 9,
+      "first_seen": "2026-10-10",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-10-10",
+          "heat": 1.0,
+          "title": "国务院国资委党委书记、主任程福波到中国移动调研",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "05a8b5e5da"
+        },
+        {
+          "date": "2026-11-06",
+          "heat": 1.0,
+          "title": "国资委拟分片区推动地方改革 强调稳妥开展并购重组",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "05a8b5e5da"
+        },
+        {
+          "date": "2026-11-19",
+          "heat": 1.0,
+          "title": "各地各央企均已完成工作台账编制 新一轮国资国企改革进入全面实施阶段",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "05a8b5e5da"
+        },
+        {
+          "date": "2026-11-25",
+          "heat": 1.0,
+          "title": "以退为进、布局向优 央企“无关多元”资产处置提速",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "05a8b5e5da"
+        },
+        {
+          "date": "2026-11-28",
+          "heat": 1.0,
+          "title": "央企专业化整合取得积极进展 项目超1100个",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "05a8b5e5da"
+        },
+        {
+          "date": "2026-12-01",
+          "heat": 1.0,
+          "title": "国务院国资委程福波：中央企业资产总额首次迈上100万亿元台阶",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "05a8b5e5da"
+        },
+        {
+          "date": "2026-12-03",
+          "heat": 1.0,
+          "title": "专业化整合纵深推进 一家新央企成立",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "05a8b5e5da"
+        },
+        {
+          "date": "2026-12-09",
+          "heat": 1.0,
+          "title": "优化布局保障国企战略使命",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "05a8b5e5da"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "多方合力稳市！国资委部署央企稳市 部分上市国企已出手回购",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "05a8b5e5da"
         }
       ]
     },
@@ -3113,198 +3370,98 @@
       ]
     },
     {
-      "ekey": "谷歌",
+      "ekey": "美联储#美债",
       "kind": "topic_line",
-      "title": "谷歌发布Gemini Decision2",
-      "topic": null,
-      "topicLabel": "",
-      "dim": "AI 与科技",
-      "days": 8,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-12-16",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "up",
-      "series": [
-        {
-          "date": "2026-10-01",
-          "heat": 0.6,
-          "title": "Alphabet盘前股价上涨2.6%",
-          "source_count": 1,
-          "sources": [
-            "未知"
-          ],
-          "impact": "bull",
-          "sectors": [
-            "AI应用/软件"
-          ],
-          "eid": "6b3d3b354a"
-        },
-        {
-          "date": "2026-10-03",
-          "heat": 1.0,
-          "title": "谷歌宣布Spanner Queues正式全面开放",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "6b3d3b354a"
-        },
-        {
-          "date": "2026-11-06",
-          "heat": 1.0,
-          "title": "谷歌将投资170亿美元 在怀俄明州建设其首个数据中心",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "6b3d3b354a"
-        },
-        {
-          "date": "2026-11-07",
-          "heat": 1.0,
-          "title": "谷歌公司收购Crusoe位于美国怀俄明州的数据中心选址",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "6b3d3b354a"
-        },
-        {
-          "date": "2026-11-17",
-          "heat": 1.0,
-          "title": "谷歌云公布了第七代Ironwood TPU的10项测试结果",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "6b3d3b354a"
-        },
-        {
-          "date": "2026-12-03",
-          "heat": 1.0,
-          "title": "谷歌宣布投资170亿美元在佐治亚州哥伦比亚县开发新的数据中心园区",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "6b3d3b354a"
-        },
-        {
-          "date": "2026-12-06",
-          "heat": 1.0,
-          "title": "谷歌、火狐浏览器制造商Mozilla将弃用加密算法P-256",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "6b3d3b354a"
-        },
-        {
-          "date": "2026-12-16",
-          "heat": 1.0,
-          "title": "谷歌发布Gemini Decision2",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "6b3d3b354a"
-        }
-      ]
-    },
-    {
-      "ekey": "国务院|国资委",
-      "kind": "topic_line",
-      "title": "优化布局保障国企战略使命",
-      "topic": null,
+      "title": "美联储周二隔夜逆回购协议（RRP）使用规模为7.25亿美元",
+      "topic": "美联储利率",
       "topicLabel": null,
       "dim": null,
       "days": 8,
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-09",
+      "first_seen": "2026-10-03",
+      "last_seen": "2026-12-30",
       "heat_latest": 1.0,
       "heat_peak": 1.0,
       "trend": "flat",
       "series": [
         {
-          "date": "2026-10-10",
+          "date": "2026-10-03",
           "heat": 1.0,
-          "title": "国务院国资委党委书记、主任程福波到中国移动调研",
+          "title": "周五（10月2日） 美联储隔夜逆回购协议（RRP）使用规模为15.01亿美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "05a8b5e5da"
+          "eid": "f60beb844f"
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-10-06",
           "heat": 1.0,
-          "title": "国资委拟分片区推动地方改革 强调稳妥开展并购重组",
+          "title": "美联储周一隔夜逆回购协议（RRP）使用规模为10.04亿美元 上个交易日报15.01亿美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "05a8b5e5da"
+          "eid": "f60beb844f"
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-10-07",
           "heat": 1.0,
-          "title": "各地各央企均已完成工作台账编制 新一轮国资国企改革进入全面实施阶段",
+          "title": "美联储周二隔夜逆回购协议（RRP）使用规模为4.14亿美元 上个交易日报10.04亿美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "05a8b5e5da"
+          "eid": "f60beb844f"
         },
         {
-          "date": "2026-11-25",
+          "date": "2026-12-04",
           "heat": 1.0,
-          "title": "以退为进、布局向优 央企“无关多元”资产处置提速",
+          "title": "美联储隔夜逆回购协议（RRP）使用规模为9.4亿美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "05a8b5e5da"
+          "eid": "f60beb844f"
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-05",
           "heat": 1.0,
-          "title": "央企专业化整合取得积极进展 项目超1100个",
+          "title": "周五（12月4日） 美联储隔夜逆回购协议（RRP）使用规模为5.04亿美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "05a8b5e5da"
+          "eid": "f60beb844f"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-25",
           "heat": 1.0,
-          "title": "国务院国资委程福波：中央企业资产总额首次迈上100万亿元台阶",
+          "title": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "05a8b5e5da"
+          "eid": "f60beb844f"
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-29",
           "heat": 1.0,
-          "title": "专业化整合纵深推进 一家新央企成立",
+          "title": "美联储周一隔夜逆回购协议（RRP）使用规模为8.5亿美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "05a8b5e5da"
+          "eid": "f60beb844f"
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-30",
           "heat": 1.0,
-          "title": "优化布局保障国企战略使命",
+          "title": "美联储周二隔夜逆回购协议（RRP）使用规模为7.25亿美元",
           "source_count": 1,
           "sources": [],
           "impact": null,
           "sectors": [],
-          "eid": "05a8b5e5da"
+          "eid": "f60beb844f"
         }
       ]
     },
@@ -3754,92 +3911,6 @@
           "impact": null,
           "sectors": [],
           "eid": "ee177a759e"
-        }
-      ]
-    },
-    {
-      "ekey": "美联储#美债",
-      "kind": "topic_line",
-      "title": "美联储周一隔夜逆回购协议（RRP）使用规模为8.5亿美元",
-      "topic": "美联储利率",
-      "topicLabel": null,
-      "dim": null,
-      "days": 7,
-      "first_seen": "2026-10-03",
-      "last_seen": "2026-12-29",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-10-03",
-          "heat": 1.0,
-          "title": "周五（10月2日） 美联储隔夜逆回购协议（RRP）使用规模为15.01亿美元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f60beb844f"
-        },
-        {
-          "date": "2026-10-06",
-          "heat": 1.0,
-          "title": "美联储周一隔夜逆回购协议（RRP）使用规模为10.04亿美元 上个交易日报15.01亿美元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f60beb844f"
-        },
-        {
-          "date": "2026-10-07",
-          "heat": 1.0,
-          "title": "美联储周二隔夜逆回购协议（RRP）使用规模为4.14亿美元 上个交易日报10.04亿美元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f60beb844f"
-        },
-        {
-          "date": "2026-12-04",
-          "heat": 1.0,
-          "title": "美联储隔夜逆回购协议（RRP）使用规模为9.4亿美元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f60beb844f"
-        },
-        {
-          "date": "2026-12-05",
-          "heat": 1.0,
-          "title": "周五（12月4日） 美联储隔夜逆回购协议（RRP）使用规模为5.04亿美元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f60beb844f"
-        },
-        {
-          "date": "2026-12-25",
-          "heat": 1.0,
-          "title": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f60beb844f"
-        },
-        {
-          "date": "2026-12-29",
-          "heat": 1.0,
-          "title": "美联储周一隔夜逆回购协议（RRP）使用规模为8.5亿美元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "f60beb844f"
         }
       ]
     },
@@ -4702,6 +4773,66 @@
       ]
     },
     {
+      "ekey": "三星|三星电子",
+      "kind": "topic_line",
+      "title": "券商接连下调盈利预期 三星电子单季营业利润仍有望再创新高",
+      "topic": null,
+      "topicLabel": "",
+      "dim": "AI 与科技",
+      "days": 4,
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "up",
+      "series": [
+        {
+          "date": "2026-10-01",
+          "heat": 0.6,
+          "title": "高盛：三星3Q26营业利润与2027年HBM收入均有望突破100万亿韩元 重申“买入”评级",
+          "source_count": 1,
+          "sources": [
+            "未知"
+          ],
+          "impact": "bull",
+          "sectors": [
+            "半导体/AI芯片"
+          ],
+          "eid": "e31c2c27d5"
+        },
+        {
+          "date": "2026-12-02",
+          "heat": 1.0,
+          "title": "三星电子考虑裁减设备体验部门1万名员工",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e31c2c27d5"
+        },
+        {
+          "date": "2026-12-17",
+          "heat": 1.0,
+          "title": "三星电子韩股盘前涨4.1% SK海力士涨5.3%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e31c2c27d5"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "券商接连下调盈利预期 三星电子单季营业利润仍有望再创新高",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "e31c2c27d5"
+        }
+      ]
+    },
+    {
       "ekey": "博通|英伟达#AI芯片",
       "kind": "topic_line",
       "title": "费城半导体指数日内跌7%",
@@ -4754,6 +4885,118 @@
           "impact": null,
           "sectors": [],
           "eid": "301108295e"
+        }
+      ]
+    },
+    {
+      "ekey": "财政部#全球债市",
+      "kind": "topic_line",
+      "title": "美国财政部拍卖440亿美元七年期国债，得标利率4.985%",
+      "topic": "美债",
+      "topicLabel": null,
+      "dim": null,
+      "days": 4,
+      "first_seen": "2026-10-10",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-10-10",
+          "heat": 1.0,
+          "title": "美财长：美国国债已攀升至约41万亿美元规模",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8a4f81200c"
+        },
+        {
+          "date": "2026-10-11",
+          "heat": 1.0,
+          "title": "财政部拟第二次续发行2026年记账式附息（十七期）国债 招标面值总额1200亿元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8a4f81200c"
+        },
+        {
+          "date": "2026-12-29",
+          "heat": 1.0,
+          "title": "美国财政部拍卖六个月期国债得标利率4.510%，投标倍数3.02",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8a4f81200c"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "美国财政部拍卖440亿美元七年期国债，得标利率4.985%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8a4f81200c"
+        }
+      ]
+    },
+    {
+      "ekey": "宇树科技",
+      "kind": "topic_line",
+      "title": "灵巧手再进化 十五股获多家机构评级",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 4,
+      "first_seen": "2026-10-12",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-10-12",
+          "heat": 1.0,
+          "title": "宇树科技王兴兴：具身智能临界点最快一两年内到来",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "2a729fb489"
+        },
+        {
+          "date": "2026-10-19",
+          "heat": 1.0,
+          "title": "宇树科技重返2000亿上方 机器人ETF易方达涨4.21%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "2a729fb489"
+        },
+        {
+          "date": "2026-12-07",
+          "heat": 1.0,
+          "title": "时隔三个月 王兴兴大幅提前机器人应用时间表：最快明年",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "2a729fb489"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "灵巧手再进化 十五股获多家机构评级",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "2a729fb489"
         }
       ]
     },
@@ -4976,56 +5219,6 @@
           "impact": null,
           "sectors": [],
           "eid": "e922e5807b"
-        }
-      ]
-    },
-    {
-      "ekey": "三星|三星电子",
-      "kind": "topic_line",
-      "title": "三星电子韩股盘前涨4.1% SK海力士涨5.3%",
-      "topic": null,
-      "topicLabel": "",
-      "dim": "AI 与科技",
-      "days": 3,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-12-17",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "up",
-      "series": [
-        {
-          "date": "2026-10-01",
-          "heat": 0.6,
-          "title": "高盛：三星3Q26营业利润与2027年HBM收入均有望突破100万亿韩元 重申“买入”评级",
-          "source_count": 1,
-          "sources": [
-            "未知"
-          ],
-          "impact": "bull",
-          "sectors": [
-            "半导体/AI芯片"
-          ],
-          "eid": "e31c2c27d5"
-        },
-        {
-          "date": "2026-12-02",
-          "heat": 1.0,
-          "title": "三星电子考虑裁减设备体验部门1万名员工",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "e31c2c27d5"
-        },
-        {
-          "date": "2026-12-17",
-          "heat": 1.0,
-          "title": "三星电子韩股盘前涨4.1% SK海力士涨5.3%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "e31c2c27d5"
         }
       ]
     },
@@ -5270,52 +5463,6 @@
       ]
     },
     {
-      "ekey": "财政部#全球债市",
-      "kind": "topic_line",
-      "title": "美国财政部拍卖六个月期国债得标利率4.510%，投标倍数3.02",
-      "topic": "美债",
-      "topicLabel": null,
-      "dim": null,
-      "days": 3,
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-29",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-10-10",
-          "heat": 1.0,
-          "title": "美财长：美国国债已攀升至约41万亿美元规模",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "8a4f81200c"
-        },
-        {
-          "date": "2026-10-11",
-          "heat": 1.0,
-          "title": "财政部拟第二次续发行2026年记账式附息（十七期）国债 招标面值总额1200亿元",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "8a4f81200c"
-        },
-        {
-          "date": "2026-12-29",
-          "heat": 1.0,
-          "title": "美国财政部拍卖六个月期国债得标利率4.510%，投标倍数3.02",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "8a4f81200c"
-        }
-      ]
-    },
-    {
       "ekey": "高盛",
       "kind": "topic_line",
       "title": "高盛资产管理：全球投资机遇需跨越更高风险门槛",
@@ -5450,52 +5597,6 @@
           "impact": null,
           "sectors": [],
           "eid": "826e541ca8"
-        }
-      ]
-    },
-    {
-      "ekey": "宇树科技",
-      "kind": "topic_line",
-      "title": "时隔三个月 王兴兴大幅提前机器人应用时间表：最快明年",
-      "topic": null,
-      "topicLabel": null,
-      "dim": null,
-      "days": 3,
-      "first_seen": "2026-10-12",
-      "last_seen": "2026-12-07",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-10-12",
-          "heat": 1.0,
-          "title": "宇树科技王兴兴：具身智能临界点最快一两年内到来",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "2a729fb489"
-        },
-        {
-          "date": "2026-10-19",
-          "heat": 1.0,
-          "title": "宇树科技重返2000亿上方 机器人ETF易方达涨4.21%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "2a729fb489"
-        },
-        {
-          "date": "2026-12-07",
-          "heat": 1.0,
-          "title": "时隔三个月 王兴兴大幅提前机器人应用时间表：最快明年",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "2a729fb489"
         }
       ]
     },
@@ -7159,6 +7260,42 @@
       ]
     },
     {
+      "ekey": "海关总署",
+      "kind": "topic_line",
+      "title": "首破10万亿元，广东外贸增长打开新空间",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 2,
+      "first_seen": "2026-11-12",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-11-12",
+          "heat": 1.0,
+          "title": "今日视点：透视出口数据里的“新”成色",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "a884c9bee4"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "首破10万亿元，广东外贸增长打开新空间",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "a884c9bee4"
+        }
+      ]
+    },
+    {
       "ekey": "沪深北证券",
       "kind": "topic_line",
       "title": "今日起A股融资保证金比例下限降至80%",
@@ -7371,6 +7508,42 @@
           "impact": null,
           "sectors": [],
           "eid": "4addb145a8"
+        }
+      ]
+    },
+    {
+      "ekey": "Meta#大模型",
+      "kind": "topic_line",
+      "title": "Meta首席AI官闭门言论：人类是“弱智” AI将取代创业者并掏空经济",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 2,
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-11-20",
+          "heat": 1.0,
+          "title": "Meta新款AI设备售价或为300美元：可直接与AI对话 附赠一年5G流量",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8c86fc0a73"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "Meta首席AI官闭门言论：人类是“弱智” AI将取代创业者并掏空经济",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8c86fc0a73"
         }
       ]
     },
@@ -7695,6 +7868,42 @@
           "impact": null,
           "sectors": [],
           "eid": "40a2b49d8b"
+        }
+      ]
+    },
+    {
+      "ekey": "人民银行|央行#美债",
+      "kind": "topic_line",
+      "title": "呵护跨年流动性 央行开展两千亿元七天期逆回购",
+      "topic": "美债",
+      "topicLabel": null,
+      "dim": null,
+      "days": 2,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-04",
+          "heat": 1.0,
+          "title": "央行今日开展8000亿元买断式逆回购",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "804f8db383"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "呵护跨年流动性 央行开展两千亿元七天期逆回购",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "804f8db383"
         }
       ]
     },
@@ -19727,32 +19936,6 @@
       ]
     },
     {
-      "ekey": "海关总署",
-      "kind": "topic_line",
-      "title": "今日视点：透视出口数据里的“新”成色",
-      "topic": null,
-      "topicLabel": null,
-      "dim": null,
-      "days": 1,
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-11-12",
-          "heat": 1.0,
-          "title": "今日视点：透视出口数据里的“新”成色",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "a884c9bee4"
-        }
-      ]
-    },
-    {
       "ekey": "这样描述一道材料",
       "kind": "topic_line",
       "title": "一张膜如何称出一条链的分量",
@@ -23909,32 +24092,6 @@
           "impact": null,
           "sectors": [],
           "eid": "fb33713d23"
-        }
-      ]
-    },
-    {
-      "ekey": "Meta#大模型",
-      "kind": "topic_line",
-      "title": "Meta新款AI设备售价或为300美元：可直接与AI对话 附赠一年5G流量",
-      "topic": "大模型",
-      "topicLabel": null,
-      "dim": null,
-      "days": 1,
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-11-20",
-          "heat": 1.0,
-          "title": "Meta新款AI设备售价或为300美元：可直接与AI对话 附赠一年5G流量",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "8c86fc0a73"
         }
       ]
     },
@@ -30305,32 +30462,6 @@
           "impact": null,
           "sectors": [],
           "eid": "c386676f60"
-        }
-      ]
-    },
-    {
-      "ekey": "人民银行|央行#美债",
-      "kind": "topic_line",
-      "title": "央行今日开展8000亿元买断式逆回购",
-      "topic": "美债",
-      "topicLabel": null,
-      "dim": null,
-      "days": 1,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-12-04",
-          "heat": 1.0,
-          "title": "央行今日开展8000亿元买断式逆回购",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "804f8db383"
         }
       ]
     },
@@ -40813,6 +40944,500 @@
       ]
     },
     {
+      "ekey": "持续输送清洁电力",
+      "kind": "topic_line",
+      "title": "险资为实体经济发展添后劲",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "险资为实体经济发展添后劲",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "ec5f7d8775"
+        }
+      ]
+    },
+    {
+      "ekey": "Ada|OpenAI#AI芯片",
+      "kind": "topic_line",
+      "title": "OpenAI发布GPT-Ada，2027年算力支出或超900亿美元",
+      "topic": "AI芯片",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "OpenAI发布GPT-Ada，2027年算力支出或超900亿美元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "435a6400f2"
+        }
+      ]
+    },
+    {
+      "ekey": "据中国保险",
+      "kind": "topic_line",
+      "title": "举牌退潮仓位升高 险资权益配置换挡前行",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "举牌退潮仓位升高 险资权益配置换挡前行",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "7a23df0935"
+        }
+      ]
+    },
+    {
+      "ekey": "根据其对集团|陆金所控股",
+      "kind": "topic_line",
+      "title": "陆金所：预期截至12月31日止年度将录得介乎169.88亿元至196.88亿元的净亏损",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "陆金所：预期截至12月31日止年度将录得介乎169.88亿元至196.88亿元的净亏损",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "0e32555524"
+        }
+      ]
+    },
+    {
+      "ekey": "股领涨在银行|银行和能源",
+      "kind": "topic_line",
+      "title": "欧洲股市逼近纪录高位 银行和能源股领涨",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "欧洲股市逼近纪录高位 银行和能源股领涨",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "bb8fecb40c"
+        }
+      ]
+    },
+    {
+      "ekey": "业功能盘活房地产|是参与房地产#房地产",
+      "kind": "topic_line",
+      "title": "从被动处置走向主动运营 AMC发挥专业功能盘活房地产资产",
+      "topic": "房地产",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "从被动处置走向主动运营 AMC发挥专业功能盘活房地产资产",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "6c06cbe3f2"
+        }
+      ]
+    },
+    {
+      "ekey": "豪特科技",
+      "kind": "topic_line",
+      "title": "豪特科技：拟全球发售1235.26万股H股，发售价25.46港元",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "豪特科技：拟全球发售1235.26万股H股，发售价25.46港元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "3afdcb639a"
+        }
+      ]
+    },
+    {
+      "ekey": "蚂蚁灵波首程控股|首程控股",
+      "kind": "topic_line",
+      "title": "首程控股：集团所属首程资本旗下基金投资蚂蚁灵波",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "首程控股：集团所属首程资本旗下基金投资蚂蚁灵波",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "877f9080fb"
+        }
+      ]
+    },
+    {
+      "ekey": "其影响正从科技#关税贸易",
+      "kind": "topic_line",
+      "title": "AI产业强劲拉动全球投资贸易",
+      "topic": "关税贸易",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "AI产业强劲拉动全球投资贸易",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "1c7c31b278"
+        }
+      ]
+    },
+    {
+      "ekey": "美国众议院能源#大模型",
+      "kind": "topic_line",
+      "title": "奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "addd5caeec"
+        }
+      ]
+    },
+    {
+      "ekey": "要享受新能源",
+      "kind": "topic_line",
+      "title": "“以旧换新”新目录来了！看看哪些能省钱？",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "“以旧换新”新目录来了！看看哪些能省钱？",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "ff80846e2e"
+        }
+      ]
+    },
+    {
+      "ekey": "万元盟升电子|盟升电子",
+      "kind": "topic_line",
+      "title": "盟升电子拟收购天箭惯性并易主四川国资 标的公司前三季净利超6200万元",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "盟升电子拟收购天箭惯性并易主四川国资 标的公司前三季净利超6200万元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "02f00effea"
+        }
+      ]
+    },
+    {
+      "ekey": "三叶草生物",
+      "kind": "topic_line",
+      "title": "三叶草生物：终止与GenHunter订立的许可协议项下的持续关连交易",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "三叶草生物：终止与GenHunter订立的许可协议项下的持续关连交易",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "588b98dd21"
+        }
+      ]
+    },
+    {
+      "ekey": "保伦股份|市主板的保伦股份",
+      "kind": "topic_line",
+      "title": "市占率国内第一！专业视听系统龙头今日申购丨打新早知道",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "市占率国内第一！专业视听系统龙头今日申购丨打新早知道",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "21e9fec47d"
+        }
+      ]
+    },
+    {
+      "ekey": "OpenAI|曼等五家美国科技#大模型",
+      "kind": "topic_line",
+      "title": "马斯克、奥尔特曼等五家美国科技企业CEO将出席国会听证会，接受AI安全质询",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "马斯克、奥尔特曼等五家美国科技企业CEO将出席国会听证会，接受AI安全质询",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "0225e55bcb"
+        }
+      ]
+    },
+    {
+      "ekey": "攻击对银行|攻击正给银行#大模型",
+      "kind": "topic_line",
+      "title": "AI辅助网络攻击对银行业冲击有多大？有银行拟设专门部门 网安投入或增加",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "AI辅助网络攻击对银行业冲击有多大？有银行拟设专门部门 网安投入或增加",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "bf568b9a1c"
+        }
+      ]
+    },
+    {
+      "ekey": "关于做好汽车",
+      "kind": "topic_line",
+      "title": "海口全面开展场所安全隐患排查",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "海口全面开展场所安全隐患排查",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "2d9073abd7"
+        }
+      ]
+    },
+    {
+      "ekey": "具赚钱效应与科技",
+      "kind": "topic_line",
+      "title": "2026年A股新股扫描：硬科技底色十足 创新与包容并进",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "2026年A股新股扫描：硬科技底色十足 创新与包容并进",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "bb29486d77"
+        }
+      ]
+    },
+    {
+      "ekey": "红利与科技|近期多家公募基金",
+      "kind": "topic_line",
+      "title": "机构扎堆布局港股产品 红利与科技方向受青睐",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "机构扎堆布局港股产品 红利与科技方向受青睐",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "bd1789abf5"
+        }
+      ]
+    },
+    {
       "ekey": "中国人民银行|为保持银行#美债",
       "kind": "topic_line",
       "title": "央行将于 10月8日开展 1.2 万亿元买断式逆回购，跨节流动性护航",
@@ -41281,13 +41906,13 @@
     {
       "ekey": "A股限售股解禁一览亿元市值限售股",
       "kind": "event_line",
-      "title": "A股限售股解禁一览：15.61亿元市值限售股今日解禁",
+      "title": "A股限售股解禁一览：222.06亿元市值限售股今日解禁",
       "topic": null,
       "topicLabel": null,
       "dim": null,
-      "days": 34,
+      "days": 35,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "heat_latest": 1.0,
       "heat_peak": 1.0,
       "trend": "flat",
@@ -41626,6 +42251,16 @@
           "date": "2026-12-29",
           "heat": 1.0,
           "title": "A股限售股解禁一览：15.61亿元市值限售股今日解禁",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "3c3d698c16"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "A股限售股解禁一览：222.06亿元市值限售股今日解禁",
           "source_count": 1,
           "sources": [],
           "impact": null,
@@ -42137,6 +42772,62 @@
       ]
     },
     {
+      "ekey": "利弗莫尔中概股龙头指数跌幅扩大至",
+      "kind": "event_line",
+      "title": "利弗莫尔中概股龙头指数跌幅扩大至1%",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 4,
+      "first_seen": "2026-10-09",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-10-09",
+          "heat": 1.0,
+          "title": "利弗莫尔中概股龙头指数跌幅扩大至1%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "2fc2473711"
+        },
+        {
+          "date": "2026-11-18",
+          "heat": 1.0,
+          "title": "利弗莫尔中概股龙头指数跌幅扩大至2%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "2fc2473711"
+        },
+        {
+          "date": "2026-12-05",
+          "heat": 1.0,
+          "title": "利弗莫尔中概股龙头指数跌幅扩大至2%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "2fc2473711"
+        },
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "利弗莫尔中概股龙头指数跌幅扩大至1%",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "2fc2473711"
+        }
+      ]
+    },
+    {
       "ekey": "美股收评美股三大指数集体收跌",
       "kind": "event_line",
       "title": "美股收评：美股三大指数集体收跌",
@@ -42235,52 +42926,6 @@
           "impact": null,
           "sectors": [],
           "eid": "65dbd758dd"
-        }
-      ]
-    },
-    {
-      "ekey": "利弗莫尔中概股龙头指数跌幅扩大至",
-      "kind": "event_line",
-      "title": "利弗莫尔中概股龙头指数跌幅扩大至2%",
-      "topic": null,
-      "topicLabel": null,
-      "dim": null,
-      "days": 3,
-      "first_seen": "2026-10-09",
-      "last_seen": "2026-12-05",
-      "heat_latest": 1.0,
-      "heat_peak": 1.0,
-      "trend": "flat",
-      "series": [
-        {
-          "date": "2026-10-09",
-          "heat": 1.0,
-          "title": "利弗莫尔中概股龙头指数跌幅扩大至1%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "2fc2473711"
-        },
-        {
-          "date": "2026-11-18",
-          "heat": 1.0,
-          "title": "利弗莫尔中概股龙头指数跌幅扩大至2%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "2fc2473711"
-        },
-        {
-          "date": "2026-12-05",
-          "heat": 1.0,
-          "title": "利弗莫尔中概股龙头指数跌幅扩大至2%",
-          "source_count": 1,
-          "sources": [],
-          "impact": null,
-          "sectors": [],
-          "eid": "2fc2473711"
         }
       ]
     },
@@ -83975,6 +84620,630 @@
           "impact": null,
           "sectors": [],
           "eid": "d921172f4c"
+        }
+      ]
+    },
+    {
+      "ekey": "民航年旅客量仅增航司砍班保价应对",
+      "kind": "event_line",
+      "title": "民航2026年旅客量仅增0.2% 航司砍班保价应对油价冲击",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "民航2026年旅客量仅增0.2% 航司砍班保价应对油价冲击",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "93b0164457"
+        }
+      ]
+    },
+    {
+      "ekey": "发展逻辑生变新能源转向运营价值竞",
+      "kind": "event_line",
+      "title": "发展逻辑生变 新能源转向运营价值竞争",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "发展逻辑生变 新能源转向运营价值竞争",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "b6392fae9a"
+        }
+      ]
+    },
+    {
+      "ekey": "流行语记录人工智能时代",
+      "kind": "event_line",
+      "title": "流行语记录人工智能时代",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "流行语记录人工智能时代",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "b0aebf125d"
+        }
+      ]
+    },
+    {
+      "ekey": "加快智能经济发展上海将实施前沿模",
+      "kind": "event_line",
+      "title": "加快智能经济发展 上海将实施前沿模型“攀峰”计划",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "加快智能经济发展 上海将实施前沿模型“攀峰”计划",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "477c672f54"
+        }
+      ]
+    },
+    {
+      "ekey": "美股三大指数集体收跌存储加密矿企",
+      "kind": "event_line",
+      "title": "美股三大指数集体收跌 存储、加密矿企跌幅居前",
+      "topic": "AI芯片",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "美股三大指数集体收跌 存储、加密矿企跌幅居前",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "a4297b52d3"
+        }
+      ]
+    },
+    {
+      "ekey": "餐饮市场迎新年消费窗口",
+      "kind": "event_line",
+      "title": "餐饮市场迎新年消费窗口",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "餐饮市场迎新年消费窗口",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "61c8d0356e"
+        }
+      ]
+    },
+    {
+      "ekey": "美方未在安理会紧急会议上出示证据",
+      "kind": "event_line",
+      "title": "美方未在安理会紧急会议上出示证据 古巴誓言抵御侵略 美古博弈或长期持续",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "美方未在安理会紧急会议上出示证据 古巴誓言抵御侵略 美古博弈或长期持续",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "3474237b51"
+        }
+      ]
+    },
+    {
+      "ekey": "港股市场交易制度持续完善流动性建",
+      "kind": "event_line",
+      "title": "港股市场交易制度持续完善 流动性建设迈向新阶段",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "港股市场交易制度持续完善 流动性建设迈向新阶段",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "960cbc8e25"
+        }
+      ]
+    },
+    {
+      "ekey": "年两新政策突出精准化精细化要求",
+      "kind": "event_line",
+      "title": "2027年“两新”政策突出精准化精细化要求",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "2027年“两新”政策突出精准化精细化要求",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "c8649af39b"
+        }
+      ]
+    },
+    {
+      "ekey": "港股跨年行情关注度升温机构建议均",
+      "kind": "event_line",
+      "title": "港股跨年行情关注度升温 机构建议均衡配置",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "港股跨年行情关注度升温 机构建议均衡配置",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f2a9becf1a"
+        }
+      ]
+    },
+    {
+      "ekey": "经济日报世界动荡中国不慌凭什么",
+      "kind": "event_line",
+      "title": "经济日报：“世界动荡，中国不慌” 凭什么？",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "经济日报：“世界动荡，中国不慌” 凭什么？",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "8a054fab55"
+        }
+      ]
+    },
+    {
+      "ekey": "锚定六张网建设和人工智能三大电信",
+      "kind": "event_line",
+      "title": "锚定“六张网”建设和“人工智能+” 三大电信运营商明确2027年重点任务",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "锚定“六张网”建设和“人工智能+” 三大电信运营商明确2027年重点任务",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "d61561ae5f"
+        }
+      ]
+    },
+    {
+      "ekey": "年两新政策来了新能源车家庭清洁机",
+      "kind": "event_line",
+      "title": "2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补",
+      "topic": "新能源车",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "d24c976ce6"
+        }
+      ]
+    },
+    {
+      "ekey": "新华财经早报月日",
+      "kind": "event_line",
+      "title": "新华财经早报：12月30日",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "新华财经早报：12月30日",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "d9ff8d8158"
+        }
+      ]
+    },
+    {
+      "ekey": "电子工业大米供应持续偏紧多只概念",
+      "kind": "event_line",
+      "title": "“电子工业大米”供应持续偏紧 多只概念股“超跌”",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "“电子工业大米”供应持续偏紧 多只概念股“超跌”",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f439eeeb97"
+        }
+      ]
+    },
+    {
+      "ekey": "四季度以来宽基ETF累计净流入突",
+      "kind": "event_line",
+      "title": "四季度以来宽基ETF累计净流入突破万亿元",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "四季度以来宽基ETF累计净流入突破万亿元",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "f6bad2fb48"
+        }
+      ]
+    },
+    {
+      "ekey": "奔着避险买金却亏了年金价能否翻身",
+      "kind": "event_line",
+      "title": "奔着避险买金却亏了 2027年金价能否翻身",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "奔着避险买金却亏了 2027年金价能否翻身",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "796a0383b0"
+        }
+      ]
+    },
+    {
+      "ekey": "创业板做市商制度落地稳市力量进一",
+      "kind": "event_line",
+      "title": "创业板做市商制度落地 稳市力量进一步壮大 科创板优化做市商管理",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "创业板做市商制度落地 稳市力量进一步壮大 科创板优化做市商管理",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "b920ba01e3"
+        }
+      ]
+    },
+    {
+      "ekey": "从加码香港到发力中东中资券商出海",
+      "kind": "event_line",
+      "title": "从加码香港到发力中东 中资券商出海迎来新客群",
+      "topic": "中东",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "从加码香港到发力中东 中资券商出海迎来新客群",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "9e40e48664"
+        }
+      ]
+    },
+    {
+      "ekey": "国产商业火箭实现批量生产",
+      "kind": "event_line",
+      "title": "国产商业火箭实现批量生产",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "国产商业火箭实现批量生产",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "23c346cdc2"
+        }
+      ]
+    },
+    {
+      "ekey": "AI电子产品如何跨过尝鲜期",
+      "kind": "event_line",
+      "title": "AI电子产品如何跨过“尝鲜期”",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "AI电子产品如何跨过“尝鲜期”",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "c0bb67ea8c"
+        }
+      ]
+    },
+    {
+      "ekey": "经济日报金观平做强先进制造业这个",
+      "kind": "event_line",
+      "title": "经济日报金观平：做强先进制造业这个骨干",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "经济日报金观平：做强先进制造业这个骨干",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "12fc5ca469"
+        }
+      ]
+    },
+    {
+      "ekey": "巨星传奇执行董事兼首席财务官赖国",
+      "kind": "event_line",
+      "title": "巨星传奇执行董事兼首席财务官赖国辉：IP的下一站是AI",
+      "topic": "大模型",
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "巨星传奇执行董事兼首席财务官赖国辉：IP的下一站是AI",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "5d6a95c808"
+        }
+      ]
+    },
+    {
+      "ekey": "可转债全年发行回暖估值压缩性价比",
+      "kind": "event_line",
+      "title": "可转债全年发行回暖 估值压缩性价比提升",
+      "topic": null,
+      "topicLabel": null,
+      "dim": null,
+      "days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "heat_latest": 1.0,
+      "heat_peak": 1.0,
+      "trend": "flat",
+      "series": [
+        {
+          "date": "2026-12-30",
+          "heat": 1.0,
+          "title": "可转债全年发行回暖 估值压缩性价比提升",
+          "source_count": 1,
+          "sources": [],
+          "impact": null,
+          "sectors": [],
+          "eid": "1a9dfb6587"
         }
       ]
     },
