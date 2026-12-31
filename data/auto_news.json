@@ -1,40 +1,41 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "news": [
     {
-      "title": "呵护跨年流动性 央行开展两千亿元七天期逆回购",
-      "body": "为保持银行体系流动性充裕，人民银行12月29日以固定数量、利率招标、多重价位中标方式开展2000亿元7天期逆回购操作。当天，央行还以固定利率、数量招标方式开展了1030亿元隔夜逆回购操作，全额满足了一级交易商需求。由于当天公开市场有560亿元隔夜逆回购和4000亿元14天期逆回购到期，央行在29日实现净回笼1530亿元。",
-      "time": "2026-12-30 07:14:54",
+      "title": "理想汽车旗下芯片公司再获2亿元增资",
+      "body": "12月31日，理想汽车（02015.HK）在港交所发布公告，其旗下芯片子公司上海马赫心科技有限公司获追加投资2亿元。此次追加投资后，马赫心科技首轮融资规模增至18.25亿元。",
+      "time": "2026-12-31 07:31:30",
       "stocks": [
-        "90.BK0475",
-        "90.BK1283"
+        "116.02015",
+        "105.LI"
       ],
       "src": "东方财富",
-      "id": "202612303967268877",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "dim_score": 3,
-      "impact": "bull",
+      "id": "202612313968580356",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "dim_score": 2,
+      "impact": "neutral",
       "sectors": [
-        "券商/大金融"
+        "半导体/AI芯片",
+        "汽车/智能驾驶"
       ],
       "has_stock": 1,
-      "ctype": "policy",
-      "ctypeName": "政策发布",
+      "ctype": "company",
+      "ctypeName": "公司事件",
       "axes": {
         "sig": 10,
-        "nov": 5,
-        "cred": 6,
-        "reson": 8,
+        "nov": 8,
+        "cred": 8,
+        "reson": 6,
         "act": 8
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 78,
+      "content_score": 84,
       "struct_score": 82.0,
-      "final_score": 80.0,
-      "raw_score": 80.0,
-      "sum_score": 160.0,
+      "final_score": 83.0,
+      "raw_score": 83.0,
+      "sum_score": 166.0,
       "tier": "T1.5",
       "threshold": 50,
       "tier_note": "东方财富（T1.5）",
@@ -43,40 +44,82 @@
       "plain_quote": false
     },
     {
-      "title": "险资为实体经济发展添后劲",
-      "body": "山东海阳核电站，一期两台机组已稳定运行多年，持续输送清洁电力；二期两台机组建设稳步推进；三期工程已然开工。8年前，就在海阳核电1号机组投入商运、2号机组即将投产的关键节点，一笔80亿元保险资金落地。如今，核电站的电能送入千家万户，配套供热管网从海阳延伸至威海乳山。当年出资的保险机构，仍以股东身份持续参与核电项目后续建设。",
-      "time": "2026-12-30 07:49:54",
+      "title": "理想汽车旗下马赫心科技获2亿元人民币追加投资",
+      "body": "理想汽车在港交所公告称，一名投资者部分行使认购权，向旗下子公司马赫心科技追加投资2亿元人民币。杭州经韬于12月30日通过其关联基金行使认购权。此次额外认购的资本将占马赫心科技经扩大注册资本的约1.19%。杭州经韬原有5亿元人民币认购权中未行使的3亿元部分已告失效。认购事项及额外认购事项完成后，马赫心科技将不再是理想汽车的全资子公司。",
+      "time": "2026-12-31 06:58:19",
       "stocks": [
-        "1.601628",
-        "116.02628"
+        "105.LI",
+        "116.02015"
       ],
       "src": "东方财富",
-      "id": "202612303967290177",
-      "dim": "military",
-      "dimName": "军事地缘",
+      "id": "202612313968531035",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
       "dim_score": 1,
       "impact": "neutral",
       "sectors": [
-        "电力/公用",
-        "券商/大金融"
+        "汽车/智能驾驶"
       ],
       "has_stock": 1,
-      "ctype": "policy",
-      "ctypeName": "政策发布",
+      "ctype": "company",
+      "ctypeName": "公司事件",
+      "axes": {
+        "sig": 10,
+        "nov": 5,
+        "cred": 8,
+        "reson": 4,
+        "act": 8
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 76,
+      "struct_score": 82.0,
+      "final_score": 79.0,
+      "raw_score": 79.0,
+      "sum_score": 158.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "美股三大指数30日收跌 网络安全板块走高",
+      "body": "美股三大指数30日收跌，道指跌0.98%，纳指跌0.83%，标普500指数跌0.84%。热门科技股普遍下跌，英伟达、Meta、SpaceX、Arm跌超2%，博通、谷歌、英特尔、超微电脑、苹果跌超1%；Anthropic涨超2%。网络安全板块走高，Netskope涨超8%，Datadog涨超3%。纳斯达克中国金龙指数跌0.89%。宏力型钢跌超11%，晶科控股跌超7%，大全新能源、文远知行跌超6%。",
+      "time": "2026-12-31 07:13:00",
+      "stocks": [
+        "105.NTSK",
+        "105.ANT"
+      ],
+      "src": "东方财富",
+      "id": "202612313968538083",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "dim_score": 6,
+      "impact": "neutral",
+      "sectors": [
+        "半导体/AI芯片",
+        "石油/能源",
+        "新能源/锂电"
+      ],
+      "has_stock": 1,
+      "ctype": "market",
+      "ctypeName": "市场动作",
       "axes": {
         "sig": 7,
-        "nov": 8,
+        "nov": 5,
         "cred": 4,
         "reson": 10,
         "act": 8
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 72,
-      "struct_score": 76.0,
-      "final_score": 74.0,
-      "raw_score": 74.0,
-      "sum_score": 148.0,
+      "content_score": 73,
+      "struct_score": 82.0,
+      "final_score": 77.5,
+      "raw_score": 77.5,
+      "sum_score": 155.0,
       "tier": "T1.5",
       "threshold": 50,
       "tier_note": "东方财富（T1.5）",
@@ -85,45 +128,40 @@
       "plain_quote": false
     },
     {
-      "title": "A股限售股解禁一览：222.06亿元市值限售股今日解禁",
-      "body": "数据显示，周三（12月30日），共有12家公司限售股解禁，合计解禁量为4.41亿股，按最新收盘价计算，合计解禁市值为222.06亿元。从解禁市值来看，强一股份、聆达股份、穗恒运A解禁市值居前，解禁市值分别为193.9亿元、9.24亿元、6.27亿元。",
-      "time": "2026-12-30 07:32:28",
+      "title": "ST国晟跌停后传来利空！股价年内跌超90%",
+      "body": "ST国晟（603778.SH，股价1.55元）旗下核心光伏子公司陷入破产清算风波。公司12月30日披露公告称，全资子公司江苏乾景睿科新能源有限公司（以下简称“乾景睿科”）收到法院通知书，自然人单永生以乾景睿科不能清偿到期债务且明显缺乏清偿能力为由，向法院申请对其进行破产清算，徐州市贾汪区人民法院已于2026年12月29日立案。",
+      "time": "2026-12-31 06:38:24",
       "stocks": [
-        "0.300125",
-        "1.688809"
+        "1.603778",
+        "90.BK0428"
       ],
       "src": "东方财富",
-      "id": "202612303967342213",
+      "id": "202612303968390180",
       "dim": "risk",
       "dimName": "市场资金面",
-      "dim_score": 2,
+      "dim_score": 3,
       "impact": "bear",
-      "sectors": [],
+      "sectors": [
+        "新能源/锂电",
+        "石油/能源"
+      ],
       "has_stock": 1,
-      "ctype": "data",
-      "ctypeName": "经济数据",
+      "ctype": "company",
+      "ctypeName": "公司事件",
       "axes": {
         "sig": 7,
-        "nov": 4,
+        "nov": 5,
         "cred": 8,
-        "reson": 5,
-        "act": 5
+        "reson": 6,
+        "act": 10
       },
-      "axes_raw": {
-        "sig": 7,
-        "nov": 8,
-        "cred": 8,
-        "reson": 5,
-        "act": 5
-      },
-      "noise_notes": [
-        "回顾整理类，信息增量有限（nov 压至 4）"
-      ],
-      "content_score": 62,
-      "struct_score": 82.0,
-      "final_score": 72.0,
-      "raw_score": 72.0,
-      "sum_score": 144.0,
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 73,
+      "struct_score": 79.0,
+      "final_score": 76.0,
+      "raw_score": 76.0,
+      "sum_score": 152.0,
       "tier": "T1.5",
       "threshold": 50,
       "tier_note": "东方财富（T1.5）",
@@ -132,27 +170,68 @@
       "plain_quote": false
     },
     {
-      "title": "灵巧手再进化 十五股获多家机构评级",
-      "body": "12月28日，宇树科技宣布，全开源Dex5-S的两项新技能，包括灵巧手转笔（Pen Spin）和视觉遥操（Vision Teleop）。近年来，灵巧手市场规模高速增长，已从人形机器人的附属配件，独立为一条全新赛道。",
-      "time": "2026-12-30 07:19:02",
+      "title": "马鞍山钢铁股份：控股附属公司拟向宝钢特钢购买炼钢产能指标",
+      "body": "据香港交易所公告，马鞍山钢铁股份有限公司表示，控股附属公司马钢有限拟向宝钢特钢购买1座40吨电炉对应的10万吨/年炼钢产能指标，转让代价为6160万元人民币。本交易不涉及股权和设备转让，最终评估值以经有权机构（中国宝武）备案的评估价值为准。本交易的原因为补齐炼钢产能缺口。",
+      "time": "2026-12-31 07:32:54",
       "stocks": [
-        "1.688836",
-        "1.688017"
+        "116.00323",
+        "1.600808"
       ],
       "src": "东方财富",
-      "id": "202612303967267987",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 3,
+      "id": "202612313968558622",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 1,
+      "impact": "neutral",
+      "sectors": [
+        "地产/基建"
+      ],
+      "has_stock": 1,
+      "ctype": "company",
+      "ctypeName": "公司事件",
+      "axes": {
+        "sig": 7,
+        "nov": 5,
+        "cred": 8,
+        "reson": 4,
+        "act": 8
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 67,
+      "struct_score": 79.0,
+      "final_score": 73.0,
+      "raw_score": 73.0,
+      "sum_score": 146.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "价格创近三年新高 2027年煤炭供给格局或生变",
+      "body": "12月30日，中国煤炭市场网发布的CCTD环渤海动力煤现货参考价5500大卡规格品收于1129元/吨，按同口径较上年同期上涨约442元/吨，创2024年以来新高。产地供应收缩、港口与电厂库存同步去化、寒潮推高日耗是近期煤价快速上涨的三大推手。",
+      "time": "2026-12-31 06:25:31",
+      "stocks": [
+        "1.601898",
+        "116.01898"
+      ],
+      "src": "东方财富",
+      "id": "202612313968496557",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "dim_score": 1,
       "impact": "bull",
       "sectors": [
-        "AI应用/软件"
+        "航运/物流"
       ],
       "has_stock": 1,
       "ctype": "view",
       "ctypeName": "行业观点",
       "axes": {
-        "sig": 6,
+        "sig": 7,
         "nov": 8,
         "cred": 4,
         "reson": 4,
@@ -160,8 +239,162 @@
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 66,
-      "struct_score": 73.0,
+      "content_score": 67,
+      "struct_score": 79.0,
+      "final_score": 73.0,
+      "raw_score": 73.0,
+      "sum_score": 146.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "美联储12月会议纪要：几乎所有与会者均认为有必要加息",
+      "body": "当地时间12月30日，美联储公布12月8日至9日货币政策会议纪要。纪要显示，与会者一致支持加息25个基点，将联邦基金利率目标区间上调至4.00%至4.25%。几乎所有与会者均认为，在其基准经济预期下，进一步加息可能是适宜的。",
+      "time": "2026-12-31 07:07:27",
+      "stocks": [],
+      "src": "东方财富",
+      "id": "202612313968536469",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 6,
+      "impact": "bull",
+      "sectors": [],
+      "has_stock": 0,
+      "ctype": "policy",
+      "ctypeName": "政策发布",
+      "axes": {
+        "sig": 10,
+        "nov": 6,
+        "cred": 6,
+        "reson": 5,
+        "act": 1
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 74,
+      "struct_score": 70.0,
+      "final_score": 72.0,
+      "raw_score": 72.0,
+      "sum_score": 144.0,
+      "tier": "T1",
+      "threshold": 46,
+      "tier_note": "官方机构发布（东方财富 → T1）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "卫星互联网迎利好 主力资金加仓多只概念股",
+      "body": "12月30日，上海市经信委发布《上海市新型信息基础设施高质量发展行动方案（2027—2030年）》，其中提到，推动低轨、中轨星座加速部署，探索多轨星座联动和算力星座规划。到2030年，上海市企业运营在轨卫星力争超3000颗，星座网络容量150Tbps以上。据证券时报·数据宝统计，34只卫星互联网概念股中，中国卫通的最新市值规模最大，达806.86亿元。苏试试验、创远信科、合众思壮、中海达近期获机构关注度较高，12月以来获得机构调研。从资金面来看，12月30日，半数卫星互联网概念股获得主力资金加仓，电科数字、航天电器、航天电子、中国卫星、电科芯片的主力资金净流入额居前，其中电科数字获净流入超2亿元。（人民财讯）",
+      "time": "2026-12-31 08:00:12",
+      "stocks": [],
+      "src": "同花顺",
+      "id": "683451873",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "dim_score": 5,
+      "impact": "bull",
+      "sectors": [
+        "半导体/AI芯片",
+        "算力/数据中心",
+        "券商/大金融"
+      ],
+      "has_stock": 0,
+      "ctype": "tech",
+      "ctypeName": "技术进展",
+      "axes": {
+        "sig": 10,
+        "nov": 8,
+        "cred": 8,
+        "reson": 6,
+        "act": 6
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 82,
+      "struct_score": 61.0,
+      "final_score": 71.5,
+      "raw_score": 71.5,
+      "sum_score": 143.0,
+      "tier": "T2",
+      "threshold": 52,
+      "tier_note": "同花顺（T2）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "2026年核心城市优质地块竞拍升温",
+      "body": "12月29日，上海成功出让闵行区MHP0-1301单元01C-01地块、浦东新区北蔡楔形绿地C08-06地块等两宗宅地，均溢价成交。至此，上海2026年涉宅地拍卖正式收官，全年成交总价达1399.9亿元，与2025年基本持平。据中指研究院统计，由于整体出让地块区位、品质有所提升，上海整体成交楼面均价从2025年的44296元/平方米提升至今年的50898元/平方米。",
+      "time": "2026-12-31 07:27:00",
+      "stocks": [
+        "0.160628",
+        "1.512200"
+      ],
+      "src": "东方财富",
+      "id": "202612313968487423",
+      "dim": "military",
+      "dimName": "军事地缘",
+      "dim_score": 1,
+      "impact": "neutral",
+      "sectors": [],
+      "has_stock": 1,
+      "ctype": "data",
+      "ctypeName": "经济数据",
+      "axes": {
+        "sig": 4,
+        "nov": 8,
+        "cred": 8,
+        "reson": 6,
+        "act": 5
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 60,
+      "struct_score": 82.0,
+      "final_score": 71.0,
+      "raw_score": 71.0,
+      "sum_score": 142.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "SpaceX早期投资人：2027年太空经济十大预测",
+      "body": "据SpaceCapital统计，2026年全球太空经济领域的私人投资首次突破1000亿美元，远超2025年创下的607亿美元的历史纪录。今年还有超过50家太空企业跻身独角兽行列，数量同样创下历史新高。",
+      "time": "2026-12-31 06:10:47",
+      "stocks": [
+        "105.SPCX",
+        "105.TSLA"
+      ],
+      "src": "东方财富",
+      "id": "202612303968368833",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 1,
+      "impact": "bull",
+      "sectors": [],
+      "has_stock": 1,
+      "ctype": "data",
+      "ctypeName": "经济数据",
+      "axes": {
+        "sig": 4,
+        "nov": 8,
+        "cred": 8,
+        "reson": 6,
+        "act": 5
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 60,
+      "struct_score": 79.0,
       "final_score": 69.5,
       "raw_score": 69.5,
       "sum_score": 139.0,
@@ -173,79 +406,38 @@
       "plain_quote": false
     },
     {
-      "title": "OpenAI发布GPT-Ada，2027年算力支出或超900亿美元",
-      "body": "12月21日，OpenAI推出Voyager计划及GPT-Ada模型，在芯片设计、软件工程等领域取得突破，其自主设计的64位RISC-V处理器核心平均估算吞吐量达到参考核心的5倍。同日，Anthropic发布Claude Opus 5.6和Sonnet 5.6，进一步提升编程、视觉理解及空间感知能力，维持上一代定价。据The Information测算，OpenAI 2027年算力支出或达900亿美元以上，2028年进一步增至1200亿至1600亿美元。(中信建投证券研究)",
-      "time": "2026-12-30 07:38:32",
-      "stocks": [],
-      "src": "同花顺",
-      "id": "683402026",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 5,
-      "impact": "bull",
-      "sectors": [
-        "AI应用/软件",
-        "半导体/AI芯片",
-        "算力/数据中心"
-      ],
-      "has_stock": 0,
-      "ctype": "tech",
-      "ctypeName": "技术进展",
-      "axes": {
-        "sig": 10,
-        "nov": 8,
-        "cred": 4,
-        "reson": 6,
-        "act": 4
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 74,
-      "struct_score": 64.0,
-      "final_score": 69.0,
-      "raw_score": 69.0,
-      "sum_score": 138.0,
-      "tier": "T2",
-      "threshold": 52,
-      "tier_note": "同花顺（T2）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "举牌退潮仓位升高 险资权益配置换挡前行",
-      "body": "险资权益布局的“反差”成为市场关注焦点：一方面，举牌明显降温。据中国保险行业协会披露信息统计，按上市公司公告日口径，2026年险资实际举牌9次，较2025年公告日口径34次、交易日口径41次大幅回落；另一方面，仓位持续提升。金融监管总局数据显示，三季度末保险行业资金运用余额41.64万亿元，股票投资余额4.25万亿元，占产寿险公司投资资产比例10.56%，环比提高0.15个百分点，创监管披露以来新高。",
-      "time": "2026-12-30 07:40:09",
+      "title": "中金公司：展望2027年全球储能市场 看好海外大储、工商储需求高增",
+      "body": "中金公司研报称，展望2027年全球储能市场，看好海外大储、工商储需求高增，国内大储维持稳健增长。全球储能需求延续高增长，政策及经济性共同驱动装机。预计2026年、2027年全球储能装机量分别达515GWh、695GWh，分别同比增长45%、35%，2026—2030年大储、工商储、户储的装机CAGR分别有望达24%、49%、16%。欧洲及亚非拉为主要增量地区，大储及分布式齐增长。",
+      "time": "2026-12-31 07:55:00",
       "stocks": [
-        "1.601336",
-        "116.01336"
+        "1007.BK000230"
       ],
       "src": "东方财富",
-      "id": "202612303967261411",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "dim_score": 0,
-      "impact": "neutral",
+      "id": "202612313968700071",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 2,
+      "impact": "bull",
       "sectors": [
-        "券商/大金融"
+        "新能源/锂电"
       ],
       "has_stock": 1,
-      "ctype": "data",
-      "ctypeName": "经济数据",
+      "ctype": "view",
+      "ctypeName": "行业观点",
       "axes": {
         "sig": 4,
-        "nov": 5,
-        "cred": 10,
-        "reson": 4,
+        "nov": 3,
+        "cred": 4,
+        "reson": 8,
         "act": 8
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 54,
-      "struct_score": 82.0,
-      "final_score": 68.0,
-      "raw_score": 68.0,
-      "sum_score": 136.0,
+      "content_score": 62,
+      "struct_score": 76.0,
+      "final_score": 69.0,
+      "raw_score": 69.0,
+      "sum_score": 138.0,
       "tier": "T1.5",
       "threshold": 50,
       "tier_note": "东方财富（T1.5）",
@@ -254,44 +446,334 @@
       "plain_quote": false
     },
     {
-      "title": "民航2026年旅客量仅增0.2% 航司砍班保价应对油价冲击",
-      "body": "2026年我国民航预计完成旅客运输7.72亿人次，同比仅增长0.2%，增速较2025年的5.5%回落5.3个百分点，为疫情三年之外的多年最低年度增速。年初市场普遍预期的8.05亿人次未能实现，全年缺口约3300万人次，且几乎全部产生在4月以后。航班管家DAST12月24日发布《2026年民航市场运行特征及2027年趋势展望》显示上述内容。",
-      "time": "2026-12-30 07:55:15",
+      "title": "华泰证券：2027年国内新能源乘用车渗透率将达70%",
+      "body": "华泰证券研报称，12月29日，国家发改委、财政部发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。华泰证券认为，新能源乘用车报废、置换补贴延续符合预期，购新补贴落地略超预期，燃油车退出本轮补贴是最大的预期差。换购方面，油电车型补贴差额扩大，有望推动更多燃油车车主换购新能源车。新购方面，消费者无需报废或转让旧车即可获得补贴，有望释放首购及增购需求。",
+      "time": "2026-12-31 07:50:15",
+      "stocks": [],
+      "src": "东方财富",
+      "id": "202612313968663089",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 5,
+      "impact": "bull",
+      "sectors": [
+        "石油/能源",
+        "消费/白酒",
+        "券商/大金融"
+      ],
+      "has_stock": 0,
+      "ctype": "policy",
+      "ctypeName": "政策发布",
+      "axes": {
+        "sig": 10,
+        "nov": 4,
+        "cred": 6,
+        "reson": 10,
+        "act": 4
+      },
+      "axes_raw": {
+        "sig": 10,
+        "nov": 6,
+        "cred": 6,
+        "reson": 10,
+        "act": 4
+      },
+      "noise_notes": [
+        "预测性表述，非既成事实，信息增量受限（nov 压至 4）"
+      ],
+      "content_score": 80,
+      "struct_score": 58.0,
+      "final_score": 69.0,
+      "raw_score": 69.0,
+      "sum_score": 138.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "广东珠海“十五五”期间GDP年均增长目标为6%左右",
+      "body": "12月30日，珠海市委副书记、市长吴泽桐在珠海市“十五五”规划《纲要》新闻发布会上表示，“十五五”期间，珠海要实现GDP年均增长6%左右的目标，到2030年人均GDP超过中等发达国家水平。珠海将坚持制造业当家、服务业兴家，“十五五”末，珠海规上工业总产值突破10000亿元，服务业增加值突破4000亿元。",
+      "time": "2026-12-31 07:45:07",
       "stocks": [
-        "1.601111",
-        "116.00753"
+        "90.BK0800",
+        "150.011668"
       ],
       "src": "东方财富",
-      "id": "202612303967299819",
-      "dim": "risk",
-      "dimName": "市场资金面",
+      "id": "202612303968401667",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 2,
+      "impact": "bull",
+      "sectors": [],
+      "has_stock": 1,
+      "ctype": "policy",
+      "ctypeName": "政策发布",
+      "axes": {
+        "sig": 7,
+        "nov": 8,
+        "cred": 4,
+        "reson": 2,
+        "act": 5
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 56,
+      "struct_score": 82.0,
+      "final_score": 69.0,
+      "raw_score": 69.0,
+      "sum_score": 138.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "44万亿保险资产年度复盘：向内求价值 向外拓半径",
+      "body": "回望2026年，作为金融体系重要支柱的保险业，充分发挥了“两器三网”功能，精准服务实体经济。国家金融监督管理总局等数据显示，截至今年11月末，保险行业总资产达到44.61万亿元，较年初增长7.98%；前11个月原保险保费收入5.87万亿元，同比增长1.8%；三季度末，保险资金运用余额41.64万亿元，较年初增长8.21%。",
+      "time": "2026-12-31 07:12:54",
+      "stocks": [
+        "1.601628",
+        "116.02628"
+      ],
+      "src": "东方财富",
+      "id": "202612313968491946",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 1,
+      "impact": "bull",
+      "sectors": [
+        "券商/大金融"
+      ],
+      "has_stock": 1,
+      "ctype": "data",
+      "ctypeName": "经济数据",
+      "axes": {
+        "sig": 4,
+        "nov": 4,
+        "cred": 8,
+        "reson": 8,
+        "act": 8
+      },
+      "axes_raw": {
+        "sig": 4,
+        "nov": 5,
+        "cred": 8,
+        "reson": 8,
+        "act": 8
+      },
+      "noise_notes": [
+        "回顾整理类，信息增量有限（nov 压至 4）"
+      ],
+      "content_score": 56,
+      "struct_score": 82.0,
+      "final_score": 69.0,
+      "raw_score": 69.0,
+      "sum_score": 138.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "二手房交易占比过半 卖旧买新置换链条待打通",
+      "body": "中央财办有关负责同志在解读中央经济工作会议精神时提出“着力打通住房卖旧买新通道”，全国住房城乡建设工作会议在部署2027年房地产工作时强调“畅通新房和二手房交易链条”，如何打通当前置换链条堵点备受关注。多位专家建议，可考虑把住房置换与城市更新、保障性住房筹集结合起来，推广“带押过户”，渐进式降低或取消增值税“满2年”持有年限门槛，以降低住房置换综合成本。",
+      "time": "2026-12-31 07:11:06",
+      "stocks": [
+        "0.160628",
+        "1.512200"
+      ],
+      "src": "东方财富",
+      "id": "202612313968491010",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 2,
+      "impact": "neutral",
+      "sectors": [
+        "地产/基建"
+      ],
+      "has_stock": 1,
+      "ctype": "view",
+      "ctypeName": "行业观点",
+      "axes": {
+        "sig": 3,
+        "nov": 5,
+        "cred": 4,
+        "reson": 8,
+        "act": 8
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 65,
+      "struct_score": 73.0,
+      "final_score": 69.0,
+      "raw_score": 69.0,
+      "sum_score": 138.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "上海哥瑞利软件股份有限公司港交所发售674万股股份 最高发售价不超过77.63港元",
+      "body": "上海哥瑞利软件股份有限公司港交所发售674万股股份，最高发售价不超过77.63港元，不低于66.13港元，将于1月11日在港交所上市交易。",
+      "time": "2026-12-31 06:13:03",
+      "stocks": [
+        "999.599299"
+      ],
+      "src": "东方财富",
+      "id": "202612313968524446",
+      "dim": "tech",
+      "dimName": "AI 与科技",
       "dim_score": 1,
       "impact": "neutral",
       "sectors": [
+        "AI应用/软件"
+      ],
+      "has_stock": 1,
+      "ctype": "company",
+      "ctypeName": "公司事件",
+      "axes": {
+        "sig": 7,
+        "nov": 5,
+        "cred": 4,
+        "reson": 4,
+        "act": 8
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 59,
+      "struct_score": 79.0,
+      "final_score": 69.0,
+      "raw_score": 69.0,
+      "sum_score": 138.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "华泰证券：创业板做市落地夯实稳市基础 券商板块具备投资机会",
+      "body": "华泰证券研报称，12月29日，创业板做市商制度正式落地，延续近期政策稳市基调。创业板引入做市商制度，进一步拓宽券商专业中介服务空间，推动券商发挥研究定价、资本配置及风险管理优势，在提升资本市场运行质效的过程中拓展盈利来源。",
+      "time": "2026-12-31 07:40:00",
+      "stocks": [
+        "90.BK1366",
+        "90.BK0473"
+      ],
+      "src": "东方财富",
+      "id": "202612313968604983",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "dim_score": 3,
+      "impact": "neutral",
+      "sectors": [
+        "券商/大金融"
+      ],
+      "has_stock": 1,
+      "ctype": "policy",
+      "ctypeName": "政策发布",
+      "axes": {
+        "sig": 6,
+        "nov": 8,
+        "cred": 4,
+        "reson": 8,
+        "act": 8
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 64,
+      "struct_score": 73.0,
+      "final_score": 68.5,
+      "raw_score": 68.5,
+      "sum_score": 137.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "新能源产业发展要更重视供给质量",
+      "body": "12月25日至26日召开的全国工业和信息化工作会议提出，2027年，要“综合整治无序非理性竞争，做好光伏、锂电池等的产能调控”。这一部署释放出鲜明信号：我国新能源产业发展将更加重视供给质量、创新能力和可持续增长。",
+      "time": "2026-12-31 07:25:00",
+      "stocks": [
+        "1.600438",
+        "1.601012"
+      ],
+      "src": "东方财富",
+      "id": "202612313968488464",
+      "dim": "military",
+      "dimName": "军事地缘",
+      "dim_score": 1,
+      "impact": "bull",
+      "sectors": [
+        "新能源/锂电",
         "石油/能源"
       ],
       "has_stock": 1,
       "ctype": "view",
       "ctypeName": "行业观点",
       "axes": {
-        "sig": 7,
-        "nov": 4,
+        "sig": 6,
+        "nov": 5,
         "cred": 4,
-        "reson": 4,
+        "reson": 6,
         "act": 8
       },
-      "axes_raw": {
-        "sig": 7,
-        "nov": 6,
-        "cred": 4,
-        "reson": 4,
-        "act": 8
-      },
-      "noise_notes": [
-        "预测性表述，非既成事实，信息增量受限（nov 压至 4）"
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 64,
+      "struct_score": 73.0,
+      "final_score": 68.5,
+      "raw_score": 68.5,
+      "sum_score": 137.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "美股三大指数集体收跌 热门科技股普跌",
+      "body": "美股三大指数集体收跌，道指跌0.98%，纳指跌0.83%，标普500指数跌0.84%，热门科技股普跌，英伟达、Meta、SpaceX、Arm跌超2%，博通、谷歌、英特尔、超微电脑、苹果跌超1%，Anthropic涨超2%。加密矿企、稀土概念、贵金属跌幅居前，HUT8跌超7%，Circle、Coinbase跌超3%，美洲白银公司跌超2%。网络安全、航空服务板块走高，Netskope涨超8%，Datadog涨超3%，美国航空、达美航空涨超1%。",
+      "time": "2026-12-31 05:00:58",
+      "stocks": [],
+      "src": "东方财富",
+      "id": "202612313968508020",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "dim_score": 6,
+      "impact": "bull",
+      "sectors": [
+        "黄金/贵金属",
+        "半导体/AI芯片"
       ],
-      "content_score": 59,
-      "struct_score": 76.0,
+      "has_stock": 0,
+      "ctype": "market",
+      "ctypeName": "市场动作",
+      "axes": {
+        "sig": 7,
+        "nov": 5,
+        "cred": 4,
+        "reson": 10,
+        "act": 4
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 65,
+      "struct_score": 70.0,
       "final_score": 67.5,
       "raw_score": 67.5,
       "sum_score": 135.0,
@@ -303,31 +785,32 @@
       "plain_quote": false
     },
     {
-      "title": "发展逻辑生变 新能源转向运营价值竞争",
-      "body": "过去靠拼规模、抢出货、压单瓦成本就能胜出的“建设”逻辑，正在让位于一套以全周期收益、质量可验证、系统能力可定价为核心的“运营”逻辑。这背后的原因是，当增量扩张的边际收益持续收窄，竞争力就不再只由“建了多少”决定，而取决于建成的资产在长周期里能不能稳住收益。",
-      "time": "2026-12-30 07:21:00",
+      "title": "多台机器人包下一段产线 “新工友”上岗需先过稳定关",
+      "body": "2026年以来，人形机器人明显加速“进厂上岗”，逐渐进入3C电子、半导体、汽车制造等工厂。不久前召开的中央经济工作会议，把培育和激发内需潜力、推动经济转型发展、统筹发展和安全等列为明年要把握好的重大问题，提出深入推进“人工智能+”行动。落地在具身智能这一行，重点或在于机器人能不能真正嵌入生产流程、在具体工位上站住，而不是仅仅停留在展台。工厂车间是观察这条主线的重要切口。",
+      "time": "2026-12-31 07:14:52",
       "stocks": [
-        "0.301162",
-        "1.601012"
+        "1.688306",
+        "1.603341"
       ],
       "src": "东方财富",
-      "id": "202612303967267592",
-      "dim": "military",
-      "dimName": "军事地缘",
-      "dim_score": 1,
-      "impact": "bull",
+      "id": "202612313968491642",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "dim_score": 3,
+      "impact": "neutral",
       "sectors": [
-        "石油/能源",
-        "新能源/锂电"
+        "AI应用/软件",
+        "半导体/AI芯片",
+        "汽车/智能驾驶"
       ],
       "has_stock": 1,
-      "ctype": "view",
-      "ctypeName": "行业观点",
+      "ctype": "tech",
+      "ctypeName": "技术进展",
       "axes": {
         "sig": 3,
-        "nov": 5,
+        "nov": 8,
         "cred": 4,
-        "reson": 6,
+        "reson": 10,
         "act": 8
       },
       "axes_raw": null,
@@ -345,34 +828,37 @@
       "plain_quote": false
     },
     {
-      "title": "陆金所：预期截至12月31日止年度将录得介乎169.88亿元至196.88亿元的净亏损",
-      "body": "12月30日早间，陆金所控股有限公司在港交所公告，根据其对集团未经审计管理账目及董事会目前可得资料的初步评估，本集团预期截至2026年12月31日止三个月将录得介乎人民币14,800百万元至人民币17,500百万元的净亏损。",
-      "time": "2026-12-30 07:37:37",
+      "title": "河南：实施数智文化建设三年行动计划",
+      "body": "近日，河南省政府印发《河南省文化和旅游发展“十五五”规划》，其中提到，推动文旅资源数字化。实施文化数字化战略，培育发展数字动漫、数字演艺等新业态。开展文旅资源数字化采集专项行动，建立文旅资源数字档案。强化文旅数智赋能。实施数智文化建设三年行动计划，推动人工智能、量子科技等数智技术多元应用。",
+      "time": "2026-12-31 07:53:52",
       "stocks": [
-        "106.LU",
-        "116.06623"
+        "150.012322",
+        "1007.BK000386"
       ],
       "src": "东方财富",
-      "id": "202612303967355535",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "dim_score": 1,
-      "impact": "bear",
-      "sectors": [],
+      "id": "202612313968698265",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "dim_score": 3,
+      "impact": "neutral",
+      "sectors": [
+        "AI应用/软件",
+        "消费/白酒"
+      ],
       "has_stock": 1,
-      "ctype": "company",
-      "ctypeName": "公司事件",
+      "ctype": "policy",
+      "ctypeName": "政策发布",
       "axes": {
-        "sig": 7,
-        "nov": 3,
-        "cred": 8,
-        "reson": 1,
-        "act": 5
+        "sig": 6,
+        "nov": 8,
+        "cred": 4,
+        "reson": 6,
+        "act": 8
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 54,
-      "struct_score": 79.0,
+      "content_score": 60,
+      "struct_score": 73.0,
       "final_score": 66.5,
       "raw_score": 66.5,
       "sum_score": 133.0,
@@ -384,107 +870,77 @@
       "plain_quote": false
     },
     {
-      "title": "欧洲股市逼近纪录高位 银行和能源股领涨",
-      "body": "在银行和能源股引领下，欧洲股市连续第八个交易日上涨，创2025年5月以来最长连涨纪录。斯托克欧洲600指数盘中基本持稳，收盘上涨0.07%，略低于11月13日创下的纪录高位。该指数今年迄今已上涨约12%。年末交投清淡，成交量仅为20日均值的三分之一左右。斯托克600科技股指数上涨0.3%。随着中东航运持续遭到袭击，布伦特原油价格在每桶90美元附近交投，能源股表现跑赢大盘。壳牌、英国石油和道达尔能源等股票对基准指数涨幅贡献居前。其他个股方面，波兰炼油商和燃料零售商Orlen上涨3.5%，此前该国政府决定延长大部分旨在保护消费者免受高油价冲击的措施。（财联社）",
-      "time": "2026-12-30 01:43:58",
-      "stocks": [],
-      "src": "同花顺",
-      "id": "683399898",
+      "title": "A股限售股解禁一览：46.1亿元市值限售股今日解禁",
+      "body": "数据显示，周四（12月31日），共有7家公司限售股解禁，合计解禁量为6.01亿股，按最新收盘价计算，合计解禁市值为46.1亿元。从解禁市值来看，双欣材料、新广益、*ST宝馨解禁市值居前，解禁市值分别为36.66亿元、5.85亿元、2.72亿元。",
+      "time": "2026-12-31 07:35:50",
+      "stocks": [
+        "0.001369",
+        "0.002514"
+      ],
+      "src": "东方财富",
+      "id": "202612313968576032",
       "dim": "risk",
       "dimName": "市场资金面",
-      "dim_score": 4,
-      "impact": "bull",
-      "sectors": [
-        "石油/能源",
-        "消费/白酒",
-        "航运/物流"
-      ],
-      "has_stock": 0,
-      "ctype": "market",
-      "ctypeName": "市场动作",
-      "axes": {
-        "sig": 10,
-        "nov": 3,
-        "cred": 4,
-        "reson": 10,
-        "act": 4
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 69,
-      "struct_score": 64.0,
-      "final_score": 66.5,
-      "raw_score": 66.5,
-      "sum_score": 133.0,
-      "tier": "T2",
-      "threshold": 52,
-      "tier_note": "同花顺（T2）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "首破10万亿元，广东外贸增长打开新空间",
-      "body": "界面新闻记者 | 王妤涵广东外贸规模再上一个台阶。12月11日，海关总署广东分署发布数据显示，今年前11个月，广东外贸进出口总值达10.81万亿元，首次突破10万亿元...",
-      "time": "2026-12-30 06:07:48",
-      "stocks": [],
-      "src": "新浪财经",
-      "id": "919869670",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "dim_score": 2,
-      "impact": "bull",
+      "dim_score": 3,
+      "impact": "bear",
       "sectors": [],
-      "has_stock": 0,
+      "has_stock": 1,
       "ctype": "data",
       "ctypeName": "经济数据",
       "axes": {
-        "sig": 7,
-        "nov": 8,
-        "cred": 10,
-        "reson": 2,
-        "act": 1
+        "sig": 4,
+        "nov": 4,
+        "cred": 8,
+        "reson": 5,
+        "act": 5
       },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 68,
-      "struct_score": 64.0,
+      "axes_raw": {
+        "sig": 4,
+        "nov": 8,
+        "cred": 8,
+        "reson": 5,
+        "act": 5
+      },
+      "noise_notes": [
+        "回顾整理类，信息增量有限（nov 压至 4）"
+      ],
+      "content_score": 50,
+      "struct_score": 82.0,
       "final_score": 66.0,
       "raw_score": 66.0,
       "sum_score": 132.0,
-      "tier": "T2",
-      "threshold": 52,
-      "tier_note": "新浪财经（T2）",
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
       "passed": true,
       "hard_drops": [],
       "plain_quote": false
     },
     {
-      "title": "从被动处置走向主动运营 AMC发挥专业功能盘活房地产资产",
-      "body": "AMC（金融资产管理公司）是参与房地产风险化解的重要专业力量，发挥金融救助和逆周期调节的功能作用。近日记者调研发现，AMC参与房地产风险化解，正在从传统被动型资产处置走向主动型价值修复。能否协调多方利益、恢复项目经营、守住风险底线，成为衡量纾困质效的关键。",
-      "time": "2026-12-30 07:31:00",
+      "title": "“银企直联”遭黑客AI辅助攻击后 360与金蝶集团组建专项联合工作组",
+      "body": "在“银企直联”系统近期遭遇大范围AI辅助攻击的背景下，12月30日，金蝶集团与360集团宣布深化战略合作，双方将围绕企业网络安全防护建立风险情报共享和应急快速响应机制。据了解，双方将快速组建专项联合工作组，持续开展安全排查、漏洞整改、系统加固等工作。",
+      "time": "2026-12-31 07:48:06",
       "stocks": [
-        "116.02799",
-        "116.01918"
+        "116.00268",
+        "1.601360"
       ],
       "src": "东方财富",
-      "id": "202612303967263966",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
+      "id": "202612303968385670",
+      "dim": "tech",
+      "dimName": "AI 与科技",
       "dim_score": 1,
-      "impact": "bear",
+      "impact": "neutral",
       "sectors": [
-        "地产/基建",
-        "券商/大金融"
+        "AI应用/软件"
       ],
       "has_stock": 1,
-      "ctype": "view",
-      "ctypeName": "行业观点",
+      "ctype": "tech",
+      "ctypeName": "技术进展",
       "axes": {
-        "sig": 0,
-        "nov": 5,
+        "sig": 6,
+        "nov": 8,
         "cred": 4,
-        "reson": 6,
+        "reson": 4,
         "act": 8
       },
       "axes_raw": null,
@@ -502,156 +958,39 @@
       "plain_quote": false
     },
     {
-      "title": "流行语记录人工智能时代",
-      "body": "近日，《咬文嚼字》编辑部发布2026年十大流行语。“词元”“手搓”等词上榜。流行语不仅是语言现象，更是一扇观察时代的窗——它们记录了这一年的社会“热点”，也折射出经济社会发展的深刻变化。2026年流行语的“含AI量”颇高，印证着人工智能正加速从技术概念走向日常生活。",
-      "time": "2026-12-30 07:44:56",
+      "title": "豆包发言人：2024年已将国产卡用于豆包大规模推理",
+      "body": "12月30日，针对晚点LatePost报道“字节近期拿到的昇腾950芯片主要用于Seedance推理”“SeedanceARR一度接近45亿美元”，豆包公关负责人刘星回应称上述说法不实：Seedance推理主要由老旧型号芯片完成，ARR接近45亿美元的信息也完全错误，与实际情况差距较大。",
+      "time": "2026-12-31 06:12:36",
       "stocks": [
-        "90.BK0800",
-        "0.161631"
+        "150.159813",
+        "150.013446"
       ],
       "src": "东方财富",
-      "id": "202612303967289574",
+      "id": "202612303968361531",
       "dim": "tech",
       "dimName": "AI 与科技",
       "dim_score": 2,
       "impact": "neutral",
       "sectors": [
-        "AI应用/软件"
+        "半导体/AI芯片"
       ],
       "has_stock": 1,
       "ctype": "tech",
       "ctypeName": "技术进展",
       "axes": {
-        "sig": 3,
-        "nov": 8,
-        "cred": 4,
-        "reson": 8,
-        "act": 8
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 57,
-      "struct_score": 73.0,
-      "final_score": 65.0,
-      "raw_score": 65.0,
-      "sum_score": 130.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "豪特科技：拟全球发售1235.26万股H股，发售价25.46港元",
-      "body": "12月30日早间，豪特科技在港交所公告，公司拟全球发售12,352,600股H股，香港发售股份1,235,300股H股，国际发售股份11,117,300股H股；发售价为每股25.46港元；预期股份将于2027年1月12日开始在香港联交所买卖。",
-      "time": "2026-12-30 07:02:28",
-      "stocks": [
-        "90.BK0499"
-      ],
-      "src": "东方财富",
-      "id": "202612303967304887",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 1,
-      "impact": "neutral",
-      "sectors": [],
-      "has_stock": 1,
-      "ctype": "company",
-      "ctypeName": "公司事件",
-      "axes": {
         "sig": 7,
-        "nov": 3,
-        "cred": 8,
-        "reson": 1,
-        "act": 5
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 54,
-      "struct_score": 76.0,
-      "final_score": 65.0,
-      "raw_score": 65.0,
-      "sum_score": 130.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "300430被证监会立案",
-      "body": "12月29日晚间，*ST益通（300430）公告称，公司收到中国证监会下发的《立案告知书》，因涉嫌信息披露违法违规，中国证监会决定对公司立案。公告显示，若后续经中国证监会行政处罚认定的事实，触及深交所创业板股票上市规则规定的重大违法强制退市情形，公司股票将被实施重大违法强制退市。",
-      "time": "2026-12-30 07:01:00",
-      "stocks": [
-        "0.300430"
-      ],
-      "src": "东方财富",
-      "id": "202612303967302924",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "dim_score": 4,
-      "impact": "bear",
-      "sectors": [],
-      "has_stock": 1,
-      "ctype": "company",
-      "ctypeName": "公司事件",
-      "axes": {
-        "sig": 6,
-        "nov": 8,
-        "cred": 6,
-        "reson": 1,
-        "act": 5
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 57,
-      "struct_score": 73.0,
-      "final_score": 65.0,
-      "raw_score": 65.0,
-      "sum_score": 130.0,
-      "tier": "T1",
-      "threshold": 46,
-      "tier_note": "官方机构发布（东方财富 → T1）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "首程控股：集团所属首程资本旗下基金投资蚂蚁灵波",
-      "body": "首程控股在港交所公告，集团所属首程资本旗下基金投资蚂蚁灵波。本次投资将有效赋能被投资企业推进具身原生基础模型研发与商业化落地，进一步加速其打造机器人行业通用大脑的进程。",
-      "time": "2026-12-30 07:37:45",
-      "stocks": [
-        "116.00697",
-        "150.562500"
-      ],
-      "src": "东方财富",
-      "id": "202612303967383819",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 1,
-      "impact": "neutral",
-      "sectors": [
-        "AI应用/软件"
-      ],
-      "has_stock": 1,
-      "ctype": "policy",
-      "ctypeName": "政策发布",
-      "axes": {
-        "sig": 6,
-        "nov": 8,
+        "nov": 5,
         "cred": 4,
         "reson": 4,
         "act": 8
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 56,
-      "struct_score": 73.0,
-      "final_score": 64.5,
-      "raw_score": 64.5,
-      "sum_score": 129.0,
+      "content_score": 52,
+      "struct_score": 79.0,
+      "final_score": 65.5,
+      "raw_score": 65.5,
+      "sum_score": 131.0,
       "tier": "T1.5",
       "threshold": 50,
       "tier_note": "东方财富（T1.5）",
@@ -660,36 +999,117 @@
       "plain_quote": false
     },
     {
-      "title": "加快智能经济发展 上海将实施前沿模型“攀峰”计划",
-      "body": "以“模塑申城”升级版方案为抓手，上海加码智能经济。从算力、模型、语料到场景、终端、生态，上海正把一座城市的产业纵深转化为智能经济的落地能力，加快打造具有全球辐射力和影响力的世界级人工智能产业集群。",
-      "time": "2026-12-30 07:06:46",
+      "title": "细分领域龙头今日申购，面板、光模块“小巨人”上市丨打新早知道",
+      "body": "12月31日，可申购创业板的朗高科技（301685.SZ），另有2只新股上市，分别为创业板的宇隆科技（301698.SZ）和北交所的鑫巨宏（920316.BJ）。",
+      "time": "2026-12-31 07:00:27",
       "stocks": [
-        "1.601727",
-        "116.02727"
+        "0.301685",
+        "0.301698"
       ],
       "src": "东方财富",
-      "id": "202612303967267376",
-      "dim": "tech",
-      "dimName": "AI 与科技",
+      "id": "202612313968531254",
+      "dim": "risk",
+      "dimName": "市场资金面",
       "dim_score": 2,
       "impact": "neutral",
       "sectors": [
-        "半导体/AI芯片",
-        "AI应用/软件",
         "算力/数据中心"
       ],
       "has_stock": 1,
-      "ctype": "policy",
-      "ctypeName": "政策发布",
+      "ctype": "company",
+      "ctypeName": "公司事件",
       "axes": {
         "sig": 3,
         "nov": 8,
-        "cred": 4,
-        "reson": 10,
+        "cred": 6,
+        "reson": 4,
         "act": 8
       },
       "axes_raw": null,
       "noise_notes": [],
+      "content_score": 57,
+      "struct_score": 73.0,
+      "final_score": 65.0,
+      "raw_score": 65.0,
+      "sum_score": 130.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "美联储会议纪要释放鹰派信号！几乎所有官员均预计2027年将继续加息",
+      "body": "美联储当地时间周三公布的12月货币政策会议纪要显示，几乎所有美联储官员都认为，在基准经济情景下，2027年仍有必要进一步加息。部分官员甚至认为，如果通胀未能明显向2%的政策目标回落，不排除采取幅度超过25个基点的加息行动。多数与会者认为，通胀向2%目标回落的进程已经停滞，几乎所有官员都认为通胀风险仍偏向上行。12月经济预测摘要显示，美联储官员对2027年底联邦基金利率的预测中值为4.6%，高于9月预测的4.1%。（财联社）",
+      "time": "2026-12-31 04:03:46",
+      "stocks": [],
+      "src": "同花顺",
+      "id": "683447750",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 7,
+      "impact": "bear",
+      "sectors": [],
+      "has_stock": 0,
+      "ctype": "policy",
+      "ctypeName": "政策发布",
+      "axes": {
+        "sig": 10,
+        "nov": 4,
+        "cred": 6,
+        "reson": 6,
+        "act": 1
+      },
+      "axes_raw": {
+        "sig": 10,
+        "nov": 6,
+        "cred": 6,
+        "reson": 6,
+        "act": 1
+      },
+      "noise_notes": [
+        "预测性表述，非既成事实，信息增量受限（nov 压至 4）"
+      ],
+      "content_score": 72,
+      "struct_score": 58.0,
+      "final_score": 65.0,
+      "raw_score": 65.0,
+      "sum_score": 130.0,
+      "tier": "T1",
+      "threshold": 46,
+      "tier_note": "官方机构发布（同花顺 → T1）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "中信建投：稀土管理罚则公布，战略价值继续强化",
+      "body": "中信建投研报称，近日工信部公布《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》，第一次对六类违规行为的罚则细节公布了可计算的处罚标准，是稀土行业管控趋严的进一步细化。",
+      "time": "2026-12-31 07:56:15",
+      "stocks": [
+        "90.BK1626",
+        "90.BK1027"
+      ],
+      "src": "东方财富",
+      "id": "202612313968702015",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "dim_score": 0,
+      "impact": "bear",
+      "sectors": [],
+      "has_stock": 1,
+      "ctype": "policy",
+      "ctypeName": "政策发布",
+      "axes": {
+        "sig": 6,
+        "nov": 8,
+        "cred": 6,
+        "reson": 2,
+        "act": 5
+      },
+      "axes_raw": null,
+      "noise_notes": [],
       "content_score": 56,
       "struct_score": 73.0,
       "final_score": 64.5,
@@ -703,35 +1123,33 @@
       "plain_quote": false
     },
     {
-      "title": "美股三大指数集体收跌 存储、加密矿企跌幅居前",
-      "body": "美股三大指数集体收跌，道指跌0.05%，纳指跌0.61%，标普500指数跌0.34%。存储、贵金属、加密矿企跌幅居前，美光科技跌超4%，SK海力士跌超3%，西部数据、泛美白银跌超2%。油气能源、稀土板块走高，埃尼石油、英国石油涨超1%。",
-      "time": "2026-12-30 05:10:55",
+      "title": "信贷进入高基数阶段 银行增长锚定结构与质量",
+      "body": "近日，国家金融监督管理总局披露数据显示，11月末，商业银行总资产规模逾430万亿元，同比增速年内首次跌破7%。银行业扩表节奏放缓，背后是信贷存量已经站上庞大基数。每提升一个百分点，需要撬动的增量规模已大幅抬升。行业正在告别高增速时代，依靠规模冲刺的增长模式面临调整。一线的考核压力，也正在发生结构性变化。“存量信贷基数已处在较高水平，到期续贷周转规模大，要保持净增，首先要稳住存量。”一家国有大行华东分支机构负责人告诉记者，当前该行的工作主线聚焦“稳存量、拓增量、调结构、控风险”。(人民财讯)",
+      "time": "2026-12-31 07:15:14",
       "stocks": [],
       "src": "同花顺",
-      "id": "683400230",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 3,
-      "impact": "bull",
+      "id": "683449152",
+      "dim": "military",
+      "dimName": "军事地缘",
+      "dim_score": 1,
+      "impact": "bear",
       "sectors": [
-        "半导体/AI芯片",
-        "黄金/贵金属",
-        "石油/能源"
+        "券商/大金融"
       ],
       "has_stock": 0,
-      "ctype": "market",
-      "ctypeName": "市场动作",
+      "ctype": "data",
+      "ctypeName": "经济数据",
       "axes": {
         "sig": 7,
-        "nov": 5,
-        "cred": 4,
-        "reson": 10,
+        "nov": 8,
+        "cred": 8,
+        "reson": 4,
         "act": 4
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 65,
-      "struct_score": 64.0,
+      "content_score": 68,
+      "struct_score": 61.0,
       "final_score": 64.5,
       "raw_score": 64.5,
       "sum_score": 129.0,
@@ -743,19 +1161,69 @@
       "plain_quote": false
     },
     {
-      "title": "餐饮市场迎新年消费窗口",
-      "body": "2027年元旦假期即将到来，跨年团聚、亲友聚餐的消费需求持续增加，餐饮市场进入节前预热阶段。近日记者走访北京前门、西单等商圈了解到，随着家庭宴请、朋友聚会等场景增多，多家餐厅多人餐位及包厢预订节奏明显加快，热门门店晚间时段的包厢和景观位较为紧张，节日消费正在提前释放。",
-      "time": "2026-12-30 07:27:00",
+      "title": "锚定算力大机遇 万亿华为再出发 2026年营收或首破万亿元",
+      "body": "12月30日，华为轮值董事长徐直军在2027年新年致辞中披露，2026年华为销售收入预计将超过1万亿元人民币，创历史新高。这份一年一度的致辞，既是一份成绩单，也是一张路线图：在营收有望首次站上万亿元台阶之后，华为2027年把资源投向何处、如何守住经营质量、怎样破解供应约束，答案均清晰呈现。",
+      "time": "2026-12-31 07:07:20",
       "stocks": [
-        "116.06862",
-        "116.00999"
+        "90.BK0854",
+        "90.BK1134"
       ],
       "src": "东方财富",
-      "id": "202612303967264866",
+      "id": "202612313968499146",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "dim_score": 2,
+      "impact": "bull",
+      "sectors": [
+        "半导体/AI芯片",
+        "算力/数据中心"
+      ],
+      "has_stock": 1,
+      "ctype": "company",
+      "ctypeName": "公司事件",
+      "axes": {
+        "sig": 4,
+        "nov": 4,
+        "cred": 8,
+        "reson": 6,
+        "act": 8
+      },
+      "axes_raw": {
+        "sig": 4,
+        "nov": 6,
+        "cred": 8,
+        "reson": 6,
+        "act": 8
+      },
+      "noise_notes": [
+        "预测性表述，非既成事实，信息增量受限（nov 压至 4）"
+      ],
+      "content_score": 58,
+      "struct_score": 70.0,
+      "final_score": 64.0,
+      "raw_score": 64.0,
+      "sum_score": 128.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "岁末多元欢聚需求集中释放 餐企抢抓跨年消费窗口",
+      "body": "岁末年初，跨年节点带动线下欢聚需求集中释放。餐饮消费不再局限于传统正餐饭局，多场景、多层次的聚餐需求正成为年末餐饮市场的重要增长点。中国食品产业分析师朱丹蓬表示，岁末餐饮消费呈现明显分层，需求不再局限于“吃饱吃好”。",
+      "time": "2026-12-31 07:19:25",
+      "stocks": [
+        "116.00520",
+        "116.06862"
+      ],
+      "src": "东方财富",
+      "id": "202612313968492054",
       "dim": "economic",
       "dimName": "宏观经济/政策",
       "dim_score": 1,
-      "impact": "neutral",
+      "impact": "bull",
       "sectors": [
         "消费/白酒"
       ],
@@ -784,186 +1252,22 @@
       "plain_quote": false
     },
     {
-      "title": "美方未在安理会紧急会议上出示证据 古巴誓言抵御侵略 美古博弈或长期持续",
-      "body": "当地时间29日，联合国安理会就古巴局势举行紧急会议，多方就美军事打击古巴予以谴责。美方代表在会上辩护称，美军打击目标是对美构成直接威胁的古巴导弹和无人机项目，但未提供任何证据支持这一说法。",
-      "time": "2026-12-30 06:44:10",
-      "stocks": [
-        "90.BK0704",
-        "150.011668"
-      ],
-      "src": "东方财富",
-      "id": "202612303967299514",
-      "dim": "military",
-      "dimName": "军事地缘",
-      "dim_score": 5,
-      "impact": "bull",
-      "sectors": [
-        "军工/国防"
-      ],
-      "has_stock": 1,
-      "ctype": "view",
-      "ctypeName": "行业观点",
-      "axes": {
-        "sig": 0,
-        "nov": 5,
-        "cred": 4,
-        "reson": 4,
-        "act": 8
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 54,
-      "struct_score": 73.0,
-      "final_score": 63.5,
-      "raw_score": 63.5,
-      "sum_score": 127.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "港股市场交易制度持续完善 流动性建设迈向新阶段",
-      "body": "近日，港交所发布的2026年度回顾显示，2026年前11个月，香港现货市场日均成交额达2603亿港元，同比增长2%。年内，港交所持续优化市场交易机制，每手买卖单位优化、最低上落价位下调等改革措施相继实施，T+1交收改革及交易时段优化等工作有序推进。",
-      "time": "2026-12-30 06:36:47",
-      "stocks": [
-        "0.161027",
-        "150.161027"
-      ],
-      "src": "东方财富",
-      "id": "202612303967298222",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "dim_score": 1,
-      "impact": "neutral",
-      "sectors": [],
-      "has_stock": 1,
-      "ctype": "policy",
-      "ctypeName": "政策发布",
-      "axes": {
-        "sig": 7,
-        "nov": 4,
-        "cred": 4,
-        "reson": 2,
-        "act": 5
-      },
-      "axes_raw": {
-        "sig": 7,
-        "nov": 6,
-        "cred": 4,
-        "reson": 2,
-        "act": 5
-      },
-      "noise_notes": [
-        "回顾整理类，信息增量有限（nov 压至 4）"
-      ],
-      "content_score": 48,
-      "struct_score": 79.0,
-      "final_score": 63.5,
-      "raw_score": 63.5,
-      "sum_score": 127.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "2027年“两新”政策突出精准化精细化要求",
-      "body": "转自：证券日报    本报记者 杜雨萌    12月29日，国家发展改革委、财政部发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（以下简称《通知》）...",
-      "time": "2026-12-30 01:40:00",
-      "stocks": [],
-      "src": "新浪财经",
-      "id": "919851079",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "dim_score": 4,
-      "impact": "neutral",
-      "sectors": [
-        "消费/白酒",
-        "券商/大金融"
-      ],
-      "has_stock": 0,
-      "ctype": "policy",
-      "ctypeName": "政策发布",
-      "axes": {
-        "sig": 6,
-        "nov": 8,
-        "cred": 6,
-        "reson": 10,
-        "act": 4
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 72,
-      "struct_score": 55.0,
-      "final_score": 63.5,
-      "raw_score": 63.5,
-      "sum_score": 127.0,
-      "tier": "T2",
-      "threshold": 52,
-      "tier_note": "新浪财经（T2）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "美联储观察：明年1月加息25个基点的概率为85%",
-      "body": "据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为4%，累计加息25个基点的概率为33.6%，累计加息50个基点的概率为62.4%。",
-      "time": "2026-12-30 07:27:19",
-      "stocks": [],
-      "src": "东方财富",
-      "id": "202612303967314925",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "dim_score": 3,
-      "impact": "bear",
-      "sectors": [],
-      "has_stock": 0,
-      "ctype": "overseas",
-      "ctypeName": "海外宏观",
-      "axes": {
-        "sig": 7,
-        "nov": 5,
-        "cred": 6,
-        "reson": 6,
-        "act": 1
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 56,
-      "struct_score": 70.0,
-      "final_score": 63.0,
-      "raw_score": 63.0,
-      "sum_score": 126.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "国产芯片厂商新品卖点：对标英伟达、支撑万亿参数模型训练",
-      "body": "在美国升级管制手段阻断中国企业获取海外先进算力的背景下，国产AI芯片公司近期发布新品时，竞相与英伟达高端算力产品对标，以凸显自身提供替代性算力方案的能力。",
-      "time": "2026-12-30 06:44:33",
+      "title": "“国芯训国模”需迈过三道关",
+      "body": "过去很长一段时间，国产大模型往往先在国外GPU（图形处理器）上训练好，再搬到国产GPU上运行。2026年，这种模式正在被打破。国产GPU不仅负责让训练好的模型跑起来，还深度参与训练本身。“国芯训国模”（即用国产GPU训练国产大模型）正在改变AI（人工智能）产业长期以来的分工模式。实践说明，“国芯训国模”在技术上走得通，接下来则要持续提升运营能力，推进规模化落地。从能训到好用，国产GPU仍要闯过产能、生态、盈利三道关。",
+      "time": "2026-12-31 07:24:00",
       "stocks": [
         "1.688795",
-        "1.603019"
+        "1.688802"
       ],
       "src": "东方财富",
-      "id": "202612293967224365",
+      "id": "202612313968488584",
       "dim": "tech",
       "dimName": "AI 与科技",
       "dim_score": 4,
-      "impact": "neutral",
+      "impact": "bull",
       "sectors": [
-        "半导体/AI芯片",
         "AI应用/软件",
-        "算力/数据中心"
+        "半导体/AI芯片"
       ],
       "has_stock": 1,
       "ctype": "tech",
@@ -990,36 +1294,34 @@
       "plain_quote": false
     },
     {
-      "title": "港股跨年行情关注度升温 机构建议均衡配置",
-      "body": "业内人士认为，港股凭借较低的估值与外资仓位、整体盈利状况边际企稳以及特色资产优势，有望成为中国资产修复的先行者。但就短期而言，跨年行情更可能呈现区间整固、结构分化的格局，演绎出红利防御板块与超跌反弹板块轮动的结构性行情。在具体配置上，建议以哑铃策略均衡配置，红利资产作为底仓，国产半导体制造龙头等标的继续持有。",
-      "time": "2026-12-30 06:36:48",
+      "title": "太空经济投资破千亿！火箭运力告急 多股获逆势加仓(名单)",
+      "body": "2026年全球太空经济私人投资首次突破1000亿美元。机构认为，火箭复用提速、卫星放量在即，商业航天产业爆发期将至。",
+      "time": "2026-12-31 06:12:25",
       "stocks": [
-        "90.BK0800",
-        "150.011668"
+        "0.300433",
+        "1.603236"
       ],
       "src": "东方财富",
-      "id": "202612303967298472",
-      "dim": "risk",
-      "dimName": "市场资金面",
+      "id": "202612313968524260",
+      "dim": "tech",
+      "dimName": "AI 与科技",
       "dim_score": 3,
       "impact": "bull",
-      "sectors": [
-        "半导体/AI芯片"
-      ],
+      "sectors": [],
       "has_stock": 1,
-      "ctype": "market",
-      "ctypeName": "市场动作",
+      "ctype": "tech",
+      "ctypeName": "技术进展",
       "axes": {
-        "sig": 3,
-        "nov": 3,
+        "sig": 4,
+        "nov": 8,
         "cred": 3,
-        "reson": 8,
-        "act": 10
+        "reson": 6,
+        "act": 5
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 59,
-      "struct_score": 67.0,
+      "content_score": 54,
+      "struct_score": 72.0,
       "final_score": 63.0,
       "raw_score": 63.0,
       "sum_score": 126.0,
@@ -1032,11 +1334,11 @@
     },
     {
       "title": "美联储明年1月加息25个基点的概率为85%",
-      "body": "据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为4%，累计加息25个基点的概率为33.6%，累计加息50个基点的概率为62.4%。",
-      "time": "2026-12-30 06:03:24",
+      "body": "据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为4%，累计加息25个基点的概率为33.5%，累计加息50个基点的概率为62.5%。",
+      "time": "2026-12-31 06:07:09",
       "stocks": [],
       "src": "东方财富",
-      "id": "202612303967292764",
+      "id": "202612313968522712",
       "dim": "economic",
       "dimName": "宏观经济/政策",
       "dim_score": 3,
@@ -1067,277 +1369,262 @@
       "plain_quote": false
     },
     {
-      "title": "AI产业强劲拉动全球投资贸易",
-      "body": "2026年，AI产业已成为拉动全球投资和贸易增长的重要力量，其影响正从科技前沿走向经济主战场。英伟达、美国开放人工智能研究中心（OpenAI）、深度求索（DeepSeek）等企业正是这一轮增长最集中的体现。",
-      "time": "2026-12-30 07:45:56",
+      "title": "新“国补”为扩大内需打开一扇新门 | 新京报社论",
+      "body": "新年将至，备受关注的新一轮“国补”政策终于落地。与往年相比，2027年的消费品以旧换新支持清单发生了一个引人注目的变化。连续多年受到消费者欢迎的冰箱、空调、手机等家电、数码和智能产品退出了全国统一补贴范围，取而代之的，是一些过去很少受到宏观经济政策关注的家庭用品。",
+      "time": "2026-12-31 07:47:00",
       "stocks": [
-        "105.NVDA",
-        "105.ANT"
+        "1007.BK000390",
+        "1007.BK000070"
       ],
       "src": "东方财富",
-      "id": "202612303967289071",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 6,
-      "impact": "bull",
-      "sectors": [
-        "AI应用/软件",
-        "半导体/AI芯片"
-      ],
-      "has_stock": 1,
-      "ctype": "tech",
-      "ctypeName": "技术进展",
-      "axes": {
-        "sig": 3,
-        "nov": 5,
-        "cred": 4,
-        "reson": 10,
-        "act": 8
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 52,
-      "struct_score": 73.0,
-      "final_score": 62.5,
-      "raw_score": 62.5,
-      "sum_score": 125.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "经济日报：“世界动荡，中国不慌” 凭什么？",
-      "body": "即将过去的2026年，世界在变局中震荡。地缘冲突此起彼伏，能源价格剧烈波动，通胀压力反复拉扯，不少国家经济运行失序，全球增长动能总体偏弱。中国则是另一番景象。“十五五”开局之年，经济稳健前行，动能向新、结构向优态势更趋明显，社会大局保持稳定，外资用真金白银投下信任票。",
-      "time": "2026-12-30 07:43:57",
-      "stocks": [
-        "90.BK0464",
-        "150.014238"
-      ],
-      "src": "东方财富",
-      "id": "202612303967291816",
-      "dim": "military",
-      "dimName": "军事地缘",
-      "dim_score": 2,
-      "impact": "bull",
-      "sectors": [
-        "黄金/贵金属",
-        "石油/能源"
-      ],
-      "has_stock": 1,
-      "ctype": "overseas",
-      "ctypeName": "海外宏观",
-      "axes": {
-        "sig": 0,
-        "nov": 5,
-        "cred": 4,
-        "reson": 10,
-        "act": 8
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 52,
-      "struct_score": 73.0,
-      "final_score": 62.5,
-      "raw_score": 62.5,
-      "sum_score": 125.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "锚定“六张网”建设和“人工智能+” 三大电信运营商明确2027年重点任务",
-      "body": "近日，中国联通、中国电信、中国移动相继召开2027年度工作会议。锚定国家“六张网”建设、“人工智能+”行动等顶层部署，三大运营商将2027年发展重心全面聚焦算力网络、人工智能与行业数智化，投资逻辑也进一步转向有效投资、提质增效。",
-      "time": "2026-12-30 06:25:15",
-      "stocks": [
-        "1.600941",
-        "116.00941"
-      ],
-      "src": "东方财富",
-      "id": "202612303967265517",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 2,
-      "impact": "neutral",
-      "sectors": [
-        "半导体/AI芯片",
-        "AI应用/软件",
-        "算力/数据中心"
-      ],
-      "has_stock": 1,
-      "ctype": "tech",
-      "ctypeName": "技术进展",
-      "axes": {
-        "sig": 3,
-        "nov": 5,
-        "cred": 4,
-        "reson": 10,
-        "act": 8
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 52,
-      "struct_score": 73.0,
-      "final_score": 62.5,
-      "raw_score": 62.5,
-      "sum_score": 125.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "多方合力稳市！国资委部署央企稳市 部分上市国企已出手回购",
-      "body": "元旦前夕，稳市政策再度升级，国资委就央企稳市重磅发声。12月29日，国务院国资委发布答记者问，明确了下一步指导中央企业开展常态化稳市工作方面开展的五项重点工作，包括加大回购增持力度，用好配套支持政策，坚守依法合规底线，强化各方协同联动，支持地方国资稳市。",
-      "time": "2026-12-30 05:48:36",
-      "stocks": [
-        "1.601005",
-        "1.600022"
-      ],
-      "src": "东方财富",
-      "id": "202612293967145486",
+      "id": "202612303968425535",
       "dim": "economic",
       "dimName": "宏观经济/政策",
-      "dim_score": 2,
+      "dim_score": 3,
       "impact": "bull",
-      "sectors": [],
+      "sectors": [
+        "消费/白酒"
+      ],
       "has_stock": 1,
       "ctype": "policy",
       "ctypeName": "政策发布",
       "axes": {
-        "sig": 6,
+        "sig": 3,
         "nov": 8,
         "cred": 4,
-        "reson": 6,
-        "act": 5
-      },
-      "axes_raw": {
-        "sig": 6,
-        "nov": 8,
-        "cred": 6,
-        "reson": 6,
-        "act": 5
-      },
-      "noise_notes": [
-        "情绪化表述，降低证据权重（cred 压至 4）"
-      ],
-      "content_score": 60,
-      "struct_score": 65.0,
-      "final_score": 62.5,
-      "raw_score": 62.5,
-      "sum_score": 125.0,
-      "tier": "T1",
-      "threshold": 46,
-      "tier_note": "官方机构发布（东方财富 → T1）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变",
-      "body": "美国AI行业即将迎来一场备受关注的国会听证会。当地时间周二，美国众议院能源和商务委员会宣布，OpenAI、谷歌、Meta、Anthropic和SpaceX五家科技企业的掌门人将于2027年2月9日集体出席听证会，就AI快速发展带来的风险及监管问题接受议员质询。随着民主党在2026年中期选举中获胜并重新掌握国会主导权，美国AI监管政策可能迎来转变。据报道，出席听证会的五名企业负责人分别为：OpenAI首席执行官萨姆·奥尔特曼、Anthropic首席执行官达里奥·阿莫代伊、谷歌母公司Alphabet首席执行官桑达尔·皮查伊、Meta首席执行官马克·扎克伯格，以及SpaceX首席执行官埃隆·马斯克。即将担任众议院能源和商务委员会主席的民主党议员弗兰克·帕隆表示，美国民众希望国会为AI行业制定明确规则，国会有责任建立具有约束力的监管框架。新一届国会民主党议员计划重点关注AI安全、企业责任、算法透明度、深度伪造及未成年人保护等问题。民主党议员希望推动科技企业承担数据中心扩张带来的额外电力成本，避免相关负担转嫁给普通消费者。（财联社）",
-      "time": "2026-12-30 05:06:33",
-      "stocks": [],
-      "src": "同花顺",
-      "id": "683400226",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 7,
-      "impact": "neutral",
-      "sectors": [
-        "AI应用/软件",
-        "算力/数据中心",
-        "石油/能源"
-      ],
-      "has_stock": 0,
-      "ctype": "tech",
-      "ctypeName": "技术进展",
-      "axes": {
-        "sig": 6,
-        "nov": 8,
-        "cred": 4,
-        "reson": 10,
-        "act": 4
+        "reson": 8,
+        "act": 8
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 70,
-      "struct_score": 55.0,
+      "content_score": 52,
+      "struct_score": 73.0,
       "final_score": 62.5,
       "raw_score": 62.5,
       "sum_score": 125.0,
-      "tier": "T2",
-      "threshold": 52,
-      "tier_note": "同花顺（T2）",
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
       "passed": true,
       "hard_drops": [],
       "plain_quote": false
     },
     {
-      "title": "2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补",
-      "body": "【相关阅读】2027年“国补”政策出台 手机、家电为何退出2027年国补范围？相关人士回应：要把有限资金花在刀刃上 买车最多省2万！2027年汽车国补来了...",
-      "time": "2026-12-30 07:00:00",
+      "title": "中长期资金参与REITs投资正当其时",
+      "body": "12月24日，沪深交易所同步发布《关于进一步优化不动产投资信托基金（REITs）发行交易机制有关事项的通知》。《通知》提出，持续推动保险资金、社保基金、年金基金等中长期资金参与REITs投资，健全“长钱长投”的市场生态。",
+      "time": "2026-12-31 07:23:00",
       "stocks": [],
-      "src": "新浪财经",
-      "id": "919876127",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
+      "src": "东方财富",
+      "id": "202612313968488672",
+      "dim": "risk",
+      "dimName": "市场资金面",
       "dim_score": 1,
       "impact": "neutral",
       "sectors": [
-        "汽车/智能驾驶",
-        "AI应用/软件",
-        "石油/能源"
+        "券商/大金融"
       ],
       "has_stock": 0,
       "ctype": "policy",
       "ctypeName": "政策发布",
       "axes": {
-        "sig": 7,
-        "nov": 5,
+        "sig": 6,
+        "nov": 8,
         "cred": 4,
-        "reson": 10,
+        "reson": 8,
         "act": 4
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 66,
-      "struct_score": 58.0,
+      "content_score": 64,
+      "struct_score": 61.0,
+      "final_score": 62.5,
+      "raw_score": 62.5,
+      "sum_score": 125.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "《外卖平台补贴行为规范十条》落地 多家平台发文响应",
+      "body": "12月30日，市场监管总局发文称，外卖平台“拼补贴、拼价格、控流量”问题损害平台内经营者、外卖骑手、消费者利益，挤压实体经济，加剧行业非理性竞争。为规范外卖平台补贴行为（指外卖平台为促进外卖商品交易，通过红包、满减、价款减免、返现等方式降低实际交易价格的行为），促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展，市场监管总局发布《外卖平台补贴行为规范十条》。",
+      "time": "2026-12-31 06:07:50",
+      "stocks": [
+        "106.BABA",
+        "116.03690"
+      ],
+      "src": "东方财富",
+      "id": "202612303968453716",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 2,
+      "impact": "bull",
+      "sectors": [
+        "消费/白酒"
+      ],
+      "has_stock": 1,
+      "ctype": "policy",
+      "ctypeName": "政策发布",
+      "axes": {
+        "sig": 3,
+        "nov": 8,
+        "cred": 4,
+        "reson": 8,
+        "act": 8
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 52,
+      "struct_score": 73.0,
+      "final_score": 62.5,
+      "raw_score": 62.5,
+      "sum_score": 125.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "华泰证券：白酒行业或已进入本轮调整的底部区间",
+      "body": "华泰证券研报称，白酒行业或已进入本轮调整的底部区间，渠道改善正逐步向报表传导。当前筹码、需求与经营端出现更多相互印证的信号，本轮行业调整时间与幅度均较上轮更大，机构配置和估值已处低位，大众需求支撑基本盘，部分企业收入与利润同步转正。判断2027年行业有望逐步修复，企业间的兑现节奏将明显分化。当前配置宜兼顾价值龙头的现金回报与优质区域酒企的盈利弹性。",
+      "time": "2026-12-31 07:41:59",
+      "stocks": [
+        "90.BK0477"
+      ],
+      "src": "东方财富",
+      "id": "202612313968618380",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "dim_score": 2,
+      "impact": "bull",
+      "sectors": [
+        "消费/白酒",
+        "券商/大金融"
+      ],
+      "has_stock": 1,
+      "ctype": "view",
+      "ctypeName": "行业观点",
+      "axes": {
+        "sig": 3,
+        "nov": 3,
+        "cred": 4,
+        "reson": 6,
+        "act": 8
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 57,
+      "struct_score": 67.0,
       "final_score": 62.0,
       "raw_score": 62.0,
       "sum_score": 124.0,
-      "tier": "T2",
-      "threshold": 52,
-      "tier_note": "新浪财经（T2）",
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
       "passed": true,
       "hard_drops": [],
       "plain_quote": false
     },
     {
-      "title": "“以旧换新”新目录来了！看看哪些能省钱？",
-      "body": "以前，要享受新能源车补贴，必须置换更新或者报废更新才可以，也就是说必须有一台旧车才能享受政策。这次，新政策明确提出，支持“新购”新能源车。这就意味着，现在手里没车的，在买车时也能享受到补贴，政策覆盖范围扩大了。对于很多年轻人来说，可以考虑买自己人生的第一台车了。另外，还有很多人喜欢皮卡车，按照新政策，购买新能源皮卡，也能享受优惠。",
-      "time": "2026-12-30 07:53:50",
+      "title": "订单先行、多路线竞速 可控核聚变迎来工程验证大考",
+      "body": "“能量的尽头是可控核聚变”，这一说法承载着外界对终极能源的期待。近期，A股可控核聚变概念反复活跃并出现连板股，市场对这一未来产业的关注持续升温。盘面热度之外，更值得关注的是，行业正从科学参数突破逐步走向装置集成和工程验证。",
+      "time": "2026-12-31 06:45:32",
       "stocks": [
-        "90.BK0481",
-        "90.BK0900"
+        "90.BK1163",
+        "1.603169"
       ],
       "src": "东方财富",
-      "id": "202612303967482571",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
+      "id": "202612303968460837",
+      "dim": "military",
+      "dimName": "军事地缘",
       "dim_score": 1,
       "impact": "bull",
       "sectors": [
-        "石油/能源",
-        "新能源/锂电",
-        "汽车/智能驾驶"
+        "石油/能源"
+      ],
+      "has_stock": 1,
+      "ctype": "company",
+      "ctypeName": "公司事件",
+      "axes": {
+        "sig": 3,
+        "nov": 5,
+        "cred": 4,
+        "reson": 8,
+        "act": 8
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 51,
+      "struct_score": 73.0,
+      "final_score": 62.0,
+      "raw_score": 62.0,
+      "sum_score": 124.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "新股提示：朗高科技今日申购",
+      "body": "今日可申购朗高科技，朗高科技发行市盈率19.72倍，申购代码301685，申购价格16.39元。",
+      "time": "2026-12-31 07:37:00",
+      "stocks": [
+        "0.301685",
+        "0.874861"
+      ],
+      "src": "东方财富",
+      "id": "202612313968593216",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "dim_score": 1,
+      "impact": "neutral",
+      "sectors": [],
+      "has_stock": 1,
+      "ctype": "view",
+      "ctypeName": "行业观点",
+      "axes": {
+        "sig": 7,
+        "nov": 8,
+        "cred": 4,
+        "reson": 2,
+        "act": 5
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 51,
+      "struct_score": 72.0,
+      "final_score": 61.5,
+      "raw_score": 61.5,
+      "sum_score": 123.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "接连开展不同期限逆回购操作 央行护航资金面平稳跨年",
+      "body": "临近年末，央行接连开展不同期限逆回购操作，呵护资金面平稳跨年。债市方面，30年期国债期货也续创年内新高。随着跨年资金陆续到位，市场目光逐渐转向年初央行如何接续到期资金，以及银行何时加大债券配置力度。",
+      "time": "2026-12-31 07:05:55",
+      "stocks": [
+        "90.BK0475",
+        "90.BK1283"
+      ],
+      "src": "东方财富",
+      "id": "202612313968497614",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 3,
+      "impact": "bull",
+      "sectors": [
+        "券商/大金融"
       ],
       "has_stock": 1,
       "ctype": "policy",
@@ -1345,8 +1632,8 @@
       "axes": {
         "sig": 3,
         "nov": 5,
-        "cred": 4,
-        "reson": 10,
+        "cred": 6,
+        "reson": 8,
         "act": 8
       },
       "axes_raw": null,
@@ -1364,100 +1651,18 @@
       "plain_quote": false
     },
     {
-      "title": "新华财经早报：12月30日",
-      "body": "转自：新华财经•明年起财政金融协同促内需政策延续并优化 四类贷款贴息政策延至2027年底•国务院国资委明确支持中央企业股票回购增持 带头实施股票回购注销...",
-      "time": "2026-12-30 07:41:36",
-      "stocks": [],
-      "src": "新浪财经",
-      "id": "919881406",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "dim_score": 5,
-      "impact": "bull",
-      "sectors": [
-        "券商/大金融"
-      ],
-      "has_stock": 0,
-      "ctype": "policy",
-      "ctypeName": "政策发布",
-      "axes": {
-        "sig": 6,
-        "nov": 8,
-        "cred": 6,
-        "reson": 8,
-        "act": 4
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 68,
-      "struct_score": 55.0,
-      "final_score": 61.5,
-      "raw_score": 61.5,
-      "sum_score": 123.0,
-      "tier": "T2",
-      "threshold": 52,
-      "tier_note": "新浪财经（T2）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "盟升电子拟收购天箭惯性并易主四川国资 标的公司前三季净利超6200万元",
-      "body": "盟升电子拟收购重庆天箭惯性科技股份有限公司（下称“天箭惯性”），预计构成重大资产重组及关联交易。股份协议转让及本次交易完成后，公司实控人拟变更为四川省国资委。今日晚间，盟升电子披露预案，拟向四川发展引领资本管理有限公司（下称“川发引领资本”）、许吉金、许图等20名交易对方发行股份，购买其合计持有的天箭惯性96.52%股份，发行价为16.60元/股，不低于定价基准日前20个交易日股票均价的80%。目前本次交易相关的审计、评估尚未完成，交易作价及发行数量未定，业绩及减值补偿协议尚未签署。本次交易还涉及控制权变更安排。川发引领资本目前为盟升电子持股6%的二股东；同日，公司实控人向荣及其一致行动人拟再向川发引领资本协议转让5%股份。上述股份协议转让及本次交易完成后，川发引领资本预计将成为上市公司控股股东，公司实际控制人预计将变更为四川省国资委。财务数据显示，2024年、2025年及2026年前三季度，天箭惯性分别实现营业收入2.62亿元、3.83亿元和3.33亿元，净利润2619.61万元、6159.48万元和6234.55万元，均未经审计。（财联社）",
-      "time": "2026-12-30 00:09:46",
+      "title": "美股三大指数集体收跌",
+      "body": "道指跌0.98%，纳指跌0.83%，标普500指数跌0.84%，热门科技股普跌，英伟达、Meta跌超2%，博通、谷歌跌超1%。",
+      "time": "2026-12-31 05:02:00",
       "stocks": [],
       "src": "同花顺",
-      "id": "683399704",
+      "id": "683447837",
       "dim": "tech",
       "dimName": "AI 与科技",
-      "dim_score": 1,
-      "impact": "neutral",
-      "sectors": [],
-      "has_stock": 0,
-      "ctype": "company",
-      "ctypeName": "公司事件",
-      "axes": {
-        "sig": 10,
-        "nov": 4,
-        "cred": 10,
-        "reson": 1,
-        "act": 3
-      },
-      "axes_raw": {
-        "sig": 10,
-        "nov": 6,
-        "cred": 10,
-        "reson": 1,
-        "act": 3
-      },
-      "noise_notes": [
-        "预测性表述，非既成事实，信息增量受限（nov 压至 4）"
-      ],
-      "content_score": 65,
-      "struct_score": 58.0,
-      "final_score": 61.5,
-      "raw_score": 61.5,
-      "sum_score": 123.0,
-      "tier": "T2",
-      "threshold": 52,
-      "tier_note": "同花顺（T2）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "利弗莫尔中概股龙头指数跌幅扩大至1%",
-      "body": "利弗莫尔中概股龙头指数跌幅扩大至1%，报7999.48点。成分股中，麦思智能跌35.96%，哔哩哔哩跌4.02%，传奇生物跌3.06%，慧荣科技跌2.45%，京东跌2.33%。（财联社）",
-      "time": "2026-12-29 23:23:08",
-      "stocks": [],
-      "src": "同花顺",
-      "id": "683399477",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 1,
+      "dim_score": 4,
       "impact": "neutral",
       "sectors": [
-        "医药/生物"
+        "半导体/AI芯片"
       ],
       "has_stock": 0,
       "ctype": "market",
@@ -1484,37 +1689,74 @@
       "plain_quote": false
     },
     {
-      "title": "“电子工业大米”供应持续偏紧 多只概念股“超跌”",
-      "body": "受AI服务器市场需求爆发拉动，被称为“电子工业大米”的多层陶瓷电容器（MLCC）行业供需格局持续偏紧。今年11月，日本MLCC出口均价同比上涨35%。",
-      "time": "2026-12-30 07:17:04",
+      "title": "广发证券：一审被判对美尚生态债务承担80%连带责任",
+      "body": "广发证券(000776.SZ)公告称，公司收到深圳中院民事判决书，就美尚生态证券虚假陈述责任纠纷案，广发证券对美尚生态的债务在13.70亿元范围内承担80%的连带责任(对应金额10.96亿元)；公司按照责任比例在551.23万元范围内连带负担案件受理费。本次判决为一审判决。（财联社）",
+      "time": "2026-12-30 23:29:16",
+      "stocks": [],
+      "src": "同花顺",
+      "id": "683447132",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "dim_score": 0,
+      "impact": "neutral",
+      "sectors": [
+        "券商/大金融"
+      ],
+      "has_stock": 0,
+      "ctype": "company",
+      "ctypeName": "公司事件",
+      "axes": {
+        "sig": 7,
+        "nov": 5,
+        "cred": 8,
+        "reson": 4,
+        "act": 4
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 59,
+      "struct_score": 64.0,
+      "final_score": 61.5,
+      "raw_score": 61.5,
+      "sum_score": 123.0,
+      "tier": "T2",
+      "threshold": 52,
+      "tier_note": "同花顺（T2）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "视频大模型密集迭代 能力差距缩小竞争拐点隐现",
+      "body": "今年年初，字节跳动旗下视频大模型Seedance 2.0发布后，凭借惊艳的效果迅速火爆出圈。过去几个月里，各大厂商的视频大模型飞速迭代，今年12月更是开启“集中更新”。不过，各大视频大模型新版本虽然功能普遍强大，带给市场的“惊艳感”却少了。",
+      "time": "2026-12-31 07:17:48",
       "stocks": [
-        "0.300408",
-        "116.06951"
+        "116.09988",
+        "116.89988"
       ],
       "src": "东方财富",
-      "id": "202612303967268168",
+      "id": "202612313968491752",
       "dim": "tech",
       "dimName": "AI 与科技",
       "dim_score": 1,
-      "impact": "bull",
+      "impact": "neutral",
       "sectors": [
-        "AI应用/软件",
-        "算力/数据中心"
+        "AI应用/软件"
       ],
       "has_stock": 1,
-      "ctype": "data",
-      "ctypeName": "经济数据",
+      "ctype": "tech",
+      "ctypeName": "技术进展",
       "axes": {
-        "sig": 4,
-        "nov": 5,
+        "sig": 3,
+        "nov": 8,
         "cred": 4,
-        "reson": 6,
+        "reson": 4,
         "act": 8
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 46,
-      "struct_score": 76.0,
+      "content_score": 49,
+      "struct_score": 73.0,
       "final_score": 61.0,
       "raw_score": 61.0,
       "sum_score": 122.0,
@@ -1526,55 +1768,18 @@
       "plain_quote": false
     },
     {
-      "title": "美国财政部拍卖440亿美元七年期国债，得标利率4.985%",
-      "body": "美国财政部拍卖440亿美元七年期国债，得标利率4.985%。（财联社）",
-      "time": "2026-12-30 02:19:49",
-      "stocks": [],
-      "src": "同花顺",
-      "id": "683400028",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "dim_score": 4,
-      "impact": "neutral",
-      "sectors": [],
-      "has_stock": 0,
-      "ctype": "policy",
-      "ctypeName": "政策发布",
-      "axes": {
-        "sig": 7,
-        "nov": 5,
-        "cred": 6,
-        "reson": 6,
-        "act": 1
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 62,
-      "struct_score": 60.0,
-      "final_score": 61.0,
-      "raw_score": 61.0,
-      "sum_score": 122.0,
-      "tier": "T2",
-      "threshold": 52,
-      "tier_note": "同花顺（T2）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "Meta首席AI官闭门言论：人类是“弱智” AI将取代创业者并掏空经济",
-      "body": "Meta 首席人工智能官亚历山大·王今夏在一场硅谷初创企业创始人闭门活动上表示，Meta（META.US）等科技巨头打造的技术将使创业者失去用武之地，AI将取代人类劳动者并可能损害社会。他称资本主义是“虚假的目标”，AI“显然会比我们更擅长赚钱。我们是弱智，人类太笨了”，并称科技巨头将成“虹吸管”，慢慢掏空人类社会和经济。",
-      "time": "2026-12-30 07:52:09",
+      "title": "美国政府再次敦促企业加快向后量子密码迁移",
+      "body": "美国国家安全局等部门在针对12月2日联合声明发布的补充指引中称，美国前沿SI（AI）实验室的数学新发现给部分传统公钥密码技术带来风险，敦促私营部门加快采用美国国家标准与技术研究院（NIST）的后量子密码（PQC）标准，保护敏感信息和系统。",
+      "time": "2026-12-31 06:28:05",
       "stocks": [
-        "105.META",
-        "90.BK0800"
+        "90.BK0655"
       ],
       "src": "东方财富",
-      "id": "202612303967462414",
+      "id": "202612313968526153",
       "dim": "tech",
       "dimName": "AI 与科技",
-      "dim_score": 4,
-      "impact": "neutral",
+      "dim_score": 2,
+      "impact": "bear",
       "sectors": [
         "AI应用/软件"
       ],
@@ -1583,9 +1788,51 @@
       "ctypeName": "技术进展",
       "axes": {
         "sig": 3,
-        "nov": 5,
+        "nov": 8,
         "cred": 4,
-        "reson": 8,
+        "reson": 4,
+        "act": 8
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 49,
+      "struct_score": 73.0,
+      "final_score": 61.0,
+      "raw_score": 61.0,
+      "sum_score": 122.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "当“社区健身房”成家门口新基建 健身房年卡你还在买吗？",
+      "body": "从客厅到健身房的“合理距离”，正在无限趋近于家门口。12月24日，美团发布的2026年健身消费数据显示，居家1公里内的健身房订单增长了近1.5倍，2公里内订单也增长了一倍。“拼到最后拼体商”的年轻人，已将健身变成生活方式的一部分，健身房正从“目的地”变成社区新基建。",
+      "time": "2026-12-31 07:49:41",
+      "stocks": [
+        "116.03690",
+        "116.83690"
+      ],
+      "src": "东方财富",
+      "id": "202612303968408493",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 1,
+      "impact": "bull",
+      "sectors": [
+        "地产/基建",
+        "消费/白酒"
+      ],
+      "has_stock": 1,
+      "ctype": "data",
+      "ctypeName": "经济数据",
+      "axes": {
+        "sig": 3,
+        "nov": 8,
+        "cred": 4,
+        "reson": 6,
         "act": 8
       },
       "axes_raw": null,
@@ -1603,145 +1850,28 @@
       "plain_quote": false
     },
     {
-      "title": "四季度以来宽基ETF累计净流入突破万亿元",
-      "body": "数据显示，第四季度以来截至12月28日，宽基ETF累计净流入10144.80亿元，较去年同期（837.53亿元）显著增长。从单只产品来看，四季度以来，沪深300ETF华泰柏瑞、创业板ETF易方达、沪深300ETF易方达均获逾千亿元资金净流入，金额分别为1810.04亿元、1161.06亿元、1030.83亿元。",
-      "time": "2026-12-30 07:30:00",
-      "stocks": [],
-      "src": "东方财富",
-      "id": "202612303967264293",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "dim_score": 2,
-      "impact": "bull",
-      "sectors": [],
-      "has_stock": 0,
-      "ctype": "data",
-      "ctypeName": "经济数据",
-      "axes": {
-        "sig": 4,
-        "nov": 3,
-        "cred": 8,
-        "reson": 6,
-        "act": 1
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 50,
-      "struct_score": 70.0,
-      "final_score": 60.0,
-      "raw_score": 60.0,
-      "sum_score": 120.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "三叶草生物：终止与GenHunter订立的许可协议项下的持续关连交易",
-      "body": "12月30日早间，三叶草生物在港交所公告，于2026年12月29日，四川三叶草与GenHunter订立终止及解除协议，据此，许可协议即时全部终止。根据终止协议，GenHunter已明确且不可撤销地放弃其收取许可协议项下销售净额版税、分许可收入版税及任何其他款项的一切权利。",
-      "time": "2026-12-30 07:08:45",
+      "title": "经济日报金观平：发展新质生产力关键在因地制宜",
+      "body": "中央经济工作会议提出，要因地制宜发展新质生产力，加快建设现代化产业体系。因地制宜，是正确政绩观，也是科学方法论。各地区应找准在全国发展大局中的功能定位，立足自身资源禀赋、产业基础发展经济。这既是尊重经济规律的必然选择，也是避免低水平同质化竞争、推动新质生产力整体跃升的关键所在。",
+      "time": "2026-12-31 07:35:00",
       "stocks": [
-        "116.02197"
+        "1007.BK000386"
       ],
       "src": "东方财富",
-      "id": "202612303967305980",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "dim_score": 0,
-      "impact": "neutral",
-      "sectors": [
-        "医药/生物"
-      ],
-      "has_stock": 1,
-      "ctype": "company",
-      "ctypeName": "公司事件",
-      "axes": {
-        "sig": 3,
-        "nov": 5,
-        "cred": 4,
-        "reson": 4,
-        "act": 8
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 47,
-      "struct_score": 73.0,
-      "final_score": 60.0,
-      "raw_score": 60.0,
-      "sum_score": 120.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "市占率国内第一！专业视听系统龙头今日申购丨打新早知道",
-      "body": "12月30日，可申购沪市主板的保伦股份（603295.SH）。保伦股份主要从事公共广播系统、专业扩声系统、智慧会议系统、显示终端系统、指挥管理系统、灯光亮化系统等专业视听产品的研发、生产与销售，产品及解决方案覆盖教育、政府机关、公检法司、企业单位、文旅、演艺、交通、医疗等领域。",
-      "time": "2026-12-30 07:00:34",
-      "stocks": [
-        "1.603295"
-      ],
-      "src": "东方财富",
-      "id": "202612303967303983",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "dim_score": 0,
+      "id": "202612313968527791",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 1,
       "impact": "neutral",
       "sectors": [],
       "has_stock": 1,
       "ctype": "view",
       "ctypeName": "行业观点",
       "axes": {
-        "sig": 3,
-        "nov": 8,
-        "cred": 4,
-        "reson": 2,
-        "act": 5
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 47,
-      "struct_score": 73.0,
-      "final_score": 60.0,
-      "raw_score": 60.0,
-      "sum_score": 120.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "奔着避险买金却亏了 2027年金价能否翻身",
-      "body": "“本来指望买点黄金来避险，结果还亏了！”2026年，金价坐了一回“过山车”，让不少奔着避险而来的投资者尝到了被套的滋味。从年初高歌猛进、屡创新高，到此后震荡下行、反攻乏力，黄金非但没能在地缘冲突中持续彰显避险魅力，反而在高利率与流动性收紧的双重夹击下节节败退。",
-      "time": "2026-12-30 07:33:40",
-      "stocks": [
-        "90.BK0732",
-        "90.BK0547"
-      ],
-      "src": "东方财富",
-      "id": "202612303967313780",
-      "dim": "military",
-      "dimName": "军事地缘",
-      "dim_score": 2,
-      "impact": "bull",
-      "sectors": [
-        "黄金/贵金属"
-      ],
-      "has_stock": 1,
-      "ctype": "overseas",
-      "ctypeName": "海外宏观",
-      "axes": {
         "sig": 0,
         "nov": 5,
         "cred": 4,
-        "reson": 8,
-        "act": 8
+        "reson": 6,
+        "act": 5
       },
       "axes_raw": null,
       "noise_notes": [],
@@ -1758,310 +1888,98 @@
       "plain_quote": false
     },
     {
-      "title": "国务院国资委将指导央企开展常态化稳市工作",
-      "body": "为建立健全中央企业常态化稳市机制，积极维护资本市场稳定，国务院国资委有关负责人12月29日在接受媒体采访时表示，下一步，国务院国资委将从五方面指导中央企业开展常态化稳市工作：一是加大回购增持力度。二是用好配套支持政策。三是坚守依法合规底线。四是强化各方协同联动。五是支持地方国资稳市。",
-      "time": "2026-12-30 07:24:00",
-      "stocks": [
-        "90.BK0505",
-        "0.161027"
+      "title": "AI数据中心开始“自带电力” NRG斥资32亿美元在得州建天然气电厂",
+      "body": "随着AI数据中心用电需求激增，美国能源企业正加大天然气发电投资。美国能源巨头NRG Energy当地时间周三宣布，将斥资32亿美元，在得克萨斯州建设一座大型天然气发电厂，为一家全球云计算及AI巨头提供电力，双方签署了一份为期15年的供电协议。据悉，该项目将建设一座装机容量为1.2吉瓦(GW)的天然气发电厂，为客户提供约1吉瓦的电力，剩余200兆瓦则可接入得州电网运营商ERCOT的电力系统。（财联社）",
+      "time": "2026-12-31 01:16:20",
+      "stocks": [],
+      "src": "同花顺",
+      "id": "683447527",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "dim_score": 3,
+      "impact": "neutral",
+      "sectors": [
+        "算力/数据中心",
+        "石油/能源",
+        "电力/公用"
       ],
-      "src": "东方财富",
-      "id": "202612303967262842",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
+      "has_stock": 0,
+      "ctype": "tech",
+      "ctypeName": "技术进展",
+      "axes": {
+        "sig": 10,
+        "nov": 8,
+        "cred": 1,
+        "reson": 6,
+        "act": 4
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 68,
+      "struct_score": 51.0,
+      "final_score": 59.5,
+      "raw_score": 59.5,
+      "sum_score": 119.0,
+      "tier": "T2",
+      "threshold": 52,
+      "tier_note": "同花顺（T2）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "分红险挑大梁 险企年底业务冲刺大单频现",
+      "body": "2026年保险业进入年末冲刺阶段，记者了解到，销售端释放出密集的爆单信号。从多位代理人反馈看，两周内达成千万元保费业绩已不鲜见，部分代理人三天成交额超过2026年全年保费总额；有险企开门红保费突破10亿元。大额保单增多成为拉高保费总额的重要力量，有代理人反映，一张大单的保费可抵上过去十余张常规保单。高净值客户将资金从银行存款、理财产品转向储蓄型保险的现象较为突出，分红型增额终身寿、分红年金及分红养老年金成为主力产品，分红险供给进一步集中，市场重心明显向养老年金倾斜。(人民财讯)",
+      "time": "2026-12-31 07:16:22",
+      "stocks": [],
+      "src": "同花顺",
+      "id": "683449181",
+      "dim": "risk",
+      "dimName": "市场资金面",
       "dim_score": 2,
       "impact": "bull",
-      "sectors": [],
-      "has_stock": 1,
-      "ctype": "policy",
-      "ctypeName": "政策发布",
-      "axes": {
-        "sig": 3,
-        "nov": 5,
-        "cred": 6,
-        "reson": 6,
-        "act": 5
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 46,
-      "struct_score": 73.0,
-      "final_score": 59.5,
-      "raw_score": 59.5,
-      "sum_score": 119.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "创业板做市商制度落地 稳市力量进一步壮大 科创板优化做市商管理",
-      "body": "业内人士看来，创业板引入做市商制度是深化创业板改革的重要举措，补齐了制度短板，进一步健全完善A股市场基础制度。创业板股票在竞价交易的基础上引入做市商机制，能够丰富市场参与主体，提升投资机构和交易策略多元化水平，有助于壮大稳市力量，提高定价效率，降低交易成本，减少股价波动，增强市场韧性。",
-      "time": "2026-12-30 07:02:51",
-      "stocks": [
-        "90.BK0638",
-        "90.BK0742"
-      ],
-      "src": "东方财富",
-      "id": "202612303967266430",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "dim_score": 2,
-      "impact": "neutral",
-      "sectors": [],
-      "has_stock": 1,
-      "ctype": "policy",
-      "ctypeName": "政策发布",
-      "axes": {
-        "sig": 3,
-        "nov": 8,
-        "cred": 3,
-        "reson": 6,
-        "act": 5
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 46,
-      "struct_score": 73.0,
-      "final_score": 59.5,
-      "raw_score": 59.5,
-      "sum_score": 119.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "从加码香港到发力中东 中资券商出海迎来新客群",
-      "body": "2026年年初，内地企业接连赴港上市，多家中资券商在香港增资、设点。到了四季度，两家阿联酋银行先后在香港和境内银行间债券市场发行人民币债券，两笔交易均有多家中资券商参与承销。记者梳理发现，2026年中资券商一方面跟随中国企业“走出去”，为其境外上市、跨国并购提供服务，一方面在海外开拓当地客源。从东南亚企业在本国上市，到中东银行来华融资，中资券商的客户名单越来越长。",
-      "time": "2026-12-30 07:32:04",
-      "stocks": [
-        "1.600030",
-        "116.06066"
-      ],
-      "src": "东方财富",
-      "id": "202612303967314770",
-      "dim": "risk",
-      "dimName": "市场资金面",
-      "dim_score": 2,
-      "impact": "neutral",
       "sectors": [
         "券商/大金融"
       ],
-      "has_stock": 1,
+      "has_stock": 0,
       "ctype": "company",
       "ctypeName": "公司事件",
       "axes": {
-        "sig": 3,
-        "nov": 4,
-        "cred": 4,
-        "reson": 4,
-        "act": 8
-      },
-      "axes_raw": {
-        "sig": 3,
+        "sig": 10,
         "nov": 5,
         "cred": 4,
         "reson": 4,
-        "act": 8
+        "act": 4
       },
-      "noise_notes": [
-        "回顾整理类，信息增量有限（nov 压至 4）"
-      ],
-      "content_score": 45,
-      "struct_score": 73.0,
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 60,
+      "struct_score": 58.0,
       "final_score": 59.0,
       "raw_score": 59.0,
       "sum_score": 118.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
+      "tier": "T2",
+      "threshold": 52,
+      "tier_note": "同花顺（T2）",
       "passed": true,
       "hard_drops": [],
       "plain_quote": false
     },
     {
-      "title": "国产商业火箭实现批量生产",
-      "body": "最新数据显示，中国航天2026年发射次数已达99次，超过2025年全年的92次，再次刷新年度发射纪录。发射频次持续攀升的背后，是航天制造产业链整体能力的提升。",
-      "time": "2026-12-30 07:48:54",
+      "title": "材料厂商与机器人企业双向奔赴 轻量化材料规模化临界点或在2028年",
+      "body": "随着功能材料被写入工业和信息化部等九部门印发的《国家人形机器人产业标准体系建设指南（2026版）》（以下简称《指南》），以碳纤维、PEEK（聚醚醚酮）、镁合金等为代表的轻量化材料，正从产业链的隐形配角变成决定人形机器人续航、负载与安全冗余的关键一环。",
+      "time": "2026-12-31 06:20:19",
       "stocks": [
-        "90.BK0480",
-        "150.011668"
+        "1.688585",
+        "116.09880"
       ],
       "src": "东方财富",
-      "id": "202612303967290428",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 1,
-      "impact": "bull",
-      "sectors": [],
-      "has_stock": 1,
-      "ctype": "tech",
-      "ctypeName": "技术进展",
-      "axes": {
-        "sig": 0,
-        "nov": 8,
-        "cred": 4,
-        "reson": 6,
-        "act": 5
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 44,
-      "struct_score": 73.0,
-      "final_score": 58.5,
-      "raw_score": 58.5,
-      "sum_score": 117.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "AI电子产品如何跨过“尝鲜期”",
-      "body": "戴上AI眼镜，外语菜单实时翻译，各种菜品一眼看懂；拿起运动相机，AI锁定主体跟拍，素材自动剪辑成片……2026年，人工智能加速从生产端走向消费端，一批搭载AI功能的电子产品快速融入日常生活。新品有何新特征？从尝鲜走向普及还需破解哪些难题？",
-      "time": "2026-12-30 07:46:56",
-      "stocks": [
-        "1.688775",
-        "116.09988"
-      ],
-      "src": "东方财富",
-      "id": "202612303967288996",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 2,
-      "impact": "neutral",
-      "sectors": [
-        "AI应用/软件",
-        "消费/白酒"
-      ],
-      "has_stock": 1,
-      "ctype": "tech",
-      "ctypeName": "技术进展",
-      "axes": {
-        "sig": 3,
-        "nov": 5,
-        "cred": 4,
-        "reson": 6,
-        "act": 8
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 44,
-      "struct_score": 73.0,
-      "final_score": 58.5,
-      "raw_score": 58.5,
-      "sum_score": 117.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "经济日报金观平：做强先进制造业这个骨干",
-      "body": "先进制造业之所以先进，是因为其并非某个方面单点突破，而是技术、效率、生态等系统性领先。它既包括新技术催生的新赛道，也包含经过智能化、绿色化改造升级后的传统产业。发展先进制造业，高端化是前行方向，智能化是引擎工具，绿色化是发展底色，融合化是实现路径，四者环环相扣、协同发力形成系统优势。",
-      "time": "2026-12-30 07:42:51",
-      "stocks": [
-        "150.011668",
-        "1007.BK000391"
-      ],
-      "src": "东方财富",
-      "id": "202612303967300730",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "dim_score": 1,
-      "impact": "bull",
-      "sectors": [],
-      "has_stock": 1,
-      "ctype": "view",
-      "ctypeName": "行业观点",
-      "axes": {
-        "sig": 0,
-        "nov": 5,
-        "cred": 4,
-        "reson": 5,
-        "act": 5
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 44,
-      "struct_score": 73.0,
-      "final_score": 58.5,
-      "raw_score": 58.5,
-      "sum_score": 117.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "马斯克、奥尔特曼等五家美国科技企业CEO将出席国会听证会，接受AI安全质询",
-      "body": "当地时间12月29日消息，SpaceX首席执行官埃隆·马斯克、OpenAI首席执行官萨姆·奥尔特曼、Anthropic首席执行官达里奥·阿莫代伊、Meta首席执行官马克·扎克伯格及谷歌母公司Alphabet首席执行官桑达尔·皮查伊已同意于明年2月9日出席美国众议院能源与商务委员会听证会，就各自企业的人工智能技术安全问题作证。委员会发言人表示，五人均自愿同意出席，无需传唤。",
-      "time": "2026-12-30 07:02:45",
-      "stocks": [
-        "105.SPCX",
-        "105.ANT"
-      ],
-      "src": "东方财富",
-      "id": "202612303967305647",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 6,
-      "impact": "neutral",
-      "sectors": [
-        "AI应用/软件",
-        "石油/能源"
-      ],
-      "has_stock": 1,
-      "ctype": "tech",
-      "ctypeName": "技术进展",
-      "axes": {
-        "sig": 3,
-        "nov": 5,
-        "cred": 4,
-        "reson": 6,
-        "act": 8
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 44,
-      "struct_score": 73.0,
-      "final_score": 58.5,
-      "raw_score": 58.5,
-      "sum_score": 117.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "AI辅助网络攻击对银行业冲击有多大？有银行拟设专门部门 网安投入或增加",
-      "body": "AI辅助网络攻击正给银行业的安全管理带来新的挑战。据“公安部刑侦局”微信公号，近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。上述事件引发了市场对银企直联业务乃至整个金融安全的关注。",
-      "time": "2026-12-30 06:01:05",
-      "stocks": [
-        "90.BK0655",
-        "1.601939"
-      ],
-      "src": "东方财富",
-      "id": "202612293967119066",
+      "id": "202612313968496764",
       "dim": "tech",
       "dimName": "AI 与科技",
       "dim_score": 1,
       "impact": "neutral",
       "sectors": [
-        "券商/大金融",
         "AI应用/软件"
       ],
       "has_stock": 1,
@@ -2070,6 +1988,48 @@
       "axes": {
         "sig": 3,
         "nov": 5,
+        "cred": 6,
+        "reson": 4,
+        "act": 8
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 44,
+      "struct_score": 73.0,
+      "final_score": 58.5,
+      "raw_score": 58.5,
+      "sum_score": 117.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "香港金管局：越来越多攻击者尝试直接入侵银行系统 十多宗网络安全事故八成针对银行",
+      "body": "12月30日，香港金管局披露，近期收到的十多宗网络安全事故通报中，约八成针对银行系统，并同时提醒，AI技术正在加快网络攻击速度、提高攻击精密程度。",
+      "time": "2026-12-31 06:00:07",
+      "stocks": [
+        "90.BK0655",
+        "90.BK1283"
+      ],
+      "src": "东方财富",
+      "id": "202612303968328420",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "dim_score": 1,
+      "impact": "neutral",
+      "sectors": [
+        "AI应用/软件",
+        "券商/大金融"
+      ],
+      "has_stock": 1,
+      "ctype": "tech",
+      "ctypeName": "技术进展",
+      "axes": {
+        "sig": 3,
+        "nov": 5,
         "cred": 4,
         "reson": 6,
         "act": 8
@@ -2089,73 +2049,71 @@
       "plain_quote": false
     },
     {
-      "title": "海口全面开展场所安全隐患排查",
-      "body": "□记者 刘兵   本报讯 12月29日，海口市商务局发布《关于做好汽车行业安全生产工作的提示函》，针对南北通物流园内汽车维修经营点位存在的消防安全隐患、违规改变仓储用途...",
-      "time": "2026-12-30 00:22:13",
-      "stocks": [],
-      "src": "新浪财经",
-      "id": "919836921",
+      "title": "巴西石油公司称 已收到与巴西柴油补贴计划相关的148亿雷亚尔",
+      "body": "巴西石油公司称，已收到与巴西柴油补贴计划相关的148亿雷亚尔。",
+      "time": "2026-12-31 05:14:36",
+      "stocks": [
+        "106.PBR"
+      ],
+      "src": "东方财富",
+      "id": "202612313968509986",
       "dim": "risk",
       "dimName": "市场资金面",
       "dim_score": 0,
-      "impact": "bear",
+      "impact": "bull",
       "sectors": [
-        "航运/物流",
-        "汽车/智能驾驶"
+        "石油/能源"
       ],
-      "has_stock": 0,
-      "ctype": "view",
-      "ctypeName": "行业观点",
+      "has_stock": 1,
+      "ctype": "policy",
+      "ctypeName": "政策发布",
       "axes": {
-        "sig": 6,
-        "nov": 8,
+        "sig": 4,
+        "nov": 5,
         "cred": 4,
-        "reson": 10,
-        "act": 4
+        "reson": 4,
+        "act": 8
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 62,
-      "struct_score": 55.0,
+      "content_score": 42,
+      "struct_score": 75.0,
       "final_score": 58.5,
       "raw_score": 58.5,
       "sum_score": 117.0,
-      "tier": "T2",
-      "threshold": 52,
-      "tier_note": "新浪财经（T2）",
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
       "passed": true,
       "hard_drops": [],
       "plain_quote": false
     },
     {
-      "title": "2026年A股新股扫描：硬科技底色十足 创新与包容并进",
-      "body": "注册制持续深化之下，2026年A股新股市场走出了兼具赚钱效应与科技创新底色的行情，全年约四分之三新股上市首日实现翻倍。新股市场活力保持高位，发行包容性提升，资本市场对创新企业的支持力度进一步增强。",
-      "time": "2026-12-30 07:13:06",
-      "stocks": [
-        "1.688825",
-        "0.001248"
-      ],
+      "title": "哥瑞利12月31日起招股，发售价每股66.13-77.63港元",
+      "body": "哥瑞利公告，公司拟全球发售674.2万股H股(视乎超额配股权行使与否而定)，其中，香港公开发售中初步提呈发售33.71万股H股(可予重新分配)，占全球发售项下初步可供认购发售股份总数约5%；国际发售中初步提呈发售640.49万股H股(可予重新分配且视乎超额配股权行使与否而定)，占全球发售项下初步可供认购发售股份总数约95%；2026年12月31日至2027年1月6日招股，预期定价日为2027年1月7日。",
+      "time": "2026-12-31 07:23:42",
+      "stocks": [],
       "src": "东方财富",
-      "id": "202612303967269725",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 1,
-      "impact": "bull",
+      "id": "202612313968542581",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "dim_score": 0,
+      "impact": "neutral",
       "sectors": [],
-      "has_stock": 1,
+      "has_stock": 0,
       "ctype": "company",
       "ctypeName": "公司事件",
       "axes": {
-        "sig": 3,
-        "nov": 5,
-        "cred": 4,
-        "reson": 6,
-        "act": 5
+        "sig": 7,
+        "nov": 3,
+        "cred": 8,
+        "reson": 1,
+        "act": 1
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 43,
-      "struct_score": 73.0,
+      "content_score": 46,
+      "struct_score": 70.0,
       "final_score": 58.0,
       "raw_score": 58.0,
       "sum_score": 116.0,
@@ -2167,31 +2125,68 @@
       "plain_quote": false
     },
     {
-      "title": "机构扎堆布局港股产品 红利与科技方向受青睐",
-      "body": "2027年即将到来。近期多家公募基金表示对港股的看好，部分机构已经开始提前布局。Choice数据显示，当前正在发行的基金中有多只港股基金，基金管理人包括诺德、平安、嘉实、招商、国泰、汇添富等，分别涉及红利、医疗创新、科技、金融、汽车等方向。",
-      "time": "2026-12-30 07:08:27",
+      "title": "周四你需要知道的隔夜全球要闻：美联储会议纪要显示所有与会者均支持加息；美股三大指数集体收跌；欧洲股市连涨九日 有望连续第四年上涨",
+      "body": "1、美联储会议纪要显示，所有与会者均支持在12月会议上提高利率，几乎所有与会者都认为进一步加息是恰当的。2、俄罗斯总统助理乌沙科夫表示，俄罗斯总统普京与美国总统特朗普商定于明年1月在阿联酋阿布扎比举行新一轮乌克兰问题谈判。",
+      "time": "2026-12-31 06:08:40",
       "stocks": [
-        "90.BK0800",
-        "0.159747"
+        "105.ANT",
+        "105.SPCX"
       ],
       "src": "东方财富",
-      "id": "202612303967266358",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 1,
-      "impact": "neutral",
-      "sectors": [
-        "券商/大金融",
-        "汽车/智能驾驶"
-      ],
+      "id": "202612313968523266",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 3,
+      "impact": "bull",
+      "sectors": [],
       "has_stock": 1,
-      "ctype": "data",
-      "ctypeName": "经济数据",
+      "ctype": "market",
+      "ctypeName": "市场动作",
       "axes": {
         "sig": 3,
+        "nov": 3,
+        "cred": 6,
+        "reson": 6,
+        "act": 5
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 49,
+      "struct_score": 67.0,
+      "final_score": 58.0,
+      "raw_score": 58.0,
+      "sum_score": 116.0,
+      "tier": "T1.5",
+      "threshold": 50,
+      "tier_note": "东方财富（T1.5）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "“热点”信息披露岂能只讲“前半句”",
+      "body": "唯特偶近日公告称，公司及相关责任人收到深圳证监局警示函。经查，公司在光模块、先进封装等相关业务收入及在手订单规模较小的情况下，在2026年4月至5月的投资者关系活动中信息披露不完整，且未充分提示风险。这一警示函，不仅是对一家上市公司违规行为的纠偏，也是对A股市场长期存在的“蹭热点”式信息披露顽疾的一次精准敲打。",
+      "time": "2026-12-31 07:08:08",
+      "stocks": [
+        "0.301319"
+      ],
+      "src": "东方财富",
+      "id": "202612313968495880",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "dim_score": 0,
+      "impact": "bear",
+      "sectors": [
+        "算力/数据中心"
+      ],
+      "has_stock": 1,
+      "ctype": "company",
+      "ctypeName": "公司事件",
+      "axes": {
+        "sig": 0,
         "nov": 5,
         "cred": 4,
-        "reson": 6,
+        "reson": 8,
         "act": 8
       },
       "axes_raw": null,
@@ -2209,38 +2204,72 @@
       "plain_quote": false
     },
     {
-      "title": "券商接连下调盈利预期 三星电子单季营业利润仍有望再创新高",
-      "body": "受消费电子需求疲软及年末库存调整影响，多家券商近期接连下调三星电子第四季度盈利预期。不过，在存储芯片价格上涨的推动下，这家韩国科技巨头的单季营业利润仍有望再创历史新高。",
-      "time": "2026-12-30 06:28:18",
+      "title": "美国财政部拍卖四个月期国债，得标利率4.43%",
+      "body": "美国财政部拍卖四个月期国债，得标利率4.43%。",
+      "time": "2026-12-31 00:33:39",
+      "stocks": [],
+      "src": "同花顺",
+      "id": "683447444",
+      "dim": "economic",
+      "dimName": "宏观经济/政策",
+      "dim_score": 4,
+      "impact": "neutral",
+      "sectors": [],
+      "has_stock": 0,
+      "ctype": "policy",
+      "ctypeName": "政策发布",
+      "axes": {
+        "sig": 7,
+        "nov": 5,
+        "cred": 6,
+        "reson": 6,
+        "act": 1
+      },
+      "axes_raw": null,
+      "noise_notes": [],
+      "content_score": 62,
+      "struct_score": 53.0,
+      "final_score": 57.5,
+      "raw_score": 57.5,
+      "sum_score": 115.0,
+      "tier": "T2",
+      "threshold": 52,
+      "tier_note": "同花顺（T2）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "继谷歌代码被盗后 Anthropic称挫败类似入侵 未发现数据外泄",
+      "body": "北京时间12月31日，据路透社报道，一名知情人士透露，在谷歌两款Gemini模型的软件代码遭窃前后，Anthropic也发现并阻止了类似的入侵尝试。目前没有迹象显示Anthropic有资料被盗。",
+      "time": "2026-12-31 07:32:37",
       "stocks": [
-        "177.005930",
-        "90.BK1366"
+        "105.ANT",
+        "90.BK0800"
       ],
       "src": "东方财富",
-      "id": "202612293967039637",
+      "id": "202612313968542874",
       "dim": "tech",
       "dimName": "AI 与科技",
-      "dim_score": 4,
-      "impact": "bull",
+      "dim_score": 2,
+      "impact": "neutral",
       "sectors": [
-        "半导体/AI芯片",
-        "消费/白酒",
-        "券商/大金融"
+        "AI应用/软件"
       ],
       "has_stock": 1,
-      "ctype": "tech",
-      "ctypeName": "技术进展",
+      "ctype": "view",
+      "ctypeName": "行业观点",
       "axes": {
-        "sig": 6,
-        "nov": 3,
-        "cred": 4,
-        "reson": 6,
+        "sig": 0,
+        "nov": 5,
+        "cred": 1,
+        "reson": 4,
         "act": 8
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 47,
-      "struct_score": 67.0,
+      "content_score": 51,
+      "struct_score": 63.0,
       "final_score": 57.0,
       "raw_score": 57.0,
       "sum_score": 114.0,
@@ -2252,55 +2281,15 @@
       "plain_quote": false
     },
     {
-      "title": "巨星传奇执行董事兼首席财务官赖国辉：IP的下一站是AI",
-      "body": "一枚徽章、一只毛绒玩偶、一根演唱会上的荧光棒，正在变成一门不小的生意。日前，巨星传奇集团有限公司执行董事兼首席财务官赖国辉讲述了他眼中未来的发展策略，并研判机器人、具身智能在潮玩领域的应用前景。他把判断浓缩成一句话：“IP的下一站是AI（人工智能）。”",
-      "time": "2026-12-30 07:25:00",
+      "title": "AI攻击防不胜防？行业巨头：2027年或迎“网安清算” 企业消亡风险加剧！",
+      "body": "Rubrik首席执行官BipulSinha最新警告称，部分企业可能无法挺过下一次网络攻击。他认为，人工智能（AI）正在帮助黑客更快识别漏洞、扩大攻击规模，2027年或成为网络安全的“清算时刻”。",
+      "time": "2026-12-31 07:56:32",
       "stocks": [
-        "116.06683",
-        "1.688836"
+        "106.RBRK",
+        "90.BK0800"
       ],
       "src": "东方财富",
-      "id": "202612303967265173",
-      "dim": "tech",
-      "dimName": "AI 与科技",
-      "dim_score": 3,
-      "impact": "neutral",
-      "sectors": [
-        "AI应用/软件"
-      ],
-      "has_stock": 1,
-      "ctype": "tech",
-      "ctypeName": "技术进展",
-      "axes": {
-        "sig": 3,
-        "nov": 5,
-        "cred": 4,
-        "reson": 4,
-        "act": 8
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 40,
-      "struct_score": 73.0,
-      "final_score": 56.5,
-      "raw_score": 56.5,
-      "sum_score": 113.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
-    },
-    {
-      "title": "美国联邦调查局据报调查谷歌Gemini模型代码失窃事件",
-      "body": "12月30日消息，据报道，美国联邦调查局（FBI）正在调查谷歌两款先进Gemini人工智能模型代码遭窃事件。谷歌已向FBI报告此次入侵，并配合联邦调查人员开展调查。此次网络攻击发生于12月24日至25日，黑客侵入谷歌托管Gemini 4 Hydrogen和Gemini 4 Carbon模型的测试环境，获取了模型代码副本。调查人员目前重点关注黑客是否还获取了模型权重，即决定模型智能水平和能力的数值参数。",
-      "time": "2026-12-30 07:12:45",
-      "stocks": [
-        "105.GOOGL"
-      ],
-      "src": "东方财富",
-      "id": "202612303967306991",
+      "id": "202612313968660716",
       "dim": "tech",
       "dimName": "AI 与科技",
       "dim_score": 2,
@@ -2312,8 +2301,8 @@
       "ctype": "tech",
       "ctypeName": "技术进展",
       "axes": {
-        "sig": 3,
-        "nov": 5,
+        "sig": 0,
+        "nov": 8,
         "cred": 4,
         "reson": 4,
         "act": 8
@@ -2333,54 +2322,104 @@
       "plain_quote": false
     },
     {
-      "title": "每月付10万美元就能抢先看特朗普发帖 法官：很可能违反宪法",
-      "body": "综合美联社、CNN、路透社等多家媒体报道，一名联邦法官29日表示，特朗普媒体公司推出的订阅服务每月收费10万美元，用户可提前获取唐纳德·特朗普总统发布的帖文，这项计划很可能违宪。",
-      "time": "2026-12-30 07:51:16",
+      "title": "欧洲股市连涨九日 有望连续第四年上涨",
+      "body": "欧洲股市在2026年最后一个完整交易日连续第九日上涨，有望连续第四年录得年度涨幅，为十多年来首次。斯托克欧洲600指数收盘上涨0.2%，较早盘涨幅有所收窄，早前该指数一度升穿11月13日创下的纪录高位。旅游股表现最为突出，房地产和零售股表现落后。这一欧洲基准指数已从12月早些时候的跌幅中反弹。目前的连涨行情是2025年5月以来最长的一波。斯托克欧洲600指数今年累计上涨12%，按当地货币计算有望跑赢标普500指数。（财联社）",
+      "time": "2026-12-31 02:54:22",
       "stocks": [],
-      "src": "东方财富",
-      "id": "202612303967453747",
-      "dim": "military",
-      "dimName": "军事地缘",
-      "dim_score": 1,
-      "impact": "neutral",
-      "sectors": [],
+      "src": "同花顺",
+      "id": "683447679",
+      "dim": "risk",
+      "dimName": "市场资金面",
+      "dim_score": 3,
+      "impact": "bull",
+      "sectors": [
+        "地产/基建",
+        "消费/白酒"
+      ],
       "has_stock": 0,
-      "ctype": "overseas",
-      "ctypeName": "海外宏观",
+      "ctype": "market",
+      "ctypeName": "市场动作",
       "axes": {
-        "sig": 7,
-        "nov": 8,
+        "sig": 4,
+        "nov": 4,
         "cred": 4,
-        "reson": 1,
-        "act": 1
+        "reson": 10,
+        "act": 4
       },
       "axes_raw": null,
       "noise_notes": [],
-      "content_score": 45,
-      "struct_score": 67.0,
-      "final_score": 56.0,
-      "raw_score": 56.0,
-      "sum_score": 112.0,
-      "tier": "T1.5",
-      "threshold": 50,
-      "tier_note": "东方财富（T1.5）",
+      "content_score": 58,
+      "struct_score": 55.0,
+      "final_score": 56.5,
+      "raw_score": 56.5,
+      "sum_score": 113.0,
+      "tier": "T2",
+      "threshold": 52,
+      "tier_note": "同花顺（T2）",
       "passed": true,
       "hard_drops": [],
       "plain_quote": false
     },
     {
-      "title": "可转债全年发行回暖 估值压缩性价比提升",
-      "body": "2026年，受权益市场调整、存量转债集中到期以及信用风险陆续出现等影响，可转债市场估值受到压缩。受访人士认为，转债市场调整，本质上是一次定价框架的切换：正股价格调整压缩转股价值，高溢价品种估值回归更为明显，弱资质发行人的信用风险也开始被市场提前定价。",
-      "time": "2026-12-30 07:15:44",
+      "title": "AI数据中心开始“自带电力”！NRG斥资32亿美元在得州建天然气电厂",
+      "body": "美国能源巨头NRG Energy当地时间周三宣布，将斥资32亿美元，在得克萨斯州建设一座大型天然气发电厂，为一家全球云计算及AI巨头提供电力，双方签署了一份为期15年的供电协议。据悉，该项目将建设一座装机容量为1.2吉瓦(GW)的天然气发电厂，为客户提供约1吉瓦的电力，剩余200兆瓦则可接入得州电网运营商ERCOT的电力系统。该电厂预计于2029年末开始投产，并在2030年初实现全部合同供电能力。NRG预计，项目全面运营后，这座电厂每年预计能贡献约5亿美元经营收益，并在扣除现金税费和日常维护等支出后，留下约3.75亿美元现金流。（财联社）",
+      "time": "2026-12-31 01:25:15",
+      "stocks": [],
+      "src": "同花顺",
+      "id": "683447537",
+      "dim": "tech",
+      "dimName": "AI 与科技",
+      "dim_score": 3,
+      "impact": "neutral",
+      "sectors": [
+        "算力/数据中心",
+        "石油/能源",
+        "电力/公用"
+      ],
+      "has_stock": 0,
+      "ctype": "tech",
+      "ctypeName": "技术进展",
+      "axes": {
+        "sig": 10,
+        "nov": 4,
+        "cred": 1,
+        "reson": 10,
+        "act": 4
+      },
+      "axes_raw": {
+        "sig": 10,
+        "nov": 6,
+        "cred": 1,
+        "reson": 10,
+        "act": 4
+      },
+      "noise_notes": [
+        "预测性表述，非既成事实，信息增量受限（nov 压至 4）"
+      ],
+      "content_score": 64,
+      "struct_score": 48.0,
+      "final_score": 56.0,
+      "raw_score": 56.0,
+      "sum_score": 112.0,
+      "tier": "T2",
+      "threshold": 52,
+      "tier_note": "同花顺（T2）",
+      "passed": true,
+      "hard_drops": [],
+      "plain_quote": false
+    },
+    {
+      "title": "达里奥·阿莫迪：Anthropic避免了在本周的攻击中受损",
+      "body": "Anthropic创始人达里奥·阿莫迪称，Anthropic的安全需要大幅加强。Anthropic避免了在本周的攻击中受损。",
+      "time": "2026-12-31 07:39:30",
       "stocks": [
-        "1.110081",
-        "1.600745"
+        "105.ANT"
       ],
       "src": "东方财富",
-      "id": "202612303967268437",
+      "id": "202612313968603833",
       "dim": "risk",
       "dimName": "市场资金面",
-      "dim_score": 2,
+      "dim_score": 0,
       "impact": "neutral",
       "sectors": [],
       "has_stock": 1,
@@ -2406,48 +2445,12 @@
       "passed": true,
       "hard_drops": [],
       "plain_quote": false
-    },
-    {
-      "title": "美联储周二隔夜逆回购协议（RRP）使用规模为7.25亿美元",
-      "body": "美联储周二隔夜逆回购协议（RRP）使用规模为7.25亿美元。（财联社）",
-      "time": "2026-12-30 02:19:53",
-      "stocks": [],
-      "src": "同花顺",
-      "id": "683400029",
-      "dim": "economic",
-      "dimName": "宏观经济/政策",
-      "dim_score": 2,
-      "impact": "bull",
-      "sectors": [],
-      "has_stock": 0,
-      "ctype": "policy",
-      "ctypeName": "政策发布",
-      "axes": {
-        "sig": 7,
-        "nov": 5,
-        "cred": 6,
-        "reson": 2,
-        "act": 1
-      },
-      "axes_raw": null,
-      "noise_notes": [],
-      "content_score": 54,
-      "struct_score": 57.0,
-      "final_score": 55.5,
-      "raw_score": 55.5,
-      "sum_score": 111.0,
-      "tier": "T2",
-      "threshold": 52,
-      "tier_note": "同花顺（T2）",
-      "passed": true,
-      "hard_drops": [],
-      "plain_quote": false
     }
   ],
   "provenance": {
     "source": "东方财富快讯 / 新浪财经 / 同花顺快讯（公开接口）",
     "source_type": "public_news_api",
-    "fetched_at": "2026-12-30 08:00:15",
+    "fetched_at": "2026-12-31 08:00:20",
     "auth": "none",
     "sources_ok": [
       "东方财富(80)",
@@ -2456,696 +2459,714 @@
     ],
     "sources_fail": [],
     "scoring": {
-      "total": 188,
-      "prefiltered": 2,
-      "passed": 76,
+      "total": 196,
+      "prefiltered": 1,
+      "passed": 82,
       "by_type": {
-        "行业观点": 81,
+        "海外宏观": 26,
+        "技术进展": 21,
         "政策发布": 28,
-        "技术进展": 25,
-        "海外宏观": 17,
-        "公司事件": 12,
-        "经济数据": 8,
-        "市场动作": 15
+        "行业观点": 80,
+        "公司事件": 16,
+        "经济数据": 11,
+        "市场动作": 13
       },
       "by_tier": {
-        "T1.5": 76,
+        "T1.5": 77,
         "T1": 2,
-        "T2": 108
+        "T2": 116
       },
-      "noise_hits": 39,
+      "noise_hits": 31,
       "failed": [
         {
-          "title": "永兴银楼拍卖后仍在正常开放 后续或将翻新改造",
-          "score": 44.5,
+          "title": "特朗普签署法案 禁止受监管预测市场提供战争及死亡合约",
+          "score": 48.5,
           "threshold": 50,
-          "type": "行业观点"
+          "type": "海外宏观"
         },
         {
-          "title": "鸿茅药酒官方店铺下架商品？",
-          "score": 44.0,
-          "threshold": 50,
-          "type": "行业观点"
-        },
-        {
-          "title": "中金社服板块2027年度展望：看好成长与价值兼备的龙头经营兑现与估值重估",
-          "score": 47.0,
-          "threshold": 50,
-          "type": "行业观点"
-        },
-        {
-          "title": "科德教育：中昊芯英定向减资回购议案未获通过，公司提起诉讼涉案金额1.27亿元",
-          "score": 42,
+          "title": "微信灰度测试聊天记录云备份？腾讯客服：目前暂无该功能",
+          "score": 48.5,
           "threshold": 50,
           "type": "公司事件"
         },
         {
-          "title": "固态电池产业近期利好频现 17只概念股未来两年业绩有望高增长",
+          "title": "万科尝试“打包求解”：130亿境内债 能否跳出逐笔博弈困局？",
+          "score": 42,
+          "threshold": 50,
+          "type": "政策发布"
+        },
+        {
+          "title": "正视AI陪伴玩具的痛点",
           "score": 42,
           "threshold": 50,
           "type": "技术进展"
         },
         {
-          "title": "告别“躺赢”回归基本面 信用债定价逻辑重塑",
+          "title": "马斯克怒斥《纽约时报》：地球上最垃圾的报纸 活该背负负面评价",
+          "score": 40.5,
+          "threshold": 50,
+          "type": "行业观点"
+        },
+        {
+          "title": "应俄方要求 普京与特朗普通话 电话持续了40分钟",
+          "score": 48.5,
+          "threshold": 50,
+          "type": "海外宏观"
+        },
+        {
+          "title": "称重要客户为“疯子”，开云集团CEO道歉",
+          "score": 46.5,
+          "threshold": 50,
+          "type": "行业观点"
+        },
+        {
+          "title": "美高筑“硅”墙“算”幕 难避产业链反噬",
+          "score": 42,
+          "threshold": 50,
+          "type": "技术进展"
+        },
+        {
+          "title": "多只新股临门暂缓上市 港股IPO从“抢规模”转向“重质量”",
+          "score": 45.5,
+          "threshold": 50,
+          "type": "公司事件"
+        },
+        {
+          "title": "以军在叙南部开展军事行动致一人死亡",
+          "score": 41.0,
+          "threshold": 50,
+          "type": "海外宏观"
+        },
+        {
+          "title": "中央气象台12月31日06时继续发布大风蓝色预警",
+          "score": 39.0,
+          "threshold": 50,
+          "type": "行业观点"
+        },
+        {
+          "title": "联合国秘书长古特雷斯告别纽约联合国总部",
           "score": 41.5,
           "threshold": 50,
           "type": "行业观点"
         },
         {
-          "title": "文化流量撬动消费增量 演艺市场释放乘数效应",
+          "title": "巴西总统府公布新一届政府内阁名单",
           "score": 42,
           "threshold": 50,
           "type": "行业观点"
         },
         {
-          "title": "美袭击古巴后已有两艘液化天然气运输船改道",
+          "title": "受大雾影响 海南海口“三港”已停运",
+          "score": 39.0,
+          "threshold": 50,
+          "type": "行业观点"
+        },
+        {
+          "title": "美对古巴动武遭“四常”一致反对 古方否认与美存在任何对话",
           "score": 42,
           "threshold": 50,
           "type": "行业观点"
         },
         {
-          "title": "SpaceX申请发射605颗卫星，拟在月球轨道及地月空间建立通信网络",
-          "score": 49.0,
+          "title": "以色列最高法院院长呼吁依据反恐法打击犹太人定居者暴力袭击",
+          "score": 39.5,
           "threshold": 50,
-          "type": "技术进展"
+          "type": "海外宏观"
         },
         {
-          "title": "首批主动ETF开局良好 联接基金和第二批产品正在路上",
-          "score": 44.5,
+          "title": "富时A50期指连续夜盘收跌0.43% 报12840点",
+          "score": 37.5,
           "threshold": 50,
+          "type": "市场动作"
+        },
+        {
+          "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输",
+          "score": 47.0,
+          "threshold": 50,
+          "type": "行业观点"
+        },
+        {
+          "title": "纳斯达克中国金龙指数收跌0.89%",
+          "score": 42,
+          "threshold": 50,
+          "type": "市场动作"
+        },
+        {
+          "title": "智能+融合 北京海淀上新多元消费场景",
+          "score": 51.0,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "给骑手涨社保补贴，这样的竞争值得鼓励",
+          "score": 49.5,
+          "threshold": 52,
           "type": "政策发布"
         },
         {
-          "title": "寒潮蓝色预警 局地降温可达16℃以上",
-          "score": 39.0,
-          "threshold": 50,
-          "type": "行业观点"
-        },
-        {
-          "title": "卡塔尔一艘液化天然气运输船在霍尔木兹海峡遭袭",
-          "score": 42,
-          "threshold": 50,
-          "type": "行业观点"
-        },
-        {
-          "title": "美国监管机构扩大对特斯拉电子门把手故障调查，涉及约370万辆汽车",
-          "score": 42,
-          "threshold": 50,
-          "type": "行业观点"
-        },
-        {
-          "title": "美国联邦航空局解除对古巴部分空域的禁飞令",
-          "score": 42,
-          "threshold": 50,
-          "type": "行业观点"
-        },
-        {
-          "title": "“肿瘤芯片”揭示两种罕见癌症血管生成机制差异",
-          "score": 42,
-          "threshold": 50,
-          "type": "技术进展"
-        },
-        {
-          "title": "人工设计蛋白质能在原子层级引导矿物生长",
-          "score": 42,
-          "threshold": 50,
-          "type": "行业观点"
-        },
-        {
-          "title": "回望黄金行业2026：“保值神话”破灭 周期红利退潮",
-          "score": 42,
-          "threshold": 50,
-          "type": "公司事件"
-        },
-        {
-          "title": "中央气象台12月30日06时发布寒潮蓝色预警",
-          "score": 39.0,
-          "threshold": 50,
-          "type": "行业观点"
-        },
-        {
-          "title": "广州豪特节能环保科技股份有限公司港交所发售1235万股股份 最高发售价每股25.",
-          "score": 49.5,
-          "threshold": 50,
-          "type": "公司事件"
-        },
-        {
-          "title": "两架F-16战机在美国亚利桑那州一机场发生碰撞并起火",
-          "score": 42,
-          "threshold": 50,
-          "type": "行业观点"
-        },
-        {
-          "title": "Coinbase等平台“股票永续合约”被叫停！美国法官：风险太大 7天内暂停",
-          "score": 42,
-          "threshold": 50,
-          "type": "行业观点"
-        },
-        {
-          "title": "苹果初步批准三星显示M17 OLED材料套装 拟用于iPhone 20周年款",
-          "score": 42,
-          "threshold": 50,
-          "type": "行业观点"
-        },
-        {
-          "title": "山东宁阳：“新事快办”解烦忧",
-          "score": 38.5,
+          "title": "2030年北京人均预期寿命将达84.8岁",
+          "score": 45.5,
           "threshold": 52,
-          "type": "公司事件"
+          "type": "政策发布"
         },
         {
-          "title": "金种子挑起绿洲农业“大梁”——来自甘肃省张掖市的调查",
-          "score": 46.5,
+          "title": "【要闻】省委召开市委书记、省直工（党）委书记抓基层党建工作述职评议会",
+          "score": 47.0,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "早上好！无忧勐腊欢迎您 | 勐腊县2027年“嘎汤帕”倒计时1天~",
+          "title": "跨年夜“南北两头热”，主题乐园跨年场次预订热度月环比涨超414%",
+          "score": 50.0,
+          "threshold": 52,
+          "type": "经济数据"
+        },
+        {
+          "title": "江阴全链条监督居家养老服务 稳稳托起“不离家”的幸福晚年",
           "score": 42.0,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "金融帮扶 兴业富民",
+          "title": "广西灵山通报“电蚯蚓机”黑色产业链：已采取封存相关物品、固定证据等措施，案件正在",
+          "score": 43.0,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "广南：粉樱缀乡道  鸟鸣伴归途",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "安徽一高速出口动物报检现 “丁义珍式窗口”，马鞍山花山区畜牧服务站：已积极整改，",
+          "score": 43.0,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "深度合成技术侵害老年人姓名、肖像、声音权益受关注",
+          "score": 43.0,
+          "threshold": 52,
+          "type": "技术进展"
+        },
+        {
+          "title": "刘建超、于雪曦看望慰问财税系统干部职工",
+          "score": 39.0,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "元旦假期，四川文博场馆备了新年礼丨川报早读",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "粤检集团落子鹏城 助力智造提质跃升",
+          "score": 40.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "全国首个跨省地铁线上经营主体营业执照异地办理成功",
+          "score": 37.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "我省召开中央单位定点帮扶和东西部协作工作座谈会",
+          "score": 40.0,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "“话事人”进网格 “田保姆”到田埂",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "全力做好乡村振兴综合金融帮扶",
           "score": 50.5,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "宿豫区：分级分类“精准滴灌” 党员教育有效覆盖",
-          "score": 38.5,
+          "title": "长三角铁路2027年寒假学生票预售期外预约服务上线",
+          "score": 39.0,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "同心筑团结 邻里一家亲",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "132家创新工作室“握指成拳”",
-          "score": 50.0,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "内蒙古扎鲁特旗：沙海披绿 牧民增收",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "【民生总关情】“搭”好就业桥",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "当好“桥梁”",
-          "score": 41.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "建设全龄友好型社会，让长沙更宜居更有温度",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "托位不均入托贵等难题有望破解",
-          "score": 33.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "通州区77个项目亮相“京农招商”平台",
+          "title": "乘风破浪，超级巨轮驶向深蓝",
           "score": 40.0,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "百年水井巷再焕新",
-          "score": 38.5,
+          "title": "跨年期间星海广场及周边道路采取临时交通管理措施",
+          "score": 40.0,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "国网西宁供电公司\n专项巡检110千伏状家线",
-          "score": 37.5,
+          "title": "全国铁路今日启动元旦假期运输",
+          "score": 36.0,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "相约西宁：品江源美味 带好物回家",
-          "score": 38.5,
+          "title": "500千伏线路正式送电",
+          "score": 47.5,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "玉树：梯次化建强党务干部队伍",
+          "title": "促进更加充分更高质量就业",
           "score": 42.5,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "全国育儿补贴累计发放6200多万人次",
-          "score": 40.5,
+          "title": "四部门保障元旦春节期间“菜篮子”产品稳产保供",
+          "score": 48.5,
           "threshold": 52,
           "type": "政策发布"
         },
         {
-          "title": "北京12.9万名大班儿童完成远视储备筛查",
-          "score": 42,
+          "title": "江苏织密“幼有所育”保障网",
+          "score": 38.5,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "“一堂课”变成“一串服务”",
+          "title": "邳州高新区“三链”齐发绘就产业集群新图景",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "苏州农职院教学课堂进企业",
+          "score": 46.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "苏州高新区太湖科学城壮大创新梯队",
+          "score": 43.0,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "韦某声（男，1978年8月生）行凶杀人后逃亡，广西来宾警方悬赏10万元征集线索",
+          "score": 45.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "【融媒作品选粹】工会驿站为劳动者“充电”",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "雄安：打造文化建设新地标",
+          "score": 48.0,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "永定河（河北省怀来县段）：清波润村 生态惠民",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "河北：从“煤电依赖”到“绿能主导”",
+          "score": 46.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "甘肃：因地制宜发展寒旱特色农业",
+          "score": 50.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "元旦假期出行 哪些物品不能带上火车？",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "元旦假期这些高速路段易拥堵",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "全链条监督守护“天府良田”",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "看中国经济三本账：读懂韧性与活力",
+          "score": 42.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "达州：方寸公交站台升级 民生出行更绿色便捷",
+          "score": 51.5,
+          "threshold": 52,
+          "type": "政策发布"
+        },
+        {
+          "title": "修文县4家企业     淘汰134台落后机电设备",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "戈壁织锦绣 老厂续华章",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "唤醒“沉睡资产”  盘活发展增量",
+          "score": 36.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "34项民生实事全部完成",
+          "score": 50.5,
+          "threshold": 52,
+          "type": "政策发布"
+        },
+        {
+          "title": "四部门部署“两节”期间“菜篮子”产品稳产保供",
+          "score": 48.5,
+          "threshold": 52,
+          "type": "政策发布"
+        },
+        {
+          "title": "纽约期金失守3530美元/盎司",
           "score": 40.0,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "完善联动机制、优化营商环境",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "“政绩工程”烂尾，别拿资金短缺当遮羞布",
-          "score": 37.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "全国铁路实行2027年一季度列车运行图 同步实施第二批列车车次变更",
-          "score": 47.5,
-          "threshold": 52,
-          "type": "政策发布"
-        },
-        {
-          "title": "深圳宝安区教育局发布情况通报",
-          "score": 42.0,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "【乡镇动态】",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "南京江北新区多部门联合开展校车应急演练",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "温岭：海涂淘宝 劳作增收",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "宁海“项目管家”为企业全程帮办",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "《中国农产品加工树图》 勾勒我国农产品加工业全貌",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "“大连好人”获赠《大连日报》",
-          "score": 39.0,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "东城区新添一处生活方式地标",
-          "score": 45.0,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "油价调整最新通知：本轮油价呈现上涨预期，1月8日24时调整，92号汽油、95号汽",
-          "score": 46.0,
-          "threshold": 52,
-          "type": "政策发布"
-        },
-        {
-          "title": "《当你老了》歌曲侵权案终审判决，音乐人赵照判赔11.1万元：被翻唱12年几乎没收",
-          "score": 42.0,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "北京滨水空间2027年多点上新",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "风好正扬帆——2026年澳门“三五”开局年终观察",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "政策发布"
-        },
-        {
-          "title": "今年北京市人大代表建议全部按期办结",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "政策发布"
-        },
-        {
-          "title": "一“卖”一“买”，读懂中国外贸的两个超级角色",
-          "score": 45.0,
+          "title": "中国国新与中国诚通表示 更大力度支持科技类央企上市公司",
+          "score": 51.0,
           "threshold": 52,
           "type": "公司事件"
         },
         {
-          "title": "12月30日晚，南昌这些区域将停水",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "现货黄金失守3540美元/盎司",
-          "score": 51.0,
-          "threshold": 52,
-          "type": "海外宏观"
-        },
-        {
-          "title": "美军两架F-16战机在亚利桑那机场跑道相撞",
-          "score": 42.0,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "昨日ETF资金整体净流入188.89亿元",
-          "score": 46.0,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "海外人工智能数据中心储能订单井喷 国内电芯与电源企业加速全球布局",
-          "score": 45.0,
-          "threshold": 52,
-          "type": "技术进展"
-        },
-        {
-          "title": "纽约期金失守3560美元/盎司",
-          "score": 40.0,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "COMEX黄金期货收跌1.3%，报3556.2美元/盎司",
-          "score": 51.0,
-          "threshold": 52,
-          "type": "海外宏观"
-        },
-        {
-          "title": "富时A50期指连续夜盘收跌0.1%，报12607点",
-          "score": 37.5,
-          "threshold": 52,
-          "type": "市场动作"
-        },
-        {
-          "title": "美国联邦航空管理局：哈瓦那飞行情报区航班禁飞令将持续至北京时间12月31日凌晨3",
-          "score": 36.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "英法常驻联合国代表：不支持美国对古巴发动军事打击",
-          "score": 36.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "三星为Galaxy Buds Pro推出助听器功能",
-          "score": 36.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "WTI原油期货结算价为每桶78.93美元，下跌0.96美元，跌幅1.20%",
-          "score": 49.0,
-          "threshold": 52,
-          "type": "市场动作"
-        },
-        {
-          "title": "美国天然气期货上涨逾5%至3.152美元/百万英热单位",
-          "score": 42,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "现货白银日内跌幅达2%，报41.06美元/盎司",
-          "score": 47.0,
-          "threshold": 52,
-          "type": "市场动作"
-        },
-        {
-          "title": "FBI据称正在调查谷歌遭受的网络攻击",
-          "score": 34.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "恒指期货夜盘收跌0.3%，报22452点，低水44点",
-          "score": 37.5,
-          "threshold": 52,
-          "type": "市场动作"
-        },
-        {
-          "title": "LME金属期货收盘多数下跌",
-          "score": 46.5,
-          "threshold": 52,
-          "type": "市场动作"
-        },
-        {
-          "title": "西藏那曲市巴青县发生3.6级地震，震源深度10千米",
+          "title": "NYMEX取暖油主力合约涨超1%",
           "score": 41.5,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "胡塞武装称24小时内沙特对也门多地发动238次袭击",
-          "score": 42,
-          "threshold": 52,
-          "type": "政策发布"
-        },
-        {
-          "title": "Waymo无人出租车获得宾夕法尼亚州运营许可",
-          "score": 49.5,
-          "threshold": 52,
-          "type": "政策发布"
-        },
-        {
-          "title": "Alphabet旗下自动驾驶公司Waymo获准在宾夕法尼亚州启动运营",
-          "score": 46.0,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "古巴称绝不放弃自卫权 武装部队处于全面战备状态",
-          "score": 39.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "美元指数扩大涨幅至106.78，续创2025年3月以来最高水平",
-          "score": 42.0,
-          "threshold": 52,
-          "type": "市场动作"
-        },
-        {
-          "title": "Moderna表示继续积极执行和维护其知识产权组合，包括对辉瑞和BioNTech",
-          "score": 37.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "美债期权市场大量买入看涨押注 押注10年期美债上涨",
-          "score": 47.0,
-          "threshold": 52,
-          "type": "海外宏观"
-        },
-        {
-          "title": "美国法院暂停Kalshi和Coinbase上的单只股票永续合约交易",
-          "score": 36.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "美国疾控中心：截至12月28日今年已有9,934例麻疹确诊病例",
-          "score": 36.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "巴西国家石油公司表示，梅罗油田的产量已超过每日80万桶",
-          "score": 42,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "WTI原油日内跌1%，现报79.09美元/桶",
-          "score": 47.5,
-          "threshold": 52,
-          "type": "海外宏观"
-        },
-        {
-          "title": "多国政府谴责美国对古巴发动军事行动",
-          "score": 36.5,
-          "threshold": 52,
-          "type": "海外宏观"
-        },
-        {
-          "title": "现货黄金日内跌幅超1%，报3555.13美元/盎司",
+          "title": "布伦特原油期货跌幅扩大至1%，报85.754美元/桶。",
           "score": 49.0,
           "threshold": 52,
           "type": "市场动作"
         },
         {
-          "title": "强生推进55亿美元滑石粉和解",
-          "score": 42,
+          "title": "厄瓜多尔一军机坠毁居民区",
+          "score": 40.0,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "我国原创身份认证技术纳入国际标准",
-          "score": 48.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "SpaceX正在开发LunarLink以连接未来的探索者和自我发展的城市",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "美国多地举行抗议示威反对军事干涉古巴",
-          "score": 44.0,
-          "threshold": 52,
-          "type": "海外宏观"
-        },
-        {
-          "title": "特朗普仍在考虑是否于未来几周对伊朗采取军事行动",
-          "score": 36.0,
-          "threshold": 52,
-          "type": "海外宏观"
-        },
-        {
-          "title": "美国副总统万斯将于周二会见以色列国家安全顾问",
-          "score": 36.0,
-          "threshold": 52,
-          "type": "海外宏观"
-        },
-        {
-          "title": "莫德纳涨幅扩大至5%",
-          "score": 41.0,
-          "threshold": 52,
-          "type": "市场动作"
-        },
-        {
-          "title": "俄罗斯驻联合国代表表示，古巴既未研发也未获取用于攻击美国的进攻性武器",
-          "score": 36.0,
-          "threshold": 52,
-          "type": "海外宏观"
-        },
-        {
-          "title": "美国民主党参议员Hickenlooper致信总统特朗普，要求其就古巴相关问题作出",
-          "score": 34.5,
-          "threshold": 52,
-          "type": "海外宏观"
-        },
-        {
-          "title": "SpaceX申请建设月球通信网络Lunarlink 拟部署605颗卫星",
-          "score": 44.5,
-          "threshold": 52,
-          "type": "技术进展"
-        },
-        {
-          "title": "莫德纳在一宗新冠疫苗专利诉讼中避免了13亿美元的潜在损失",
-          "score": 50.0,
-          "threshold": 52,
-          "type": "技术进展"
-        },
-        {
-          "title": "美国达拉斯联储：12月德州服务业商业活动预期指数为-3.5，低于11月的-2.1",
-          "score": 38.5,
-          "threshold": 52,
-          "type": "经济数据"
-        },
-        {
-          "title": "OpenAI、谷歌、Meta及特斯拉等公司高管将于2月9日出席听证会",
-          "score": 48.5,
-          "threshold": 52,
-          "type": "行业观点"
-        },
-        {
-          "title": "古特雷斯谴责美国对古巴实施军事打击",
-          "score": 42,
+          "title": "巴西石油公司称，已收到与巴西柴油补贴计划相关的148亿雷亚尔",
+          "score": 49.5,
           "threshold": 52,
           "type": "政策发布"
         },
         {
-          "title": "SpaceX涨幅扩大至2%，刷新日高",
-          "score": 41.0,
+          "title": "利弗莫尔中概股龙头指数收跌0.46%，热门中概股多数下跌。",
+          "score": 45.5,
           "threshold": 52,
-          "type": "市场动作"
+          "type": "行业观点"
         },
         {
-          "title": "印度成功测试了先进型远程火箭弹“Pinaka”",
-          "score": 39.0,
+          "title": "COMEX黄金投机者将净多头头寸削减1,736手至104,963手",
+          "score": 42.5,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "原油投机者将WTI净多头头寸削减9,827手至44,244手",
+          "score": 42.5,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "富士通计划5年内向量子计算投资3000亿日元",
+          "score": 48.0,
           "threshold": 52,
           "type": "技术进展"
         },
         {
-          "title": "麦思智能美股盘中暴跌近35% 市值降至58.5亿美元",
-          "score": 48.0,
+          "title": "美元指数30日上涨",
+          "score": 51.5,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "WTI原油期货结算价为每桶76.36美元，下跌2.57美元，跌幅3.26%。",
+          "score": 49.0,
           "threshold": 52,
           "type": "市场动作"
         },
         {
-          "title": "联合国安理会29日就古巴局势举行紧急会议。",
+          "title": "俄称库尔斯克州遭袭已致18死40伤",
+          "score": 38.0,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "WTI原油日内跌3%，现报76.56美元/桶",
+          "score": 47.5,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "恒指期货夜盘收跌0.74%，报22599点，低水125点",
+          "score": 37.5,
+          "threshold": 52,
+          "type": "市场动作"
+        },
+        {
+          "title": "美联储会议纪要所有与会者均支持在12月会议上提高利率",
+          "score": 47.5,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "美联储会议纪要：所有与会者均支持在12月会议上提高利率",
+          "score": 47.5,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "开云CEO为称古驰豪客是“疯子”的言论公开道歉 承认自己言辞过火",
+          "score": 40.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "美国延长古巴东部部分空域飞行限制",
+          "score": 41.0,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "以军袭击加沙地带多地致2人死亡10人受伤",
           "score": 36.5,
           "threshold": 52,
           "type": "行业观点"
         },
         {
-          "title": "古巴国家主席重申：将坚定决心 团结一致抵御侵略",
+          "title": "美国再延长古巴东部部分空域飞行限制",
+          "score": 41.0,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "黎巴嫩军方称未在遭以军袭击的车辆上发现武器弹药",
+          "score": 42,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "LVMH与爱马仕继承人尼古拉·皮埃什达成和解",
+          "score": 38.0,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "消息人士称，黑客在入侵谷歌的同时曾试图攻破Anthropic，但未能成功",
+          "score": 34.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "两架美国航空公司飞机穿越古巴",
+          "score": 40.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "两架美国航空公司飞机穿越古巴领空",
+          "score": 40.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "上期所原油期货夜盘收跌3.16%，报549元/桶。",
+          "score": 51.0,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "布伦特原油期货日内跌3%，报84.6美元/桶",
+          "score": 47.5,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "马斯克称曾在SpaceX和特斯拉短暂暂停使用Anthropic服务，与Anthr",
+          "score": 42.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "据报道，空中客车料将实现2026年交付超过850架飞机的目标",
+          "score": 36.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "美国至1月1日当周石油钻井总数报477口，前值477口",
+          "score": 39.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
+          "score": 45.5,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "LME金属期货多数收跌",
           "score": 38.5,
           "threshold": 52,
           "type": "行业观点"
+        },
+        {
+          "title": "美国联邦航空管理局：人员配备不足致旧金山机场航班延误30至60分钟",
+          "score": 36.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "古巴常驻联合国代表否认古方与美国存在任何谈判",
+          "score": 37.5,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "SpaceX被曝用Claude训练Grok，涉及数百人的项目被叫停",
+          "score": 38.5,
+          "threshold": 52,
+          "type": "技术进展"
+        },
+        {
+          "title": "马斯克称未来几年将是柏林超级工厂的重要时期",
+          "score": 36.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "沙特官员称塔伊兹省一社区遭胡塞武装导弹袭击 致40余名平民受伤",
+          "score": 41.0,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "巴拿马航空恢复古巴航线首架航班抵达哈瓦那",
+          "score": 37.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "纽约期银日内跌超2%，现报40.63美元/盎司",
+          "score": 39.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "Snap据称将支付最高5亿美元以和解青少年成瘾诉讼案",
+          "score": 41.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "俄美明年1月举行新一轮乌克兰问题谈判",
+          "score": 38.0,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "俄罗斯第三季度GDP同比增长1.0%，符合市场预期",
+          "score": 45.5,
+          "threshold": 52,
+          "type": "经济数据"
+        },
+        {
+          "title": "普京：俄方寻求持久、全面、和平解决乌克兰问题",
+          "score": 51.5,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "罗素2000指数跌至逾一周低点，最新下跌1%",
+          "score": 46.5,
+          "threshold": 52,
+          "type": "行业观点"
+        },
+        {
+          "title": "也门胡塞武装表示袭击了沙特利雅得一座发电站及吉达港、吉赞经济港和艾卜哈机场",
+          "score": 40.5,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "SpaceX跌幅扩大至3%，Anthropic跌幅扩大至1.5%",
+          "score": 47.5,
+          "threshold": 52,
+          "type": "市场动作"
+        },
+        {
+          "title": "SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型",
+          "score": 35.0,
+          "threshold": 52,
+          "type": "技术进展"
+        },
+        {
+          "title": "美国EIA原油库存上周增加496万桶，前值增加82.8万桶",
+          "score": 49.0,
+          "threshold": 52,
+          "type": "海外宏观"
+        },
+        {
+          "title": "伊朗称捣毁4个“与美以有关联的”恐怖组织行动小组",
+          "score": 44.0,
+          "threshold": 52,
+          "type": "海外宏观"
         }
       ]
     },
     "total_fetched": 210,
-    "after_dedupe": 186,
+    "after_dedupe": 195,
     "picked": 60,
-    "passed_threshold": 76,
+    "passed_threshold": 82,
     "dim_dist": {
-      "军事地缘": 6,
-      "宏观经济/政策": 16,
-      "AI 与科技": 24,
-      "市场资金面": 14
+      "军事地缘": 4,
+      "宏观经济/政策": 19,
+      "AI 与科技": 22,
+      "市场资金面": 15
     }
   }
 }
